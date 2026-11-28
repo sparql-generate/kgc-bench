@@ -59,6 +59,17 @@ for all: 120 s and the memory cap per process.
   counts, whatever the exit code or the log; an engine that raised an error but wrote the
   expected output passes (detail "error raised, output correct: ..."). It does not apply
   when the process was killed (time, memory) or wrote no output file.
+- **equality by value** (Maxime, 2026-11-28): the judge is strict on the definition of a
+  datatype rather than on the lexical forms of the expected outputs. Literals are compared
+  as written first (rdflib's own respelling of literals at parse time is turned off); when
+  the outputs differ, every literal of a numeric or boolean XSD datatype (`xsd:double`,
+  `float`, `decimal`, `integer` and its derived types, `boolean`) whose lexical form is valid
+  for its datatype is replaced by its canonical form on both sides, and the outputs are
+  compared again: `"3.4916E4"` and `"34916"` as `xsd:double`, `"0"` and `"false"` as
+  `xsd:boolean` are equal. A lexical form outside the lexical space is kept as it is, so it
+  still differs: a fault. A case that passes only so says "value equality" in its detail and
+  `yes` in the column `by_value` of `results/conformance.csv`. The canonical forms are those of
+  `harness/ntnormalise.py`, shared with the fingerprints of the performance runs (below).
 
 Cases the lenient rule makes pass (measured 2026-11-26): BURP 18 (12 RML-FNML cases with
 the expected output and exit status 1, 6 of rml-test-cases), FlexRML 3, RPT 2,
@@ -104,6 +115,8 @@ maintainers and the published evaluations use.
 | BURP (performance) | the GTFS mapping converted to the RML of the CG (`rr:` and legacy `rml:` terms renamed, file sources as `rml:FilePath`, the empty CSV cell declared `rml:null ""`) | BURP reads only that vocabulary; an empty CSV cell is NULL in the legacy engines, not in RML-IO without `rml:null` | BURP README; RML-IO |
 | ShExML | the GTFS mapping in ShExML, generated rule by rule from the official one: the 12 joins written as reference conditions (the parent's IRI from the child's column: the same graph, checked); a helper function strips the scheme of the five IRI-valued columns (the prefix is `http://` or `https://`); an `IF` empty-cell test on the four columns that have empty cells | ShExML has no referencing object map, no IRI from a full IRI value, and writes an empty cell as a literal; its `IF` results are matched by a linear search (quadratic in the rows), hence a test on those four columns only | `scripts/gtfs_mappings.py`; de Vleeschauwer et al., KGCW 2023; ShExML `RDFGeneratorVisitor` |
 | CARML | `--add-opens=java.base/java.nio=ALL-UNNAMED`; mapping and output given as absolute paths, `-r` the directory of the mapping; `-b` the base IRI (conformance) | Arrow (DuckDB) needs the option on Java 17+ (its Dockerfile sets it in `JAVA_TOOL_OPTIONS`); with a bare file name, the command line fails (`NullPointerException`: no parent directory) and resolves `rml:MappingDirectory` to `/`; `-r` as its KROWN integration | carml-jar `Dockerfile`, `krown/README.md` (branch `rml-cg`); measured |
+| CARML (`carml-dedup`, `carml-reactive-dedup`, performance) | `--dedup full` | by default a view without annotations is not deduplicated (`--dedup auto`): on GTFS-Madrid-Bench scale 1 CARML writes 33.7 million lines for 395 953 distinct triples; `full` is its documented setting for view-level and statement-level deduplication | carml-jar `map --help` |
+| CARML, patched (`scripts/build_carml_patched.sh`, rows `[patches: ...]` in `results/patched/carml/`) | the command line built with `scripts/patches/carml/` (it registers the GREL and IDLab implementations and takes `-fd`), run with `-fd third_party/rml-fnml/test-cases/functions.ttl` | the released command line registers no function implementation: every `rml:functionExecution` fails ("no function registered"); CARML's own test harness registers them and the suite's descriptions; the patch is proposed upstream (`scripts/patches/carml/PR.md`) | carml `carml-test-cases` (`TestRmlFnmlTestCases`); measured |
 | MappingWeaver-java | its output on the standard output (no `toFile`), redirected; `-i` the base IRI (conformance) | the default command writes N-Quads to the standard output | MappingWeaver-java README |
 | RMLViewer (`*-rmlviewer`) | run before the engine on a mapping that declares an `rml:LogicalView`, then the engine on `mapping_without_views.ttl` | its documented use: the views materialised as JSON files, the mapping rewritten without them | RMLViewer README; KGCW 2025 and 2026 reports |
 | Typhon-RML | the steps of its KGCW 2026 test runner (`evaluation/kgcw-2026/test-runner`: compile, `template.vm` into `data/`, Camel route with its `ShutDownProcessor`); the sources of the route read from the absolute directory (`file:<dir>/?` for `file:./?`); Camel JBang pinned (not `camel@apache/camel`, the HEAD of apache/camel); headless JVM, no display, downloads in `engines/jbang-home` | on Linux, Camel JBang (4.4.5, 4.18.1, 4.20.0 tried) never picks the file up from `./` and the run hangs to its time limit; the route is meant to be edited (README "Customization"); JBang asks for trust in a Swing dialog | Typhon-RML README and runner; measured |
@@ -321,6 +334,13 @@ spill files. Free space needed on the file system of `KGC_BENCH_WORK`: 1 GB at s
 2 GB at 10, 10 GB at 100, 100 GB at 1000. RMLStreamer, which keeps duplicates, may write
 more than its fingerprinted output: up to about 31 GB in 600 s at scale 1 (deleted when the
 run is stopped).
+
+**Equality by value in the output check.** Every fingerprint is computed twice in the same
+pass: as written (`digest`) and with the numeric and boolean literals in canonical form
+(`digest_value`, `harness/ntnormalise.py --literals`, the rules of the judge). An output whose
+`digest` differs from the reference's but whose `digest_value` is the same is the same
+dataset by value: `equivalent` is `value` in `results/perf.csv` (and "value equality with ..."
+in the note), not wrong-output.
 
 ## Memory safety
 
