@@ -265,9 +265,12 @@ def run_one(workload, scale, engine, args, log):
     ok = [r for r in runs if r["status"] == "ok"]
     # an engine that writes a truncated or empty output with exit status 0
     # (SPARQL-Generate 2.2.0, intermittently): such a run is not a timing
-    if ok:
-        most = max(r["lines"] or 0 for r in ok)
-        short = [r for r in ok if (r["lines"] or 0) < most]
+    # only the runs whose lines were counted (the first good one, faa8547): a run
+    # not counted (lines None) is no short output
+    counted = [r for r in ok if r["lines"] is not None]
+    if counted:
+        most = max(r["lines"] for r in counted)
+        short = [r for r in counted if r["lines"] < most]
         if short:
             row["note"] = (row["note"] + " unstable output: %s lines over the runs" % "/".join(
                 str(r["lines"]) for r in ok)).strip()

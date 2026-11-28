@@ -117,10 +117,15 @@ class Commands(unittest.TestCase):
         job = {"rml_absolute": "/x/m.ttl"}
         cmd = E.BY_NAME["carml"].command(job, self.work, "12g")
         self.assertIn("-Xmx12g", cmd)
+        # CARML reads the mapping converted to the RML of the CG (empty cell = NULL)
+        self.assertEqual(cmd[cmd.index("-m") + 1], os.path.join(self.work, "mapping-core.rml.ttl"))
         self.assertEqual(cmd[cmd.index("-o") + 1], os.path.join(self.work, "out.nt"))
         cmd = E.BY_NAME["mappingweaver"].command(job, self.work, "12g")
         self.assertEqual(cmd[:2], ["sh", "-c"])
         self.assertTrue(cmd[2].endswith("> " + os.path.join(self.work, "out.nt")))
+        # MappingWeaver-java: the relative mapping in the working directory (an absolute
+        # source path is joined to the mapping's directory)
+        self.assertIn(os.path.join(self.work, "mapping-rel.rml.ttl"), cmd[2])
         self.assertEqual(E.BY_NAME["typhon"].output(self.work), os.path.join(self.work, "output.nq"))
         self.assertIn("mapping-core.rml.ttl", E.BY_NAME["typhon"].command(job, self.work, "12g"))
 

@@ -200,6 +200,8 @@ class RunOneDeletes(unittest.TestCase):
             self.assertEqual(row["status"], "ok")
             self.assertEqual(row["triples"], 3)
             self.assertEqual(len(row["digest"]), 64)
+            # the second run's lines are not counted: it is no short output
+            self.assertNotIn("unstable output", row["note"])
             self.assertIsNone(out)
             self.assertFalse(os.path.exists(os.path.join(d, "w", "1", "fake", "out.nt")))
             # an engine that translates: once per run, published apart

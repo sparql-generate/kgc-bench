@@ -461,10 +461,17 @@ class CEUR(Engine):
     """The engines of the KGCW Challenge 2026 report (harness.rmlengines.CEUR_ENGINES)
     on the RML mapping, with their default options: CARML (evaluator auto, and
     reactive; N-Quads, its default: the same lines without graph), MappingWeaver-java
-    (its standard output), Typhon-RML (output.nq in its directory). Typhon-RML reads
-    only the RML of the W3C CG: the legacy mapping converted to it
-    (harness.workloads.to_rml_core), untimed, as for BURP. RMLViewer is not run: the
-    GTFS mapping has no logical view (mappingweaver-rmlviewer = mappingweaver)."""
+    (its standard output), Typhon-RML (output.nq in its directory). Untimed preparations:
+    - Typhon-RML reads only the RML of the W3C CG, and CARML reads an empty CSV cell of
+      the legacy mapping as a value, not NULL ("Not a legal integer: " on an empty cell
+      typed xsd:integer): the legacy mapping converted to the RML of the CG, the empty
+      cell declared rml:null "" (harness.workloads.to_rml_core), as for BURP;
+    - MappingWeaver-java joins the path of a source to the directory of the mapping
+      (Paths.get(basePath, path), JSONPlanParser.parseFileAccess): an absolute path
+      fails ("does not exist"); the relative mapping in the working directory, with
+      the data files linked beside it.
+    RMLViewer is not run: the GTFS mapping has no logical view (mappingweaver-rmlviewer
+    = mappingweaver)."""
     lang = "rml"
 
     def __init__(self, name):
@@ -478,9 +485,17 @@ class CEUR(Engine):
 
     def prepare(self, job, work, xmx):
         os.makedirs(work, exist_ok=True)
-        if self.name == "typhon":
+        if self.name in ("typhon", "carml", "carml-reactive"):
             from harness.workloads import to_rml_core
             to_rml_core(job["rml_absolute"], os.path.join(work, "mapping-core.rml.ttl"))
+        if self.name.startswith("mappingweaver"):
+            link_data(job, work)
+            shutil.copy(job["rml_relative"], os.path.join(work, "mapping-rel.rml.ttl"))
+
+    def mapping(self, job, work):
+        if self.name.startswith("mappingweaver"):
+            return os.path.join(work, "mapping-rel.rml.ttl")
+        return os.path.join(work, "mapping-core.rml.ttl")
 
     def output(self, work):
         return os.path.join(work, "output.nq" if self.name == "typhon" else "out.nt")
@@ -488,7 +503,7 @@ class CEUR(Engine):
     def command(self, job, work, xmx):
         if self.name == "typhon":
             return rmlengines.command(self.name, "mapping-core.rml.ttl", None, heap=xmx)
-        cmd = rmlengines.command(self.name, job["rml_absolute"], self.output(work), heap=xmx)
+        cmd = rmlengines.command(self.name, self.mapping(job, work), self.output(work), heap=xmx)
         if self.name.startswith("mappingweaver"):
             return ["sh", "-c", " ".join(shlex.quote(c) for c in cmd) + " > " +
                     shlex.quote(self.output(work))]
