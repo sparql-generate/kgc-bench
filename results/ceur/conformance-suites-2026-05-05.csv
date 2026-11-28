@@ -1,0 +1,733 @@
+suite,case,format,error_expected,mode,engine,version,status,detail,status_strict
+rml-cc,RMLTC-CC-0001-Alt,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-Alt,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-Alt,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0001-Bag,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-Bag,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-Bag,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0001-List,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-List,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-List,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0001-Seq,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-Seq,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0001-Seq,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0002-Bag,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0002-Bag,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0002-Bag,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (3 vs 15 triples, 0 and 12 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> ""1""",FAIL
+rml-cc,RMLTC-CC-0002-List,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0002-List,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0002-List,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (3 vs 21 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ""9""",FAIL
+rml-cc,RMLTC-CC-0003-EB,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EB,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EB,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0003-EL,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EL,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EL,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0003-EL-BN,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EL-BN,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EL-BN,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a .): '<http://example.com/base/e/a> <http://example.com/ns#with> _:c/a .',FAIL
+rml-cc,RMLTC-CC-0003-EL-Named,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EL-Named,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-EL-Named,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/b> <http://example.com/ns#with> <http://example.com/base/c/b>; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ""3""",FAIL
+rml-cc,RMLTC-CC-0003-NEB,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-NEB,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-NEB,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0003-NEL,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-NEL,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-NEL,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0003-NELb,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-NELb,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0003-NELb,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0004-SM1,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM1,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM1,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0004-SM2,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM2,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM2,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0004-SM3,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM3,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM3,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0004-SM4,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM4,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM4,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0004-SM5,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM5,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0004-SM5,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0005-App1,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-App1,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-App1,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0005-App2,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-App2,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-App2,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0005-Car1,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-Car1,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-Car1,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0005-Car2,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-Car2,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0005-Car2,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0006-IT0,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0006-IT0,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0006-IT0,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0006-IT1,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-; missing: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:cb85b3ae3df230b4cdd505bc4091f9c049a7ede,FAIL
+rml-cc,RMLTC-CC-0006-IT1,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-; missing: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:cb85b3ae3df230b4cdd505bc4091f9c049a7ede,FAIL
+rml-cc,RMLTC-CC-0006-IT1,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (2 vs 14 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ""6""",FAIL
+rml-cc,RMLTC-CC-0006-IT2,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-; missing: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:cb85b3ae3df230b4cdd505bc4091f9c049a7ede,FAIL
+rml-cc,RMLTC-CC-0006-IT2,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-; missing: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:cb85b3ae3df230b4cdd505bc4091f9c049a7ede,FAIL
+rml-cc,RMLTC-CC-0006-IT2,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (2 vs 24 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> ""e""",FAIL
+rml-cc,RMLTC-CC-0006-IT3,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0006-IT3,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0006-IT3,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0006-IT4,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> ""5""; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_3> ""5""",FAIL
+rml-cc,RMLTC-CC-0006-IT4,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> ""5""; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_3> ""5""",FAIL
+rml-cc,RMLTC-CC-0006-IT4,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (2 vs 10 triples, 0 and 8 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> ""1""",FAIL
+rml-cc,RMLTC-CC-0006-IT5,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (15 vs 15 triples, 4 and 4 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> ""5""; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_5> ""5""",FAIL
+rml-cc,RMLTC-CC-0006-IT5,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (15 vs 15 triples, 4 and 4 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> ""5""; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_5> ""5""",FAIL
+rml-cc,RMLTC-CC-0006-IT5,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (2 vs 15 triples, 0 and 13 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> ""1""",FAIL
+rml-cc,RMLTC-CC-0007-NES,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0007-NES,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0007-NES,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0008-ROMa,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0008-ROMa,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0008-ROMa,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,graph (default) differs (3 vs 13 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da32d896105364774ffc2392ef60f0d2772e719f014; missing: _:cb1394c84deee705d6290fcf11f278c436aae6111f0c6aed0d421ba0f448610be66 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://example.com/Student/20/Serena%2,FAIL
+rml-cc,RMLTC-CC-0008-ROMb,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0008-ROMb,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0008-ROMb,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,graph (default) differs (3 vs 9 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da32d896105364774ffc2392ef60f0d2772e719f014; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://example.com/Student/30/Loena%20Hendrickx>,FAIL
+rml-cc,RMLTC-CC-0009-DUP-Bag,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0009-DUP-Bag,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0009-DUP-Bag,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0009-DUP-List,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0009-DUP-List,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0009-DUP-List,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0010-Lista,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0010-Lista,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0010-Lista,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-cc,RMLTC-CC-0010-Listb,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0010-Listb,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-cc,RMLTC-CC-0010-Listb,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a <http://example.com/base/g/1> .): '<http://example.com/base/e/a> <http://example.com/ns#with> _:l/a <http://example.com/base/g/1> .',FAIL
+rml-core,RMLTC0000-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0000-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0000-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0001a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0001a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0001a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0001b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0001b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0001b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0002a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0002a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0002a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0002b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0002b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0002b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0002e-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0002e-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-core,RMLTC0002e-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: be.ugent.idlab.knows.mappingweaver.exceptions.MappingException: File on path 'student2.json' does not exist!",PASS
+rml-core,RMLTC0002g-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-core,RMLTC0002g-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-core,RMLTC0002g-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",PASS
+rml-core,RMLTC0003c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0003c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0003c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0004a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0004a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0004a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0004b-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised: Caused by: io.carml.engine.TermGeneratorFactoryException: encountered term type LITERAL, which is not allowed for term map",PASS
+rml-core,RMLTC0004b-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised: Caused by: io.carml.engine.TermGeneratorFactoryException: encountered term type LITERAL, which is not allowed for term map",PASS
+rml-core,RMLTC0004b-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0005a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0005a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0005a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0006a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0006a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0006a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007d-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007d-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007d-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007e-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007e-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007e-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007f-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007f-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007f-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007g-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007g-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0007g-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0007h-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0007h-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0007h-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0008a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0008a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0008a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0008b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0008b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0008b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0008c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0008c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0008c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0009a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0009a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0009a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0009b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0009b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0009b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0010a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0010a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0010a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0010b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0010b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0010b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0010c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0010c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0010c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0011b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0011b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0011b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,timeout (120s),FAIL
+rml-core,RMLTC0012a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0012a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0012a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0012b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0012b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0012b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0012c-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0012c-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0012c-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0012d-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0012d-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0012d-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0012e-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0012e-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0012e-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0013a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0013a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0013a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0015a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0015a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0015a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0015b-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,no error raised,FAIL
+rml-core,RMLTC0015b-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,no error raised,FAIL
+rml-core,RMLTC0015b-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",PASS
+rml-core,RMLTC0019a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0019a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0019a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0019b-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0019b-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-core,RMLTC0019b-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,no error raised (empty output),FAIL
+rml-core,RMLTC0020a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0020a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0020a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0021a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0021a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0021a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0022a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0022b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0022c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0022d-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022d-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022d-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0022e-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022e-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0022e-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0023a-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023a-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023a-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0023b-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023b-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023b-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0023c-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023c-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023c-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0023d-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023d-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023d-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0023e-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023e-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0023e-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0023f-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0023f-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0023f-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0024a-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised: Caused by: io.carml.engine.TermGeneratorFactoryException: encountered constant value of type TypedLiteral, which is not allowed for this term map",PASS
+rml-core,RMLTC0024a-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised: Caused by: io.carml.engine.TermGeneratorFactoryException: encountered constant value of type TypedLiteral, which is not allowed for this term map",PASS
+rml-core,RMLTC0024a-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-core,RMLTC0025a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0025a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0025a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0025b-JSON,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-core,RMLTC0025b-JSON,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-core,RMLTC0025b-JSON,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",PASS
+rml-core,RMLTC0025c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0025c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0025c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0026a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0026b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0026c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0026d-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026d-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0026d-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0027a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0027a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0027a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0027b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0027b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0027b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person>",FAIL
+rml-core,RMLTC0027c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0027c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0027c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person>; missing: <http://example.com/Person/Zoë%20Krüger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person>",FAIL
+rml-core,RMLTC0028a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0028a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0028a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0028b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0028b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0028b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0028c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0028c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0028c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0029a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0029a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0029a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0030a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0030b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0030c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://example.com/resource/sport_100>; missing: -",FAIL
+rml-core,RMLTC0030d-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030d-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030d-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://example.com/resource/sport_100>; missing: -",FAIL
+rml-core,RMLTC0030e-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030e-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030e-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://example.com/resource/sport_200>; missing: -",FAIL
+rml-core,RMLTC0030f-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030f-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0030f-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://example.com/resource/sport_200>; missing: -",FAIL
+rml-core,RMLTC0031a-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0031a-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0031a-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0031b-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0031b-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0031b-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-core,RMLTC0031c-JSON,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0031c-JSON,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-core,RMLTC0031c-JSON,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0001-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0001-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0001-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",FAIL
+rml-fnml,RMLFNMLTC0002-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0002-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0002-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0003-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0003-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0003-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0004-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0004-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0004-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0005-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0005-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0005-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0007-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0007-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0007-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0008-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised, output correct: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14)",PASS
+rml-fnml,RMLFNMLTC0008-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised, output correct: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more",PASS
+rml-fnml,RMLFNMLTC0008-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0011-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0011-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0011-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0021-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0021-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0021-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0031-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0031-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0031-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0032-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-fnml,RMLFNMLTC0032-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-fnml,RMLFNMLTC0032-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/Serena> <http://xmlns.com/foaf/0.1/name> ""Serena""; missing: -",FAIL
+rml-fnml,RMLFNMLTC0041-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0041-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0041-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0051-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0051-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0051-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0061-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0061-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0061-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0071-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0071-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0071-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0081-CSV,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-fnml,RMLFNMLTC0081-CSV,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,FAIL
+rml-fnml,RMLFNMLTC0081-CSV,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-fnml,RMLFNMLTC0101-CSV,CSV,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-fnml,RMLFNMLTC0101-CSV,CSV,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-fnml,RMLFNMLTC0101-CSV,CSV,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,no error raised (empty output),FAIL
+rml-fnml,RMLFNMLTC0102-CSV,CSV,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-fnml,RMLFNMLTC0102-CSV,CSV,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-fnml,RMLFNMLTC0102-CSV,CSV,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",PASS
+rml-fnml,RMLFNMLTC0103-CSV,CSV,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-fnml,RMLFNMLTC0103-CSV,CSV,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-fnml,RMLFNMLTC0103-CSV,CSV,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,no error raised (empty output),FAIL
+rml-fnml,RMLFNMLTC0104-CSV,CSV,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-fnml,RMLFNMLTC0104-CSV,CSV,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-fnml,RMLFNMLTC0104-CSV,CSV,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,no error raised (empty output),FAIL
+rml-io,RMLSTC0001a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0001a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0001a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0001b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0001b/Friends-UTF16.json' as valid UTF-8 encode,FAIL
+rml-io,RMLSTC0001b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0001b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0002a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0002a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0002a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0002b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002b/Friends.json.gz' as valid UTF-8 encoded t,FAIL
+rml-io,RMLSTC0002b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0002b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",FAIL
+rml-io,RMLSTC0002c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002c/Friends.json.zip' as valid UTF-8 encoded ,FAIL
+rml-io,RMLSTC0002c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0002c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",FAIL
+rml-io,RMLSTC0002d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002d/Friends.json.tar.xz' as valid UTF-8 encod,FAIL
+rml-io,RMLSTC0002d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0002d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",FAIL
+rml-io,RMLSTC0002e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002e/Friends.json.tar.gz' as valid UTF-8 encod,FAIL
+rml-io,RMLSTC0002e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0002e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed.",FAIL
+rml-io,RMLSTC0003,NT,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-io,RMLSTC0003,NT,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-io,RMLSTC0003,NT,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",FAIL
+rml-io,RMLSTC0004a,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0004a,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0004a,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> """"",FAIL
+rml-io,RMLSTC0004b,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0004b,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0004b,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0004c,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0004c,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0004c,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0006b,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0006b,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0006b,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0007a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0007b,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007b,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007b,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0007c,XML,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007c,XML,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007c,XML,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0007d,XML,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007d,XML,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0007d,XML,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0008a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0008a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0008a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0008b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0008b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0008b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0009a,CSV,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,no error raised,FAIL
+rml-io,RMLSTC0009a,CSV,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,no error raised,FAIL
+rml-io,RMLSTC0009a,CSV,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,no error raised,FAIL
+rml-io,RMLSTC0010a,CSV,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result,PASS
+rml-io,RMLSTC0010a,CSV,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-io,RMLSTC0010a,CSV,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,no error raised,FAIL
+rml-io,RMLSTC0010b,CSV,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result,PASS
+rml-io,RMLSTC0010b,CSV,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-io,RMLSTC0010b,CSV,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,no error raised,FAIL
+rml-io,RMLSTC0011a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0011b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0011c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0011d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0011e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0011e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0012a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLSTC0012b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got [], expected ['None']",FAIL
+rml-io,RMLSTC0012c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got [], expected ['None']",FAIL
+rml-io,RMLSTC0012d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got [], expected ['None']",FAIL
+rml-io,RMLSTC0012e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLSTC0012e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLTTC0000,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0000,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0000,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-io,RMLTTC0001a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0001b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""; missing: -",FAIL
+rml-io,RMLTTC0001c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""; missing: -",FAIL
+rml-io,RMLTTC0001d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0001d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['http://example.org/PeopleGraph'], expected []",FAIL
+rml-io,RMLTTC0001e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""@en; missing: -",FAIL
+rml-io,RMLTTC0001e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""@en; missing: -",FAIL
+rml-io,RMLTTC0001e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""@en; missing: -",FAIL
+rml-io,RMLTTC0001f,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: -",FAIL
+rml-io,RMLTTC0001f,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: -",FAIL
+rml-io,RMLTTC0001f,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: -",FAIL
+rml-io,RMLTTC0002a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002f,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002f,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002f,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['http://example.org/PeopleGraph'], expected []",FAIL
+rml-io,RMLTTC0002g,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002g,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002g,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['http://example.org/PeopleGraph'], expected []",FAIL
+rml-io,RMLTTC0002h,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002h,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002h,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['http://example.org/PeopleGraph'], expected []",FAIL
+rml-io,RMLTTC0002i,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002i,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002i,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['http://example.org/PeopleGraph'], expected []",FAIL
+rml-io,RMLTTC0002j,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002j,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002j,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002k,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,target dump2.nq not written,FAIL
+rml-io,RMLTTC0002k,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,target dump2.nq not written,FAIL
+rml-io,RMLTTC0002k,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['http://example.org/PeopleGraph'], expected ['None']",FAIL
+rml-io,RMLTTC0002l,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002l,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002l,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002m,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002m,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002m,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002n,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002n,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002n,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0002o,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002o,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002o,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected []",FAIL
+rml-io,RMLTTC0002p,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""@en; missing: -",FAIL
+rml-io,RMLTTC0002p,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""@en; missing: -",FAIL
+rml-io,RMLTTC0002p,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> ""Monica Geller""@en; missing: -",FAIL
+rml-io,RMLTTC0002q,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33.0""^^<http://www.w3.org/2001/XMLSchema#double>; missing: -",FAIL
+rml-io,RMLTTC0002q,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33.0""^^<http://www.w3.org/2001/XMLSchema#double>; missing: -",FAIL
+rml-io,RMLTTC0002q,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33.0""^^<http://www.w3.org/2001/XMLSchema#double>; missing: -",FAIL
+rml-io,RMLTTC0002r,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002r,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0002r,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0003a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0003a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0003a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0004a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.jsonld: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.jsonld: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0004b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0004b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0004b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0004c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nt: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nt: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0004d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0004d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0004d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0004e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-io,RMLTTC0004e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),FAIL
+rml-io,RMLTTC0004e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0004f,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.rdfxml: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004f,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.rdfxml: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004f,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0004g,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.ttl: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004g,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.ttl: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0004g,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0005a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0005a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0005a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0005b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0005b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0005b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0006a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0006a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0006a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0006b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq.gz: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0006b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq.gz: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> ""33""",FAIL
+rml-io,RMLTTC0006b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0006c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,target dump1.nq.zip does not parse: File is not a zip file,FAIL
+rml-io,RMLTTC0006c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,target dump1.nq.zip does not parse: File is not a zip file,FAIL
+rml-io,RMLTTC0006c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0006d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq.tar.xz: different named graphs: got [], expected ['None']",FAIL
+rml-io,RMLTTC0006d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq.tar.xz: different named graphs: got [], expected ['None']",FAIL
+rml-io,RMLTTC0006d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0006e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq.tar.gz: different named graphs: got [], expected ['None']",FAIL
+rml-io,RMLTTC0006e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,FAIL,"target dump1.nq.tar.gz: different named graphs: got [], expected ['None']",FAIL
+rml-io,RMLTTC0006e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-io,RMLTTC0007a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0007a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-io,RMLTTC0007a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,FAIL,"different named graphs: got ['None'], expected []",FAIL
+rml-lv,RMLLVTC0000a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0000a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0000a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0000b,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0000b,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0000b,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0000c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0000c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0000c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0001a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0001b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0001c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0001d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0001d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0002a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0002a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0002a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0002b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0002b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0002b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0002c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0002c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0002c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0003a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0003a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0003a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0003b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0003b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0003b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0003c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0003c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0003c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0004a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0004b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0004c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0004d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0004d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0005a,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0005a,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-lv,RMLLVTC0005a,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,no error raised (empty output),FAIL
+rml-lv,RMLLVTC0005b,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0005b,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at reactor.core.publisher.Mono.block(Mono.java:1773) 		... 18 more,PASS
+rml-lv,RMLLVTC0005b,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,no error raised (empty output),FAIL
+rml-lv,RMLLVTC0005c,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised: Caused by: io.carml.logicalview.ViewIterationExpressionEvaluationException: Reference to iterable record key 'item' is not allowed; 'item' is not a referenceable key. Use its nested field names instead (e.g., 'item.fieldName')",PASS
+rml-lv,RMLLVTC0005c,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,"error raised: Caused by: io.carml.logicalview.ViewIterationExpressionEvaluationException: Reference to iterable record key 'item' is not allowed; 'item' is not a referenceable key. Use its nested field names instead (e.g., 'item.fieldName')",PASS
+rml-lv,RMLLVTC0005c,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,no error raised (empty output),FAIL
+rml-lv,RMLLVTC0006a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0006b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0006c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0006d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0006e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0006f,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006f,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0006f,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0007a,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0007a,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0007a,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0007b,CSV,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0007b,CSV,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0007b,CSV,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0007c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0007c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0007c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0008a,-,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.lang.StackOverflowError,PASS
+rml-lv,RMLLVTC0008a,-,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.lang.StackOverflowError,PASS
+rml-lv,RMLLVTC0008a,-,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,error raised: RecursionError: maximum recursion depth exceeded,PASS
+rml-lv,RMLLVTC0008b,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.lang.StackOverflowError,PASS
+rml-lv,RMLLVTC0008b,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.lang.StackOverflowError,PASS
+rml-lv,RMLLVTC0008b,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,error raised: RecursionError: maximum recursion depth exceeded,PASS
+rml-lv,RMLLVTC0008c,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.lang.StackOverflowError,PASS
+rml-lv,RMLLVTC0008c,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: Caused by: java.lang.StackOverflowError,PASS
+rml-lv,RMLLVTC0008c,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,error raised: RecursionError: maximum recursion depth exceeded,PASS
+rml-lv,RMLLVTC0008d,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0008d,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0008d,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,"error raised: Exception in thread ""main"" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload",PASS
+rml-lv,RMLLVTC0009a,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0009a,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0009a,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,error raised: ValueError: Duplicate field name 'name' in logical view.,PASS
+rml-lv,RMLLVTC0009b,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0009b,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0009b,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,error raised: ValueError: Duplicate field name 'name' between join fields and logical view fields.,PASS
+rml-lv,RMLLVTC0009c,JSON,True,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0009c,JSON,True,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,error raised: error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14),PASS
+rml-lv,RMLLVTC0009c,JSON,True,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,error raised: ValueError: Duplicate field name 'item' between join fields and logical view fields.,PASS
+rml-lv,RMLLVTC0010a,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010a,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010a,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0010b,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010b,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010b,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0010c,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010c,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010c,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0010d,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010d,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010d,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS
+rml-lv,RMLLVTC0010e,JSON,False,rml,carml,CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010e,JSON,False,rml,carml-reactive,CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e,PASS,,PASS
+rml-lv,RMLLVTC0010e,JSON,False,rml,mappingweaver-rmlviewer,MappingWeaver-java 0.3.0 + RMLViewer 2.0.0,PASS,,PASS

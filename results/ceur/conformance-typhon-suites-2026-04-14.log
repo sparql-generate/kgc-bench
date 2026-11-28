@@ -1,0 +1,119 @@
+rml-core        RMLTC0002a-JSON  rml        typhon           FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-core        RMLTC0002g-JSON  rml        typhon           FAIL no error raised
+rml-core        RMLTC0007c-JSON  rml        typhon           FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-core        RMLTC0007d-JSON  rml        typhon           FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-core        RMLTC0007e-JSON  rml        typhon           FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-core        RMLTC0007f-JSON  rml        typhon           FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-core        RMLTC0008a-JSON  rml        typhon           FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-core        RMLTC0008b-JSON  rml        typhon           FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-core        RMLTC0009b-JSON  rml        typhon           FAIL different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected
+rml-core        RMLTC0010c-JSON  rml        typhon           FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0010b-JSON  rml        typhon           FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0010a-JSON  rml        typhon           FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0011b-JSON  rml        typhon           FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-core        RMLTC0012a-JSON  rml        typhon           FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http:
+rml-core        RMLTC0012e-JSON  rml        typhon           FAIL Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the comple
+rml-core        RMLTC0019a-JSON  rml        typhon           FAIL graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/base/Carlos> <http://xmlns
+rml-core        RMLTC0019b-JSON  rml        typhon           FAIL no error raised
+rml-core        RMLTC0020a-JSON  rml        typhon           FAIL graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/base/Bob> <http://www.w3.o
+rml-core        RMLTC0022c-JSON  rml        typhon           FAIL graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> 
+rml-core        RMLTC0023b-JSON  rml        typhon           FAIL no error raised
+rml-core        RMLTC0024a-JSON  rml        typhon           FAIL no error raised
+rml-core        RMLTC0025a-JSON  rml        typhon           FAIL graph (default) differs (1 vs 3 triples, 1 and 3 apart); extra: <http://example.com/Student/Bob/Smith> <http:/
+rml-core        RMLTC0023f-JSON  rml        typhon           FAIL timeout (120s)
+rml-core        RMLTC0025b-JSON  rml        typhon           FAIL no error raised
+rml-core        RMLTC0025c-JSON  rml        typhon           FAIL graph (default) differs (1 vs 6 triples, 1 and 6 apart); extra: <http://example.com/Student/%5B%22Bob%22%2C%22
+rml-core        RMLTC0026a-JSON  rml        typhon           FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Jones> <http://example.com
+rml-core        RMLTC0026b-JSON  rml        typhon           FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.
+rml-core        RMLTC0027a-JSON  rml        typhon           FAIL Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.e
+rml-core        RMLTC0026c-JSON  rml        typhon           FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.
+rml-core        RMLTC0027b-JSON  rml        typhon           FAIL Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.e
+rml-core        RMLTC0026d-JSON  rml        typhon           FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.
+rml-core        RMLTC0027c-JSON  rml        typhon           FAIL graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BC
+rml-core        RMLTC0028a-JSON  rml        typhon           FAIL graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://exam
+rml-core        RMLTC0028b-JSON  rml        typhon           FAIL different named graphs: got ['graph:1'], expected ['None', 'graph:1']
+rml-core        RMLTC0028c-JSON  rml        typhon           FAIL graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://exam
+rml-core        RMLTC0030a-JSON  rml        typhon           FAIL graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <htt
+rml-core        RMLTC0030b-JSON  rml        typhon           FAIL graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <htt
+rml-core        RMLTC0030c-JSON  rml        typhon           FAIL graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <htt
+rml-core        RMLTC0030d-JSON  rml        typhon           FAIL graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <htt
+rml-core        RMLTC0030f-JSON  rml        typhon           FAIL graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <htt
+rml-core        RMLTC0029a-JSON  rml        typhon           FAIL timeout (120s)
+rml-core        RMLTC0030e-JSON  rml        typhon           FAIL graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <htt
+rml-io          RMLSTC0001a      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0002a      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0002b      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0002d      rml        typhon           FAIL Exception in thread "main" org.apache.velocity.exception.VelocityException: Reference $compressionMap[$source.
+rml-io          RMLSTC0002c      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0001b      rml        typhon           FAIL timeout (120s)
+rml-io          RMLSTC0002e      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0004a      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0003       rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0004b      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0006b      rml        typhon           FAIL Exception in thread "main" org.apache.velocity.exception.MethodInvocationException: Variable $dir has not been
+rml-io          RMLSTC0004c      rml        typhon           FAIL graph (default) differs (12 vs 10 triples, 7 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0007a      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0007b      rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0007d      rml        typhon           FAIL Exception in thread "main" org.apache.velocity.exception.VelocityException: Reference $inputMap[$source.ref_fo
+rml-io          RMLSTC0007c      rml        typhon           FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0008a      rml        typhon           FAIL graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0008b      rml        typhon           FAIL graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0009a      rml        typhon           FAIL no error raised
+rml-io          RMLSTC0011b      rml        typhon           FAIL output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at Engineering","Marketing"]" .):
+'  <
+rml-io          RMLSTC0010b      rml        typhon           FAIL no error raised
+rml-io          RMLSTC0011c      rml        typhon           FAIL output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at Bob Smith","Eve Davis","Sarah Lee"]
+rml-io          RMLSTC0011e      rml        typhon           FAIL output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at Python","JavaScript","AWS"]" .):
+' 
+rml-io          RMLSTC0012c      rml        typhon           FAIL graph (default) differs (4 vs 6 triples, 2 and 4 apart); extra: <http://example.org/25> <http://example.com/em
+rml-io          RMLSTC0012b      rml        typhon           FAIL graph (default) differs (2 vs 4 triples, 2 and 4 apart); extra: <http://example.org/25> <http://example.com/de
+rml-io          RMLSTC0012e      rml        typhon           FAIL graph (default) differs (6 vs 18 triples, 6 and 18 apart); extra: <http://example.org/Bob%20Smith> <http://exa
+rml-io          RMLTTC0001a      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0000       rml        typhon           FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0001b      rml        typhon           FAIL graph (default) differs (10 vs 5 triples, 10 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0001c      rml        typhon           FAIL graph (default) differs (10 vs 5 triples, 10 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002a      rml        typhon           FAIL Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.e
+rml-io          RMLTTC0001d      rml        typhon           FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0001e      rml        typhon           FAIL graph (default) differs (10 vs 5 triples, 10 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0001f      rml        typhon           FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0002b      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002c      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002e      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002d      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002f      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002g      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002i      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002h      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002j      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002k      rml        typhon           FAIL graph (default) differs (10 vs 5 triples, 10 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002l      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002m      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002n      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002o      rml        typhon           FAIL different named graphs: got ['http://example.org/PeopleGraph1'], expected []
+rml-io          RMLTTC0002q      rml        typhon           FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002p      rml        typhon           FAIL graph (default) differs (15 vs 5 triples, 15 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002r      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0003a      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004a      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004b      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004c      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004d      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004e      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004f      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004g      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0005a      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0005b      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006a      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006b      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006c      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006d      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006e      rml        typhon           FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0007a      rml        typhon           FAIL different named graphs: got ['None'], expected []
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-core        JSON  rml        typhon              34    42     0     0
+rml-io          CSV   rml        typhon               1     7     0     0
+rml-io          JSON  rml        typhon               4    57     0     0
+rml-io          NT    rml        typhon               0     1     0     0
+rml-io          XML   rml        typhon               0     2     0     0
+results/conformance.csv written (148 rows)
