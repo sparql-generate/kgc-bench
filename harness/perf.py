@@ -69,7 +69,8 @@ DEFAULT_SCALES.update({w: [1] for w in W.ALL if w.startswith("kgcw-")})
 ENGINE_ORDER = ["sg-java", "sg-java-nostream", "sg-java-translated", "sg-java-translated-tau",
                 "pysparql-generate", "pysparql-generate-translated", "pysparql-generate-translated-tau",
                 "morph-kgc", "morph-kgc-4p", "rmlmapper", "sdm-rdfizer", "rpt", "sparql-anything",
-                "rocketrml", "flexrml", "burp", "rmlstreamer", "shexml"]
+                "rocketrml", "flexrml", "burp", "rmlstreamer", "shexml",
+                "carml", "carml-reactive", "mappingweaver", "typhon"]
 # (workload, engine) pairs not run, with the reason
 SKIP = {}
 

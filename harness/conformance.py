@@ -73,7 +73,8 @@ from harness import ENGINES, HAND, RESULTS, RML2SG, ROOT, SUITES, VERSIONS, java
 from harness import database, rdfcompare, rmlengines, sandbox, sg
 
 SG_ENGINES = ("sg-java", "sg-java-2.1.0", "pysparql-generate")
-RML_ENGINES = ("rpt", "morph-kgc", "rmlmapper", "sdm-rdfizer") + rmlengines.NEW_RML_ENGINES
+RML_ENGINES = ("rpt", "morph-kgc", "rmlmapper", "sdm-rdfizer") + rmlengines.NEW_RML_ENGINES + \
+    rmlengines.CEUR_ENGINES + ("rmlmapper-rmlviewer",)
 MODES = {"hand": SG_ENGINES, "translated": SG_ENGINES, "rml": RML_ENGINES}
 
 # the KG-Construct CG modules: metadata.csv without data format nor base IRI,
@@ -424,10 +425,11 @@ def rml_steps(engine, work, base, db=None, expects_error=False):
         jar = os.path.join(ENGINES, "rpt-%s.jar" % VERSIONS["RPT_VERSION"])
         return [([java(), "-jar", jar, "rmltk", "rml", "to", "sparql", "mapping.ttl"], "queries.rq"),
                 ([java(), "-jar", jar, "integrate", "queries.rq", "--out-format", "nq"], OUTPUT)], out
-    if engine == "rmlmapper":
+    if engine in ("rmlmapper", "rmlmapper-rmlviewer"):
         jar = os.path.join(ENGINES, "rmlmapper-%s.jar" % VERSIONS["RMLMAPPER_VERSION"])
-        return [([java(), "-jar", jar, "-m", "mapping.ttl", "-o", OUTPUT, "-s", "nquads",
-                  "-b", base] + (STRICT["rmlmapper"] if expects_error else []), None)], out
+        steps, mapping = viewer_steps(engine, work)
+        return steps + [([java(), "-jar", jar, "-m", mapping, "-o", OUTPUT, "-s", "nquads",
+                          "-b", base] + (STRICT["rmlmapper"] if expects_error else []), None)], out
     if engine == "morph-kgc":
         with open(os.path.join(work, "config.ini"), "w", encoding="utf-8") as f:
             f.write("[CONFIGURATION]\noutput_file=%s\noutput_format=N-QUADS\n\n"
@@ -461,6 +463,15 @@ def rml_steps(engine, work, base, db=None, expects_error=False):
         # part files in a directory, merged into OUTPUT by run_rml_engine
         return [(rmlengines.command(engine, "mapping.ttl", "rmlstreamer-parts", base), None)], \
             os.path.join(work, "rmlstreamer-parts")
+    if engine in ("carml", "carml-reactive"):
+        return [(rmlengines.command(engine, os.path.join(work, "mapping.ttl"), out, base), None)], out
+    if engine in ("mappingweaver", "mappingweaver-rmlviewer"):
+        steps, mapping = viewer_steps(engine, work)
+        return steps + [(rmlengines.command(engine, mapping, OUTPUT, base), OUTPUT)], out
+    if engine == "typhon":
+        # Typhon-RML takes no base IRI (that of the mapping); it writes output.nq
+        return [(rmlengines.command(engine, "mapping.ttl", None), None)], \
+            os.path.join(work, "output.nq")
     if engine in rmlengines.NEW_RML_ENGINES:
         # RocketRML takes no base IRI (that of the mapping); FlexRML before 3.0
         # creates the directory of its output and fails on a bare file name
@@ -469,6 +480,18 @@ def rml_steps(engine, work, base, db=None, expects_error=False):
                                     "./" + OUTPUT if engine == "flexrml" else OUTPUT,
                                     None if engine == "rocketrml" else base), None)], out
     raise ValueError("unknown RML engine %s" % engine)
+
+
+def viewer_steps(engine, work):
+    """For an engine run after RMLViewer (rmlengines.VIEWER_ENGINES), on a mapping with
+    logical views: RMLViewer first, which materialises the views as JSON files and
+    rewrites the mapping without them (mapping_without_views.ttl), as in the KGCW
+    Challenge 2025 and 2026 reports. ([steps], the mapping the engine then reads)."""
+    if engine in rmlengines.VIEWER_ENGINES and rmlengines.has_logical_view(
+            os.path.join(work, "mapping.ttl")):
+        return [(rmlengines.rmlviewer() + ["--mapping", "mapping.ttl", "--output_dir", "."],
+                 None)], "mapping_without_views.ttl"
+    return [], "mapping.ttl"
 
 
 def new_rml(mapping):
@@ -616,7 +639,7 @@ def engine_version(engine):
         return "RPT " + VERSIONS.get("RPT_VERSION", "")
     if engine == "rmlmapper":
         return "RMLMapper " + VERSIONS.get("RMLMAPPER_VERSION", "")
-    if engine in rmlengines.NEW_RML_ENGINES:
+    if engine in rmlengines.NEW_RML_ENGINES + rmlengines.CEUR_ENGINES + ("rmlmapper-rmlviewer",):
         return rmlengines.LABEL[engine] + " " + rmlengines.version(engine)
     if engine in ("morph-kgc", "sdm-rdfizer"):
         # the version installed (and run), pinned in requirements.txt

@@ -29,6 +29,13 @@ import shutil
 from harness import ENGINES, ROOT, VERSIONS, java
 
 NEW_RML_ENGINES = ("rocketrml", "flexrml", "burp", "rmlstreamer")
+# the engines of the KGCW Challenge 2026 report (CEUR Vol-4245, paper16) that the
+# benchmark did not measure (scripts/build_ceur_engines.sh): CARML in its two
+# evaluators, MappingWeaver-java without and with RMLViewer, Typhon-RML
+CEUR_ENGINES = ("carml", "carml-reactive", "mappingweaver", "mappingweaver-rmlviewer", "typhon")
+# RMLMapper with RMLViewer before it (the KGCW Challenge 2025 entry "RMLMapper supported by
+# RML-view-to-CSV", RMLViewer being the successor of RML-view-to-CSV): conformance only
+VIEWER_ENGINES = ("mappingweaver-rmlviewer", "rmlmapper-rmlviewer")
 
 
 def node():
@@ -45,23 +52,62 @@ def path(engine):
         "burp": os.path.join(ENGINES, "burp-%s.jar" % v["BURP_VERSION"]),
         "rmlstreamer": os.path.join(ENGINES, "RMLStreamer-%s-standalone.jar" % v["RMLSTREAMER_VERSION"]),
         "shexml": os.path.join(ENGINES, "ShExML-%s.jar" % v["SHEXML_VERSION"]),
+        "carml": os.path.join(ENGINES, "carml-%s.jar" % v.get("CARML_VERSION", "")),
+        "carml-reactive": os.path.join(ENGINES, "carml-%s.jar" % v.get("CARML_VERSION", "")),
+        "mappingweaver": os.path.join(ENGINES, "mappingweaver-%s.jar" % v.get("MAPPINGWEAVER_VERSION", "")),
+        "mappingweaver-rmlviewer": os.path.join(ENGINES, "mappingweaver-%s.jar"
+                                                % v.get("MAPPINGWEAVER_VERSION", "")),
+        "typhon": os.path.join(ENGINES, "typhon-rml-%s.jar" % v.get("TYPHON_RML_VERSION", "")),
     }.get(engine, "")
+
+
+def rmlviewer():
+    """[python, rmlviewer.py] of RMLViewer (its venv, RMLVIEWER_PYTHON)."""
+    return [os.path.expanduser(VERSIONS.get("RMLVIEWER_PYTHON", "")), "-s",
+            os.path.join(ENGINES, "rmlviewer-%s" % VERSIONS.get("RMLVIEWER_VERSION", ""), "src",
+                         "rmlviewer.py")]
+
+
+def jbang():
+    return os.path.join(ENGINES, "jbang-%s" % VERSIONS.get("JBANG_VERSION", ""), "bin", "jbang")
 
 
 def available(engine):
     if engine == "rocketrml" and not os.path.exists(node()):
         return False
+    if engine == "rmlmapper-rmlviewer":
+        return all(os.path.exists(p) for p in rmlviewer()[::2]) and os.path.exists(
+            os.path.join(ENGINES, "rmlmapper-%s.jar" % VERSIONS["RMLMAPPER_VERSION"]))
+    if engine == "mappingweaver-rmlviewer" and not all(os.path.exists(p) for p in rmlviewer()[::2]):
+        return False
+    if engine == "typhon" and not os.path.exists(jbang()):
+        return False
     return os.path.exists(path(engine))
 
 
 def version(engine):
+    if engine == "mappingweaver-rmlviewer":
+        return "%s + RMLViewer %s" % (VERSIONS.get("MAPPINGWEAVER_VERSION", ""),
+                                      VERSIONS.get("RMLVIEWER_VERSION", ""))
+    if engine == "rmlmapper-rmlviewer":
+        return "%s + RMLViewer %s" % (VERSIONS.get("RMLMAPPER_VERSION", ""),
+                                      VERSIONS.get("RMLVIEWER_VERSION", ""))
+    if engine == "typhon":
+        return "%s (Camel JBang %s, Chimera %s)" % (VERSIONS.get("TYPHON_RML_VERSION", ""),
+                                                   VERSIONS.get("CAMEL_JBANG_VERSION", ""),
+                                                   VERSIONS.get("CHIMERA_VERSION", ""))
     key = {"rocketrml": "ROCKETRML_VERSION", "flexrml": "FLEXRML_VERSION", "burp": "BURP_VERSION",
-           "rmlstreamer": "RMLSTREAMER_VERSION", "shexml": "SHEXML_VERSION"}[engine]
+           "rmlstreamer": "RMLSTREAMER_VERSION", "shexml": "SHEXML_VERSION",
+           "carml": "CARML_VERSION", "carml-reactive": "CARML_VERSION",
+           "mappingweaver": "MAPPINGWEAVER_VERSION"}[engine]
     return VERSIONS.get(key, "")
 
 
 LABEL = {"rocketrml": "RocketRML", "flexrml": "FlexRML", "burp": "BURP",
-         "rmlstreamer": "RMLStreamer", "shexml": "ShExML"}
+         "rmlstreamer": "RMLStreamer", "shexml": "ShExML", "carml": "CARML",
+         "carml-reactive": "CARML-reactive", "mappingweaver": "MappingWeaver-java",
+         "mappingweaver-rmlviewer": "MappingWeaver-java", "typhon": "Typhon-RML",
+         "rmlmapper-rmlviewer": "RMLMapper"}
 
 
 def java_rmlstreamer():
@@ -101,7 +147,31 @@ def command(engine, mapping, output, base=None, heap=None, parallelism=None):
         return [java_rmlstreamer()] + xmx + ["-jar", path("rmlstreamer"), "toFile", "-m", mapping,
                                              "-o", output] + (["-i", base] if base else []) + (
                                                  ["-p", str(parallelism)] if parallelism else [])
+    if engine in ("carml", "carml-reactive"):
+        # as in its Dockerfile and the KROWN integration (carml-jar, branch rml-cg):
+        # --add-opens for Arrow (DuckDB), the mapping and the output as absolute paths
+        # (a bare file name fails: no parent directory), -r the directory of the sources
+        # of the legacy RML (a path literal); output N-Quads, its default
+        mapping, output = os.path.abspath(mapping), os.path.abspath(output)
+        return [java(), "--add-opens=java.base/java.nio=ALL-UNNAMED"] + xmx + [
+            "-jar", path(engine), "map"] + (["-E", "reactive"] if engine == "carml-reactive" else []) + [
+            "-m", mapping, "-r", os.path.dirname(mapping), "-o", output] + (["-b", base] if base else [])
+    if engine in ("mappingweaver", "mappingweaver-rmlviewer"):
+        # its output on the standard output (N-Quads), redirected by the caller
+        return [java()] + xmx + ["-jar", path(engine), "-m", mapping] + (["-i", base] if base else [])
+    if engine == "typhon":
+        # run in the directory of the mapping: route.xml, template.vm, output.nq there
+        return ["sh", os.path.join(ROOT, "scripts", "typhon", "typhon.sh"), ENGINES, java(), mapping] + (
+            [heap] if heap else [])
     raise ValueError("unknown engine %s" % engine)
+
+
+def has_logical_view(mapping):
+    """Whether a mapping declares an RML-LV logical view (RMLViewer materialises them)."""
+    try:
+        return "LogicalView" in open(mapping, encoding="utf-8").read()
+    except OSError:
+        return False
 
 
 def merge_parts(parts, output):
