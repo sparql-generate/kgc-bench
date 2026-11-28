@@ -178,7 +178,7 @@ def perf_md(rs, machines):
                         cell += ": %ss · %s MB" % (r["wall_s"], r["rss_mb"])
                     cells.append(cell)
                 elif r["status"] == "ok":
-                    mark = {"yes": " ✓", "no": " ✗", "count": " =", "reference": " (ref.)"}.get(r.get("equivalent", ""), "")
+                    mark = {"yes": " ✓", "value": " ✓ (by value)", "no": " ✗", "count": " =", "reference": " (ref.)"}.get(r.get("equivalent", ""), "")
                     t = row_translation_s(r)
                     run = ("%ss" % r["wall_s"]) if t is None else "%ss + %.2fs = %.2fs" % (
                         r["wall_s"], t, float(r["wall_s"]) + t)

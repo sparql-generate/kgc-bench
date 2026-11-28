@@ -14,9 +14,15 @@ import re
 import shutil
 import tempfile
 
+import rdflib
 from rdflib import BNode, Dataset, Graph, Literal, URIRef
 from rdflib.namespace import XSD
 from rdflib.compare import isomorphic, to_isomorphic, graph_diff
+
+# Literals as written: rdflib otherwise respells a valid lexical form canonically when it
+# parses it ("0"^^xsd:boolean read as "false"), so that equality by value would pass
+# unreported; the judge compares as written, then by value (equal_by_value).
+rdflib.NORMALIZE_LITERALS = False
 
 FORMATS = {".nq": "nquads", ".nt": "nquads", ".ttl": "turtle",
            ".trig": "trig", ".n3": "n3", ".rdf": "xml", ".rdfxml": "xml",
@@ -221,6 +227,96 @@ def _normalise(ds):
     return out
 
 
+# Equality by value (Maxime, 2026-11-28): the judge is strict on the definition of a
+# datatype rather than on the lexical forms of the expected outputs. A literal of one of
+# these XSD datatypes whose lexical form is valid for it is replaced by one canonical
+# spelling of its value, on both sides, before a second comparison: "3.4916E4" and
+# "34916" as xsd:double, "0" and "false" as xsd:boolean, "01" and "1" as xsd:integer.
+# A lexical form that the datatype refuses is left as it is, so it still differs: a
+# fault. A case that passes only so is reported (VALUE_EQUAL).
+VALUE_EQUAL = "value equality"
+_XSD = "http://www.w3.org/2001/XMLSchema#"
+_INTEGER_TYPES = {  # name: (min, max), None for no bound
+    "integer": (None, None), "nonNegativeInteger": (0, None), "positiveInteger": (1, None),
+    "nonPositiveInteger": (None, 0), "negativeInteger": (None, -1),
+    "long": (-2**63, 2**63 - 1), "int": (-2**31, 2**31 - 1), "short": (-2**15, 2**15 - 1),
+    "byte": (-128, 127), "unsignedLong": (0, 2**64 - 1), "unsignedInt": (0, 2**32 - 1),
+    "unsignedShort": (0, 2**16 - 1), "unsignedByte": (0, 255)}
+_RE_INT = re.compile(r"^[+-]?[0-9]+$")
+_RE_DEC = re.compile(r"^[+-]?([0-9]+(\.[0-9]*)?|\.[0-9]+)$")
+_RE_DBL = re.compile(r"^([+-]?([0-9]+(\.[0-9]*)?|\.[0-9]+)([eE][+-]?[0-9]+)?|[+-]?INF|NaN)$")
+
+
+def canonical_value(lexical, datatype):
+    """One spelling of the value of a literal of a numeric or boolean XSD datatype, or
+    None when the datatype is not one of them or the lexical form is not valid for it
+    (XML Schema 1.1 Part 2 lexical spaces; leading and trailing spaces are not
+    collapsed: whiteSpace facet aside, an RML output writes the form it computes)."""
+    if not datatype or not str(datatype).startswith(_XSD):
+        return None
+    t, v = str(datatype)[len(_XSD):], lexical
+    if t == "boolean":
+        return {"true": "true", "1": "true", "false": "false", "0": "false"}.get(v)
+    if t in _INTEGER_TYPES:
+        if not _RE_INT.match(v):
+            return None
+        n = int(v)
+        lo, hi = _INTEGER_TYPES[t]
+        if (lo is not None and n < lo) or (hi is not None and n > hi):
+            return None
+        return str(n)
+    if t == "decimal":
+        if not _RE_DEC.match(v):
+            return None
+        from decimal import Decimal
+        d = Decimal(v).normalize()
+        return "0" if d == 0 else format(d, "f")
+    if t in ("double", "float"):
+        if not _RE_DBL.match(v):
+            return None
+        if v.lstrip("+") == "INF":
+            return "INF"
+        if v in ("-INF", "NaN"):
+            return v
+        x = float(v)
+        if t == "float":
+            import struct
+            x = struct.unpack("f", struct.pack("f", x))[0] if abs(x) < 3.5e38 else x
+            return "%.9g" % x if x == x and abs(x) != float("inf") else ("INF" if x > 0 else "-INF")
+        return repr(x) if abs(x) != float("inf") else ("INF" if x > 0 else "-INF")
+    return None
+
+
+def value_normalise(ds):
+    """(dataset, n): ds with every valid numeric or boolean literal in its canonical
+    spelling (canonical_value), and the number of literals respelled."""
+    count = [0]
+
+    def n(t):
+        if isinstance(t, Literal) and t.datatype is not None:
+            c = canonical_value(str(t), t.datatype)
+            if c is not None and c != str(t):
+                count[0] += 1
+                return Literal(c, datatype=t.datatype)
+        return t
+    out = Dataset(default_union=False)
+    default = ds.default_context.identifier
+    for s, p, o, g in ds.quads((None, None, None, None)):
+        gid = g.identifier if hasattr(g, "identifier") else g
+        target = out.default_context if gid is None or gid == default else out.graph(gid)
+        target.add((s, p, n(o)))
+    return out, count[0]
+
+
+def equal_by_value(a, b):
+    """(True, n) when two datasets that are not isomorphic are once their numeric and
+    boolean literals are spelled canonically (n literals respelled on both sides)."""
+    na, ca = value_normalise(a)
+    nb, cb = value_normalise(b)
+    ok, _ = datasets_isomorphic(na, nb)
+    return ok, ca + cb
+
+
 # Skolem IRIs of earlier versions of rml2sparql-generate
 GENID = "https://w3id.org/sparql-generate/.well-known/genid/"
 
@@ -338,6 +434,11 @@ def riot():
 # \b, and \uXXXX for the others but \t \n \f \r, which riot escapes the same way
 _CANON_CTL = (r"perl -pe 's/\x08/\\b/g; "
               r"s/([\x00-\x07\x0B\x0E-\x1F\x7F])/sprintf(q(\\u%04X), ord $1)/ge'")
+VALUE_LEXICAL = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                             "scripts", "digest", "value_lexical.pl")
+# the fingerprint of an output without blank nodes: no limit before (None), a bound now
+# that a stage waits for the value fingerprint (a day: GTFS scale 1000 is tens of GB)
+DIGEST_TIMEOUT_S = 86400
 RDFC_TIMEOUT_S = 600   # the canonicalization of an output with blank nodes (in memory)
 
 
@@ -366,6 +467,8 @@ def digest(path, fmt="nt", rdfc_timeout=None, mem_cap=None):
     first.update(bnodes=first.pop("flag"), reason="")
     if not first["bnodes"]:
         return first
+    # the value fingerprint of a dataset with blank nodes would need RDFC-1.0 again
+    first["sha256_value"] = ""
     try:
         second = _digest(path, fmt, rdfc_timeout or RDFC_TIMEOUT_S, mem_cap)
         first.update(sha256=second["sha256"], quads=second["quads"])
@@ -393,20 +496,33 @@ def _digest(path, fmt, rdfc_timeout, mem_cap=None):
         node, script, pkg = rdfc_command()
         heap = perf.default_xmx()[:-1]   # 75 % of the memory limit, in MB
         canon = sort + " | %s --max-old-space-size=%s %s %s" % (_q(node), heap, _q(script), _q(pkg))
-    cmd = ("set -o pipefail; %s --nocheck --syntax=%s --output=nquads %s | %s%s%s"
-           " | awk -v f=%s '{print} /_:/ {b=1} END {print NR, b + 0 > f}' | sha256sum") % (
-        _q(riot()), syntax, _q(path), _CANON_CTL, canon, sort, _q(counts))
+    # the value fingerprint (sha256_value), in the same pass: the canonical N-Quads also
+    # go through scripts/digest/value_lexical.pl (numeric and boolean literals respelled
+    # by value), sorted and hashed apart; not for the RDFC-1.0 pass
+    vfile = counts + ".value"
+    value = "" if rdfc_timeout else " | tee >(perl %s%s | sha256sum > %s)" % (
+        _q(VALUE_LEXICAL), sort, _q(vfile))
+    cmd = ("set -o pipefail; %s --nocheck --syntax=%s --output=nquads %s | %s%s%s%s"
+           " | awk -v f=%s '{print} /_:/ {b=1} END {print NR, b + 0 > f}' | sha256sum%s") % (
+        _q(riot()), syntax, _q(path), _CANON_CTL, value, canon, sort, _q(counts),
+        "" if rdfc_timeout else "; s=$?; until [ -s %s ]; do sleep 0.1; done; exit $s" % _q(vfile))
     env = dict(os.environ, LC_ALL="C", JVM_ARGS="-Xmx2g",
                JAVA_HOME=os.path.dirname(os.path.dirname(java())))
+    sha_value = ""
     try:
-        r = sandbox.run(["bash", "-c", cmd], rdfc_timeout, env=env, mem_cap=mem_cap)
+        r = sandbox.run(["bash", "-c", cmd], rdfc_timeout or DIGEST_TIMEOUT_S, env=env,
+                        mem_cap=mem_cap)
         n = open(counts).read().split()
+        if os.path.exists(vfile):
+            sha_value = (open(vfile).read().split() or [""])[0]
     except OSError:
         n = []
     finally:
-        if os.path.exists(counts):
-            os.remove(counts)
+        for f in (counts, vfile):
+            if os.path.exists(f):
+                os.remove(f)
     if r["status"] != "ok" or len(n) != 2:
         raise RuntimeError("%s of %s: %s" % ("canonicalization" if rdfc_timeout else "digest",
                                              path, r["status"] + " " + r["stderr"][-300:]))
-    return {"sha256": r["stdout"].split()[0], "quads": int(n[0]), "flag": n[1] == "1"}
+    return {"sha256": r["stdout"].split()[0], "quads": int(n[0]), "flag": n[1] == "1",
+            "sha256_value": sha_value}

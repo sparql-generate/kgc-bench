@@ -220,6 +220,7 @@ def judge(case_dir, work, output, deskolemize=False):
     """(status, detail) of an output (and of the target files in work)
     against the case's expected outputs."""
     expected_main, targets = expected_outputs(case_dir)
+    by_value = []
     pairs = [(output, expected_main or "", "output")] + [
         (os.path.join(work, t), os.path.join(case_dir, t), "target " + t) for t in targets]
     for got_path, exp_path, what in pairs:
@@ -241,7 +242,14 @@ def judge(case_dir, work, output, deskolemize=False):
             rdfcompare.Dataset(default_union=False)
         ok, detail = rdfcompare.datasets_isomorphic(got, expected)
         if not ok:
+            # equal by value: a literal of the same value in another valid lexical form
+            same, n = rdfcompare.equal_by_value(got, expected)
+            if same:
+                by_value.append("%s %d literal%s" % (what, n, "s" if n != 1 else ""))
+                continue
             return "FAIL", detail if what == "output" else "%s: %s" % (what, detail)
+    if by_value:
+        return "PASS", "%s (%s)" % (rdfcompare.VALUE_EQUAL, ", ".join(by_value))
     return "PASS", ""
 
 
@@ -381,7 +389,7 @@ def lenient(case_dir, work, output, error, deskolemize=False):
         return "FAIL", error
     status, detail = judge(case_dir, work, output, deskolemize)
     if status == "PASS":
-        return "PASS", LENIENT + error
+        return "PASS", LENIENT + error + (" [%s]" % detail if detail else "")
     return "FAIL", error
 
 
@@ -762,6 +770,9 @@ def publish(row):
     if not row.get("status_strict"):
         row["status_strict"] = row.get("status", "")
     row["status"] = empty_is_error(row, "status_strict")
+    # a case that passes only by equality of value (rdfcompare.VALUE_EQUAL)
+    row["by_value"] = "yes" if row["status"] == "PASS" and \
+        rdfcompare.VALUE_EQUAL in (row.get("detail") or "") else ""
     row.pop("status_empty_is_error", None)
     return row
 
@@ -785,7 +796,7 @@ def write(rows, per_case=False):
     (suite, case, mode, engine) are replaced."""
     path = os.path.join(RESULTS, "conformance.csv")
     fields = ["suite", "case", "format", "error_expected", "mode", "engine",
-              "version", "status", "detail", "status_strict"]
+              "version", "status", "detail", "status_strict", "by_value"]
     keep = []
     key = (lambda r: (r["suite"], r["case"], r["mode"], r["engine"])) if per_case else \
         (lambda r: (r["suite"], r["mode"], r["engine"]))

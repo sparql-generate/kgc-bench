@@ -213,7 +213,7 @@ def run_one(workload, scale, engine, args, log):
            "version": engine_version(engine), "runs": 0, "status": "", "wall_s": "",
            "wall_median_s": "", "rss_mb": "", "triples": "", "equivalent": "",
            "note": "", "mem_cap": sandbox.resolve() or "none", "campaign": args.campaign or "",
-           "digest": "", "time_limit_s": time_limit(args, scale)}
+           "digest": "", "digest_value": "", "time_limit_s": time_limit(args, scale)}
     try:
         engine.prepare(job, ework, args.xmx)
     except Exception as e:
@@ -268,7 +268,8 @@ def run_one(workload, scale, engine, args, log):
             row_counts["lines"] = lines
             try:
                 d = rdfcompare.digest(out, engine.out_format)
-                row_counts.update(triples=d["quads"], digest=d["sha256"], reason=d["reason"])
+                row_counts.update(triples=d["quads"], digest=d["sha256"], reason=d["reason"],
+                                  digest_value=d.get("sha256_value", ""))
             except RuntimeError as e:
                 row_counts.update(triples=None, invalid=str(e)[-200:])
         if status == "ok" and not keep_output(args, row_counts):
@@ -293,6 +294,7 @@ def run_one(workload, scale, engine, args, log):
                wall_median_s=walls[len(walls) // 2])
     row["triples"] = row_counts.get("triples")
     row["digest"] = row_counts.get("digest", "")
+    row["digest_value"] = row_counts.get("digest_value", "")
     row.update(translation_columns(translations))
     if row_counts.get("reason"):
         row["note"] = (row["note"] + " no fingerprint: " + row_counts["reason"]).strip()
@@ -339,11 +341,19 @@ def check_scale(rows, wname, scale, outputs, args):
     if refrow is not None and refrow in srows:
         refrow["equivalent"] = "reference"
     for x in srows:
-        if args.no_check or refrow is None or x is refrow or x.get("equivalent") in ("yes", "no"):
+        if args.no_check or refrow is None or x is refrow or x.get("equivalent") in ("yes", "no", "value"):
             continue
         detail = ""
         if x.get("digest") and refrow.get("digest"):
             ok = x["digest"] == refrow["digest"]
+            if not ok and x.get("digest_value") and x["digest_value"] == refrow.get("digest_value"):
+                # equal by value (rdfcompare.VALUE_EQUAL): the same literals in other
+                # lexical forms valid for their datatypes
+                x["equivalent"] = "value"
+                x["note"] = ((x.get("note") or "") + " %s with %s" % (
+                    rdfcompare.VALUE_EQUAL, refrow["engine"])).strip()
+                print("  check %-20s vs %s: value" % (x["engine"], refrow["engine"]), flush=True)
+                continue
             if not ok:
                 detail = "fingerprint differs: %s triples, %s for %s" % (
                     x.get("triples"), refrow.get("triples"), refrow["engine"])
@@ -643,7 +653,7 @@ def main(argv=None):
 
 FIELDS = ["workload", "scale", "engine", "version", "status", "viable", "runs", "wall_s",
           "wall_median_s", "rss_mb", "mem_cap", "triples", "equivalent", "note", "date",
-          "campaign", "digest", "time_limit_s", "translation_s", "translation_min_s",
+          "campaign", "digest", "digest_value", "time_limit_s", "translation_s", "translation_min_s",
           "translation_max_s"]
 
 
