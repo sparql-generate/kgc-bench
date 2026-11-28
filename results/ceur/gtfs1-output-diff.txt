@@ -1,0 +1,45 @@
+GTFS scale 1: outputs compared with Morph-KGC 2.10.0 after riot (N-Quads), distinct triples, 2026-11-28
+(run by capped.sh; outputs not kept)
+
+== typhon: 182746 triples only in typhon, 182746 only in Morph-KGC; by predicate:
+  60904 <http://vocab.gtfs.org/terms#distanceTraveled>
+  59802 <http://www.w3.org/2003/01/geo/wgs84_pos#long>
+  59802 <http://www.w3.org/2003/01/geo/wgs84_pos#lat>
+   1264 <http://xmlns.com/foaf/0.1/page>
+    855 <http://vocab.gtfs.org/terms#exactTimes>
+     70 <http://vocab.gtfs.org/terms#dateAddition>
+     13 <http://vocab.gtfs.org/terms#routeUrl>
+      5 <http://vocab.gtfs.org/terms#wednesday>
+      5 <http://vocab.gtfs.org/terms#tuesday>
+      5 <http://vocab.gtfs.org/terms#thursday>
+      5 <http://vocab.gtfs.org/terms#sunday>
+      5 <http://vocab.gtfs.org/terms#saturday>
+      5 <http://vocab.gtfs.org/terms#monday>
+      5 <http://vocab.gtfs.org/terms#friday>
+      1 <http://vocab.gtfs.org/terms#fareUrl>
+examples (typhon, then Morph-KGC):
+<http://transport.linkeddata.es/madrid/metro/shape_point/00000000000000000001-1000016> <http://vocab.gtfs.org/terms#distanceTraveled> "3.4916E4"^^<http://www.w3.org/2001/XMLSchema#double> .
+<http://transport.linkeddata.es/madrid/metro/shape_point/00000000000000000001-1000016> <http://vocab.gtfs.org/terms#distanceTraveled> "34916"^^<http://www.w3.org/2001/XMLSchema#double> .
+<http://transport.linkeddata.es/madrid/metro/calendar_date_rule/00000000000000000001-2017-01-06> <http://vocab.gtfs.org/terms#dateAddition> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://transport.linkeddata.es/madrid/metro/calendar_date_rule/00000000000000000001-2017-01-06> <http://vocab.gtfs.org/terms#dateAddition> "0"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://transport.linkeddata.es/madrid/agency/00000000000000000001> <http://xmlns.com/foaf/0.1/page> "http://www.crtm.es" .
+<http://transport.linkeddata.es/madrid/agency/00000000000000000001> <http://xmlns.com/foaf/0.1/page> <http://www.crtm.es> .
+
+== carml: 181468 triples only in carml, 181468 only in Morph-KGC; by predicate:
+  60904 <http://vocab.gtfs.org/terms#distanceTraveled>
+  59802 <http://www.w3.org/2003/01/geo/wgs84_pos#long>
+  59802 <http://www.w3.org/2003/01/geo/wgs84_pos#lat>
+    855 <http://vocab.gtfs.org/terms#exactTimes>
+     70 <http://vocab.gtfs.org/terms#dateAddition>
+      5 <http://vocab.gtfs.org/terms#wednesday>
+      5 <http://vocab.gtfs.org/terms#tuesday>
+      5 <http://vocab.gtfs.org/terms#thursday>
+      5 <http://vocab.gtfs.org/terms#sunday>
+      5 <http://vocab.gtfs.org/terms#saturday>
+      5 <http://vocab.gtfs.org/terms#monday>
+      5 <http://vocab.gtfs.org/terms#friday>
+examples (carml, then Morph-KGC):
+<http://transport.linkeddata.es/madrid/metro/shape_point/00000000000000000001-1000016> <http://vocab.gtfs.org/terms#distanceTraveled> "3.4916E4"^^<http://www.w3.org/2001/XMLSchema#double> .
+<http://transport.linkeddata.es/madrid/metro/shape_point/00000000000000000001-1000016> <http://vocab.gtfs.org/terms#distanceTraveled> "34916"^^<http://www.w3.org/2001/XMLSchema#double> .
+<http://transport.linkeddata.es/madrid/metro/calendar_date_rule/00000000000000000001-2017-01-06> <http://vocab.gtfs.org/terms#dateAddition> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://transport.linkeddata.es/madrid/metro/calendar_date_rule/00000000000000000001-2017-01-06> <http://vocab.gtfs.org/terms#dateAddition> "0"^^<http://www.w3.org/2001/XMLSchema#boolean> .

@@ -1,0 +1,58 @@
+capped.sh: queued behind 1795888175295339750-2923052 (pilotage/bin/queue.sh)
+memory cap: 16G per process, 21474836480 for slice agents-ceur.slice
+machine: {"date": "2026-11-28T19:11:37", "host": "FAYOL-LEFRANCOI", "cpu": "Intel(R) Xeon(R) W-11955M CPU @ 2.60GHz", "cpus": 16, "ram_gb": 62.0, "kernel": "6.14.0-37-generic", "os": "Ubuntu 24.04.5 LTS", "java": "openjdk version \"21.0.13.1\" 2026-11-17", "python": "3.12.3", "loadavg": ["23.39", "11.12", "15.69"], "mem_available_gb": 44.0, "mem_cap": "16G", "busy": [{"pid": 5682, "name": "java", "cpu": 0, "rss_gb": 1.7, "cmd": "/opt/java/openjdk/bin/java --add-exports jdk.management.agent/jdk.internal.agent"}], "cpus_allowed": "all", "limits": {"memory": "16G", "time_s": 600, "time_s_at": [], "xmx": "12288m"}}
+== gtfs scale 1
+  morph-kgc
+    run 1: ok 5.13s 633.2 MB
+    run 2: ok 4.25s 648.7 MB
+    run 3: ok 4.36s 603.8 MB
+  morph-kgc            ok    best 4.251s  peak 648.7 MB  395953 triples  
+  carml
+    run 1: ok 190.16s 3822.2 MB
+    run 2: ok 207.42s 4126.2 MB
+    run 3: ok 194.64s 4010.4 MB
+  carml                ok    best 190.16s  peak 3822.2 MB  395953 triples  
+  carml-reactive
+    run 1: ok 192.72s 2213.0 MB
+    run 2: ok 169.45s 1985.0 MB
+    run 3: ok 184.26s 2112.5 MB
+  carml-reactive       ok    best 169.449s  peak 1985.0 MB  395953 triples  
+  typhon
+    run 1: ok 10.61s 1066.3 MB
+    run 2: ok 10.54s 1011.3 MB
+    run 3: error 1.24s 245.7 MB
+  typhon               ok    best 10.539s  peak 1011.3 MB  395953 triples  ... 1 more
+  mappingweaver
+    run 1: timeout 600.93s 13684.7 MB
+  mappingweaver        DNF   best s  peak  MB   triples  SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+  check carml                vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+  check carml-reactive       vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+  check typhon               vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+== gtfs-inverted scale 1
+  morph-kgc
+    run 1: ok 4.08s 650.5 MB
+    run 2: ok 7.26s 632.1 MB
+    run 3: ok 6.32s 629.0 MB
+  morph-kgc            ok    best 4.083s  peak 650.5 MB  395953 triples  
+  carml
+    run 1: ok 11.72s 2404.4 MB
+    run 2: ok 16.07s 2470.7 MB
+    run 3: ok 10.71s 2706.1 MB
+  carml                ok    best 10.705s  peak 2706.1 MB  395953 triples  
+  carml-reactive
+    run 1: ok 10.66s 1384.7 MB
+    run 2: ok 11.63s 1383.7 MB
+    run 3: ok 10.86s 1390.0 MB
+  carml-reactive       ok    best 10.665s  peak 1384.7 MB  395953 triples  
+  typhon
+    run 1: ok 10.95s 1134.7 MB
+    run 2: ok 10.89s 1085.2 MB
+    run 3: ok 10.82s 949.8 MB
+  typhon               ok    best 10.818s  peak 949.8 MB  395953 triples  
+  mappingweaver
+    run 1: timeout 600.94s 13541.2 MB
+  mappingweaver        DNF   best s  peak  MB   triples  SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+  check carml                vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+  check carml-reactive       vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+  check typhon               vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+results/perf.csv, results/machine.json written
