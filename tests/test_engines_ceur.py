@@ -114,11 +114,13 @@ class Commands(unittest.TestCase):
         self.assertEqual(rmlengines.command("typhon", "m.ttl", None, heap="12g")[-1], "12g")
 
     def test_perf_commands(self):
-        job = {"rml_absolute": "/x/m.ttl"}
+        job = {"rml_absolute": "/x/m.ttl", "rml_relative": "/x/r.ttl", "data": "/d"}
         cmd = E.BY_NAME["carml"].command(job, self.work, "12g")
         self.assertIn("-Xmx12g", cmd)
         # CARML reads the mapping converted to the RML of the CG (empty cell = NULL)
         self.assertEqual(cmd[cmd.index("-m") + 1], os.path.join(self.work, "mapping-core.rml.ttl"))
+        # its relative sources resolved against the data directory
+        self.assertEqual(cmd[cmd.index("-r") + 1], "/d")
         self.assertEqual(cmd[cmd.index("-o") + 1], os.path.join(self.work, "out.nt"))
         cmd = E.BY_NAME["mappingweaver"].command(job, self.work, "12g")
         self.assertEqual(cmd[:2], ["sh", "-c"])

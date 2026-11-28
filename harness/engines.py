@@ -486,8 +486,11 @@ class CEUR(Engine):
     def prepare(self, job, work, xmx):
         os.makedirs(work, exist_ok=True)
         if self.name in ("typhon", "carml", "carml-reactive"):
+            # CARML joins -r and the path of a source, even an absolute one: the relative
+            # mapping, -r the data directory (as in its KROWN integration)
             from harness.workloads import to_rml_core
-            to_rml_core(job["rml_absolute"], os.path.join(work, "mapping-core.rml.ttl"))
+            to_rml_core(job["rml_relative" if self.name.startswith("carml") else "rml_absolute"],
+                        os.path.join(work, "mapping-core.rml.ttl"))
         if self.name.startswith("mappingweaver"):
             link_data(job, work)
             shutil.copy(job["rml_relative"], os.path.join(work, "mapping-rel.rml.ttl"))
@@ -503,7 +506,8 @@ class CEUR(Engine):
     def command(self, job, work, xmx):
         if self.name == "typhon":
             return rmlengines.command(self.name, "mapping-core.rml.ttl", None, heap=xmx)
-        cmd = rmlengines.command(self.name, self.mapping(job, work), self.output(work), heap=xmx)
+        cmd = rmlengines.command(self.name, self.mapping(job, work), self.output(work), heap=xmx,
+                                 sources=job.get("data") if self.name.startswith("carml") else None)
         if self.name.startswith("mappingweaver"):
             return ["sh", "-c", " ".join(shlex.quote(c) for c in cmd) + " > " +
                     shlex.quote(self.output(work))]

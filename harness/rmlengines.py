@@ -130,10 +130,11 @@ def node_heap(heap):
 RMLSTREAMER_PARALLELISM = 8
 
 
-def command(engine, mapping, output, base=None, heap=None, parallelism=None):
+def command(engine, mapping, output, base=None, heap=None, parallelism=None, sources=None):
     """The command that runs an RML engine on a mapping, writing output (for
     RMLStreamer: a directory of part files, see merge_parts); parallelism:
-    RMLStreamer's -p."""
+    RMLStreamer's -p; sources: CARML's -r, the directory its relative source paths
+    are resolved against (default: the mapping's)."""
     xmx = ["-Xmx" + heap] if heap else []
     if engine == "rocketrml":
         return [node()] + node_heap(heap) + [os.path.join(ROOT, "scripts", "rocketrml", "rocketrml.js"),
@@ -155,7 +156,7 @@ def command(engine, mapping, output, base=None, heap=None, parallelism=None):
         mapping, output = os.path.abspath(mapping), os.path.abspath(output)
         return [java(), "--add-opens=java.base/java.nio=ALL-UNNAMED"] + xmx + [
             "-jar", path(engine), "map"] + (["-E", "reactive"] if engine == "carml-reactive" else []) + [
-            "-m", mapping, "-r", os.path.dirname(mapping), "-o", output] + (["-b", base] if base else [])
+            "-m", mapping, "-r", sources or os.path.dirname(mapping), "-o", output] + (["-b", base] if base else [])
     if engine in ("mappingweaver", "mappingweaver-rmlviewer"):
         # its output on the standard output (N-Quads), redirected by the caller
         return [java()] + xmx + ["-jar", path(engine), "-m", mapping] + (["-i", base] if base else [])
