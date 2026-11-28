@@ -1,0 +1,212 @@
+rml-test-cases  RMLTC0001b-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0001b-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0001b-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0002a-JSON  rml        mappingweaver    FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases  RMLTC0002b-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0002b-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0002b-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0003c-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0003c-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0003c-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0007c-JSON  rml        mappingweaver    FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007d-JSON  rml        mappingweaver    FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007e-JSON  rml        mappingweaver    FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007f-JSON  rml        mappingweaver    FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007g-CSV   rml        mappingweaver    FAIL different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None']
+rml-test-cases  RMLTC0007g-JSON  rml        mappingweaver    FAIL different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None']
+rml-test-cases  RMLTC0007g-XML   rml        mappingweaver    FAIL different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None']
+rml-test-cases  RMLTC0008a-JSON  rml        mappingweaver    FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases  RMLTC0008b-JSON  rml        mappingweaver    FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-test-cases  RMLTC0009a-JSON  rml        mappingweaver    FAIL graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/stude
+rml-test-cases  RMLTC0009a-XML   rml        mappingweaver    FAIL graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/stude
+rml-test-cases  RMLTC0009a-CSV   rml        mappingweaver    FAIL graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/stude
+rml-test-cases  RMLTC0009b-CSV   rml        mappingweaver    FAIL different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected
+rml-test-cases  RMLTC0009b-XML   rml        mappingweaver    FAIL different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected
+rml-test-cases  RMLTC0009b-JSON  rml        mappingweaver    FAIL different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected
+rml-test-cases  RMLTC0010c-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0010c-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0010c-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0012a-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0012a-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0012a-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0012b-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0012b-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0012b-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0011b-JSON  rml        mappingweaver    FAIL error (exit code 239): SLF4J: No SLF4J providers were found.
+SLF4J: Defaulting to no-operation (NOP) logger im
+rml-test-cases  RMLTC0020a-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0020a-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0020a-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0020b-CSV   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0020b-JSON  rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-test-cases  RMLTC0020b-XML   rml        mappingweaver    FAIL output does not parse: Invalid line (Subject must be uriref or nodeID):
+'term_type_soph: Iri(IriRef("http://ww
+rml-core        RMLTC0027b-JSON  rml        mappingweaver    FAIL graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%2
+rml-core        RMLTC0027c-JSON  rml        mappingweaver    FAIL graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BC
+rml-core        RMLTC0030d-JSON  rml        mappingweaver    FAIL graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <ht
+rml-core        RMLTC0030c-JSON  rml        mappingweaver    FAIL graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <ht
+rml-core        RMLTC0030e-JSON  rml        mappingweaver    FAIL graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <ht
+rml-core        RMLTC0030f-JSON  rml        mappingweaver    FAIL graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <ht
+rml-io          RMLSTC0004a      rml        mappingweaver    FAIL graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://x
+rml-io          RMLTTC0001f      rml        mappingweaver    FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0005b      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0001c      rml        mappingweaver    FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0002l      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006d      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004a      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0010a      rml        mappingweaver    FAIL no error raised
+rml-io          RMLTTC0007a      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002q      rml        mappingweaver    FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0004c      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0002d      rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-io          RMLSTC0002e      rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-io          RMLTTC0002k      rml        mappingweaver    FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected ['None']
+rml-io          RMLTTC0005a      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004d      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0001d      rml        mappingweaver    FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0002g      rml        mappingweaver    FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0001b      rml        mappingweaver    FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0006c      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006a      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0001a      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0012b      rml        mappingweaver    FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0002c      rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-io          RMLTTC0002i      rml        mappingweaver    FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0002r      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0012c      rml        mappingweaver    FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0003       rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-io          RMLTTC0002p      rml        mappingweaver    FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002a      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004f      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0012d      rml        mappingweaver    FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002o      rml        mappingweaver    FAIL different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected [
+rml-io          RMLTTC0004g      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002b      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0003a      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002n      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002c      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002d      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0006a      rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-io          RMLTTC0002m      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0010b      rml        mappingweaver    FAIL no error raised
+rml-io          RMLSTC0002b      rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-io          RMLTTC0002j      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004e      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002e      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006e      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0001e      rml        mappingweaver    FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0004b      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006b      rml        mappingweaver    FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002f      rml        mappingweaver    FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0002h      rml        mappingweaver    FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected []
+rml-fnml        RMLFNMLTC0001-CSV rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-fnml        RMLFNMLTC0032-CSV rml        mappingweaver    FAIL graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/Serena> <http://xmlns.com/
+rml-fnml        RMLFNMLTC0200    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0009-DUP-Bag rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0001-Bag rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0005-Car2 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0001-Alt rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0001-List rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0006-IT3 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0002-Bag rml        mappingweaver    FAIL graph (default) differs (3 vs 15 triples, 0 and 12 apart); extra: -; missing: <http://example.com/base/c/a> <h
+rml-cc          RMLTC-CC-0003-EL-BN rml        mappingweaver    FAIL output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a .):
+'<http://example.com/base/e/
+rml-cc          RMLTC-CC-0004-SM5 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0006-IT4 rml        mappingweaver    FAIL graph (default) differs (2 vs 10 triples, 0 and 8 apart); extra: -; missing: <http://example.com/base/c/a> <ht
+rml-cc          RMLTC-CC-0004-SM2 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0009-DUP-List rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0004-SM3 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0004-SM4 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0006-IT5 rml        mappingweaver    FAIL graph (default) differs (2 vs 15 triples, 0 and 13 apart); extra: -; missing: <http://example.com/base/c/a> <h
+rml-cc          RMLTC-CC-0010-Lista rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0005-App2 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0003-NELb rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0003-NEL rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0003-NEB rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0001-Seq rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0006-IT0 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0005-Car1 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0006-IT2 rml        mappingweaver    FAIL graph (default) differs (2 vs 24 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-n
+rml-cc          RMLTC-CC-0007-NES rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0004-SM1 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0003-EB rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0003-EL rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0008-ROMa rml        mappingweaver    FAIL graph (default) differs (3 vs 13 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://exa
+rml-cc          RMLTC-CC-0006-IT1 rml        mappingweaver    FAIL graph (default) differs (2 vs 14 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-n
+rml-cc          RMLTC-CC-0008-ROMb rml        mappingweaver    FAIL graph (default) differs (3 vs 9 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://exam
+rml-cc          RMLTC-CC-0002-List rml        mappingweaver    FAIL graph (default) differs (3 vs 21 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-n
+rml-cc          RMLTC-CC-0005-App1 rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC003a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC006b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC005b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0003-EL-Named rml        mappingweaver    FAIL graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/b> <http://example.com/ns#with> <h
+rml-star        RMLSTARTC004a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC001b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC007a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC008b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC002b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC006a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC003b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC005a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC001a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC004b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-cc          RMLTC-CC-0010-Listb rml        mappingweaver    FAIL output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a <http://example.com/base/g/1> .)
+rml-star        RMLSTARTC002a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC008a    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-star        RMLSTARTC007b    rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string pani
+rml-lv          RMLLVTC0006a     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0006b     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0006c     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0006d     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0006e     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0006f     rml        mappingweaver    FAIL graph (default) differs (3 vs 5 triples, 1 and 3 apart); extra: <http://example.org/person/1> <http://example.
+rml-lv          RMLLVTC0007a     rml        mappingweaver    FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0007b     rml        mappingweaver    FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0007c     rml        mappingweaver    FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0009b     rml        mappingweaver    FAIL no error raised
+rml-lv          RMLLVTC0010a     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0010b     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0010c     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0010e     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+rml-lv          RMLLVTC0010d     rml        mappingweaver    FAIL Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: 
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-cc          JSON  rml        mappingweaver        0    35     0     0
+rml-core        JSON  rml        mappingweaver       70     6     0     0
+rml-fnml        -     rml        mappingweaver        1     1     0     0
+rml-fnml        CSV   rml        mappingweaver       18     2     0     0
+rml-io          CSV   rml        mappingweaver        5     4     0     0
+rml-io          JSON  rml        mappingweaver       14    47     0     0
+rml-io          NT    rml        mappingweaver        0     1     0     0
+rml-io          XML   rml        mappingweaver        2     0     0     0
+rml-lv          -     rml        mappingweaver        1     0     0     0
+rml-lv          CSV   rml        mappingweaver        1     2     0     0
+rml-lv          JSON  rml        mappingweaver       24    13     0     0
+rml-star        CSV   rml        mappingweaver        2    16     0     0
+rml-test-cases  CSV   rml        mappingweaver       28    11     0     0
+rml-test-cases  JSON  rml        mappingweaver       21    19     0     0
+rml-test-cases  XML   rml        mappingweaver       27    11     0     0
+results/conformance.csv written (9422 rows)

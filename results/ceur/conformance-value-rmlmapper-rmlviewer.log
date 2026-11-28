@@ -1,0 +1,199 @@
+rml-core        RMLTC0002a-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-core        RMLTC0007c-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-core        RMLTC0007d-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-core        RMLTC0007e-JSON  rml        rmlmapper-rmlviewer FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-core        RMLTC0007f-JSON  rml        rmlmapper-rmlviewer FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-core        RMLTC0008a-JSON  rml        rmlmapper-rmlviewer FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-core        RMLTC0008b-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-core        RMLTC0010a-JSON  rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - JSONPath '$.countries[0]['$['Country Code']']': Property
+rml-core        RMLTC0010b-JSON  rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - JSONPath '$.countries[0]['$['Country Code']']': Property
+rml-core        RMLTC0010c-JSON  rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - JSONPath '$.countries[0]['$['Country Code']']': Property
+rml-core        RMLTC0011b-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-core        RMLTC0012a-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http:
+rml-core        RMLTC0022b-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/2> <http://example.com/x> 
+rml-core        RMLTC0022c-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> 
+rml-core        RMLTC0022d-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> 
+rml-core        RMLTC0022e-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/2> <http://example.com/x> 
+rml-core        RMLTC0024a-JSON  rml        rmlmapper-rmlviewer FAIL no error raised
+rml-core        RMLTC0025a-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.com/Student/Bob/Smith> <http:/
+rml-core        RMLTC0025b-JSON  rml        rmlmapper-rmlviewer FAIL no error raised
+rml-core        RMLTC0025c-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 6 and 6 apart); extra: <http://example.com/Student/Bob> <http://examp
+rml-core        RMLTC0026a-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Bob> <http://example.com/a
+rml-core        RMLTC0026b-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Jones> <http://example.com
+rml-core        RMLTC0026c-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Bob> <http://example.com/a
+rml-core        RMLTC0026d-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example2.com/Bob> <http://example.com/
+rml-core        RMLTC0027b-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 3 triples, 2 and 2 apart); extra: <http://example.com/Person/Bob%2FCharles> <htt
+rml-core        RMLTC0027c-JSON  rml        rmlmapper-rmlviewer FAIL graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BC
+rml-core        RMLTC0029a-JSON  rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec.
+rml-core        RMLTC0030a-JSON  rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 
+rml-core        RMLTC0030b-JSON  rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 
+rml-core        RMLTC0030c-JSON  rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 
+rml-core        RMLTC0030d-JSON  rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 
+rml-core        RMLTC0030e-JSON  rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 
+rml-core        RMLTC0030f-JSON  rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 
+rml-io          RMLSTC0007a      rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0004a      rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://x
+rml-io          RMLSTC0004c      rml        rmlmapper-rmlviewer FAIL graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foa
+rml-io          RMLTTC0001f      rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0005b      rml        rmlmapper-rmlviewer FAIL target dump1.nq: written in UTF-8, expected UTF-16
+rml-io          RMLTTC0001c      rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/
+rml-io          RMLTTC0002l      rml        rmlmapper-rmlviewer FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0007d      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.records.RecordsFactory .getRecords(139) - Referenceformulation 8372f3157b3044ba84930ad10348
+rml-io          RMLTTC0006d      rml        rmlmapper-rmlviewer FAIL target dump1.nq.tar.xz does not parse: file could not be opened successfully:
+- method gz: ReadError('not a gz
+rml-io          RMLTTC0004a      rml        rmlmapper-rmlviewer FAIL target dump1.jsonld: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> 
+rml-io          RMLSTC0010a      rml        rmlmapper-rmlviewer FAIL no error raised
+rml-io          RMLTTC0007a      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLTTC0002q      rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLSTC0002d      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped
+rml-io          RMLTTC0004c      rml        rmlmapper-rmlviewer FAIL target dump1.nt: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLSTC0008b      rml        rmlmapper-rmlviewer FAIL graph (default) differs (12 vs 12 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0002e      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped
+rml-io          RMLTTC0002k      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph http://example.org/PeopleGraph differs (5 vs 5 triples, 5 and 5 apart); extra: <http://
+rml-io          RMLTTC0005a      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLTTC0004d      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLTTC0001d      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph http://example.org/PeopleGraph differs (10 vs 10 triples, 5 and 5 apart); extra: <http:
+rml-io          RMLTTC0002g      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLTTC0001b      rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/
+rml-io          RMLTTC0006c      rml        rmlmapper-rmlviewer FAIL target dump1.nq.zip does not parse: File is not a zip file
+rml-io          RMLTTC0006a      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLTTC0001a      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLSTC0002c      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped
+rml-io          RMLTTC0002i      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph http://example.org/PeopleGraph differs (5 vs 5 triples, 5 and 5 apart); extra: <http://
+rml-io          RMLTTC0002r      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLTTC0002p      rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/
+rml-io          RMLTTC0002a      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLSTC0003       rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Unrecognised content type: application/n-triples
+rml-io          RMLTTC0004f      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(478) - Serialization format http://www.w3.org/ns/formats/RDF_XM
+rml-io          RMLTTC0000       rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002o      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph http://example.org/PeopleGraph1 differs (10 vs 10 triples, 5 and 5 apart); extra: <http
+rml-io          RMLTTC0004g      rml        rmlmapper-rmlviewer FAIL target dump1.ttl: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <ht
+rml-io          RMLTTC0002b      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLTTC0003a      rml        rmlmapper-rmlviewer FAIL target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLTTC0002n      rml        rmlmapper-rmlviewer FAIL target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLTTC0002c      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <htt
+rml-io          RMLTTC0002d      rml        rmlmapper-rmlviewer FAIL target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLTTC0002m      rml        rmlmapper-rmlviewer FAIL target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLSTC0010b      rml        rmlmapper-rmlviewer FAIL no error raised
+rml-io          RMLSTC0002b      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped
+rml-io          RMLSTC0001b      rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002j      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLTTC0004e      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(478) - Serialization format http://www.w3.org/ns/formats/RDF_JS
+rml-io          RMLTTC0002e      rml        rmlmapper-rmlviewer FAIL target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLTTC0006e      rml        rmlmapper-rmlviewer FAIL target dump1.nq.tar.gz does not parse: file could not be opened successfully:
+- method gz: ReadError('not a gz
+rml-io          RMLTTC0001e      rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/
+rml-io          RMLTTC0004b      rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(478) - Serialization format http://www.w3.org/ns/formats/N3 not
+rml-io          RMLTTC0006b      rml        rmlmapper-rmlviewer FAIL target dump1.nq.gz does not parse: Not a gzipped file (b'<h')
+rml-io          RMLTTC0002f      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLTTC0002h      rml        rmlmapper-rmlviewer FAIL target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http:
+rml-io          RMLSTC0008a      rml        rmlmapper-rmlviewer FAIL graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0001a      rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-fnml        RMLFNMLTC0001-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-io          RMLSTC0002a      rml        rmlmapper-rmlviewer FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-fnml        RMLFNMLTC0002-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0003-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0004-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0005-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0007-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0008-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0011-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0021-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0031-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0041-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0051-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-fnml        RMLFNMLTC0032-CSV rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/Serena> <http://xmlns.com/
+rml-fnml        RMLFNMLTC0061-CSV rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.Executor               .lambda$generatePredicateObjectsForSubjects$0(456) - Could not gener
+rml-fnml        RMLFNMLTC0081-CSV rml        rmlmapper-rmlviewer FAIL graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Venus> <http://xmlns.com/f
+rml-fnml        RMLFNMLTC0200    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec.
+rml-cc          RMLTC-CC-0009-DUP-Bag rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0002-Bag rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 15 triples, 0 and 12 apart); extra: -; missing: <http://example.com/base/c/a> <h
+rml-cc          RMLTC-CC-0001-Bag rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0005-Car2 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0001-Alt rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0001-List rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0006-IT3 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0003-EL-BN rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/a> <http://example.com/ns#with> _:
+rml-cc          RMLTC-CC-0006-IT4 rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 10 triples, 0 and 8 apart); extra: -; missing: <http://example.com/base/c/a> <ht
+rml-cc          RMLTC-CC-0004-SM5 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0006-IT5 rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 15 triples, 0 and 13 apart); extra: -; missing: <http://example.com/base/c/a> <h
+rml-cc          RMLTC-CC-0006-IT2 rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 24 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-n
+rml-cc          RMLTC-CC-0004-SM2 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0009-DUP-List rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0004-SM3 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0004-SM4 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0010-Lista rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0008-ROMa rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(478) - Index 0 out of bounds for length 0
+rml-cc          RMLTC-CC-0005-App2 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0003-NELb rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0003-NEL rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0003-NEB rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0001-Seq rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0006-IT0 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0005-Car1 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0007-NES rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0006-IT1 rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 14 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-n
+rml-cc          RMLTC-CC-0004-SM1 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0003-EB rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0008-ROMb rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(478) - Index 0 out of bounds for length 0
+rml-cc          RMLTC-CC-0003-EL rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0002-List rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 21 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-n
+rml-cc          RMLTC-CC-0003-EL-Named rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/b> <http://example.com/ns#with> <h
+rml-cc          RMLTC-CC-0005-App1 rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-cc          RMLTC-CC-0010-Listb rml        rmlmapper-rmlviewer FAIL graph http://example.com/base/g/2 differs (1 vs 3 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/0
+rml-star        RMLSTARTC003a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC006b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC005b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC004a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC001b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC007a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC009     rml        rmlmapper-rmlviewer FAIL no error raised
+rml-star        RMLSTARTC008b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC002b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC003b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC006a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC005a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC001a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC004b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC010     rml        rmlmapper-rmlviewer FAIL no error raised
+rml-star        RMLSTARTC002a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC008a    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-star        RMLSTARTC007b    rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFuncti
+rml-lv          RMLLVTC0002b     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> 
+rml-lv          RMLLVTC0002c     rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> 
+rml-lv          RMLLVTC0003a     rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://exam
+rml-lv          RMLLVTC0004a     rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://exam
+rml-lv          RMLLVTC0004b     rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> 
+rml-lv          RMLLVTC0004c     rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> 
+rml-lv          RMLLVTC0004d     rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://exam
+rml-lv          RMLLVTC0006a     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice> <http://exam
+rml-lv          RMLLVTC0006b     rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://exam
+rml-lv          RMLLVTC0006c     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/123> <http://exampl
+rml-lv          RMLLVTC0006d     rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 2 and 2 apart); extra: <http://example.org/person/123> <http://exampl
+rml-lv          RMLLVTC0006e     rml        rmlmapper-rmlviewer FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.org/person/123> <http://exampl
+rml-lv          RMLLVTC0006f     rml        rmlmapper-rmlviewer FAIL graph (default) differs (5 vs 5 triples, 2 and 2 apart); extra: <http://example.org/person/0> <http://example.
+rml-lv          RMLLVTC0007a     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/item_0_0> <http://example.
+rml-lv          RMLLVTC0007b     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/item_0_0> <http://example.
+rml-lv          RMLLVTC0007c     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/item_0_0> <http://example.
+rml-lv          RMLLVTC0010a     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice> <http://exam
+rml-lv          RMLLVTC0010b     rml        rmlmapper-rmlviewer FAIL graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://exam
+rml-lv          RMLLVTC0010c     rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice%20smith> <htt
+rml-lv          RMLLVTC0010d     rml        rmlmapper-rmlviewer FAIL graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice%20smith> <htt
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-cc          JSON  rml        rmlmapper-rmlviewer     0    35     0     0
+rml-core        JSON  rml        rmlmapper-rmlviewer    43    33     0     0
+rml-fnml        -     rml        rmlmapper-rmlviewer     1     1     0     0
+rml-fnml        CSV   rml        rmlmapper-rmlviewer     5    15     0     0
+rml-io          CSV   rml        rmlmapper-rmlviewer     5     4     0     0
+rml-io          JSON  rml        rmlmapper-rmlviewer    10    51     0     0
+rml-io          NT    rml        rmlmapper-rmlviewer     0     1     0     0
+rml-io          XML   rml        rmlmapper-rmlviewer     1     1     0     0
+rml-lv          -     rml        rmlmapper-rmlviewer     1     0     0     0
+rml-lv          CSV   rml        rmlmapper-rmlviewer     1     2     0     0
+rml-lv          JSON  rml        rmlmapper-rmlviewer    19    18     0     0
+rml-star        CSV   rml        rmlmapper-rmlviewer     0    18     0     0
+rml-test-cases  CSV   rml        rmlmapper-rmlviewer    39     0     0     0
+rml-test-cases  JSON  rml        rmlmapper-rmlviewer    40     0     0     0
+rml-test-cases  XML   rml        rmlmapper-rmlviewer    38     0     0     0
+results/conformance.csv written (9422 rows)

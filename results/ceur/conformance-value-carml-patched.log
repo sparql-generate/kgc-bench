@@ -1,0 +1,163 @@
+rml-test-cases  RMLTC0002a-JSON  rml        carml-reactive   FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases  RMLTC0002a-JSON  rml        carml            FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases  RMLTC0007c-JSON  rml        carml-reactive   FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007c-JSON  rml        carml            FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007d-JSON  rml        carml-reactive   FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007d-JSON  rml        carml            FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007e-JSON  rml        carml-reactive   FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007e-JSON  rml        carml            FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007f-JSON  rml        carml-reactive   FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007f-JSON  rml        carml            FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007h-CSV   rml        carml            FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-test-cases  RMLTC0007h-CSV   rml        carml-reactive   FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-test-cases  RMLTC0007h-JSON  rml        carml-reactive   FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-test-cases  RMLTC0007h-JSON  rml        carml            FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-test-cases  RMLTC0007h-XML   rml        carml-reactive   FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-test-cases  RMLTC0007h-XML   rml        carml            FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-test-cases  RMLTC0008a-JSON  rml        carml-reactive   FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases  RMLTC0008a-JSON  rml        carml            FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases  RMLTC0008b-JSON  rml        carml-reactive   FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-test-cases  RMLTC0008b-JSON  rml        carml            FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-test-cases  RMLTC0010a-JSON  rml        carml-reactive   FAIL Caused by: com.jayway.jsonpath.InvalidPathException: Use bracket notion ['my prop'] if your property contains 
+rml-test-cases  RMLTC0010b-JSON  rml        carml-reactive   FAIL Caused by: com.jayway.jsonpath.InvalidPathException: Use bracket notion ['my prop'] if your property contains 
+rml-test-cases  RMLTC0010c-JSON  rml        carml-reactive   FAIL Caused by: com.jayway.jsonpath.InvalidPathException: Use bracket notion ['my prop'] if your property contains 
+rml-test-cases  RMLTC0011b-JSON  rml        carml-reactive   FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases  RMLTC0011b-JSON  rml        carml            FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases  RMLTC0012a-JSON  rml        carml-reactive   FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/20
+rml-test-cases  RMLTC0012a-JSON  rml        carml            FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/20
+rml-test-cases  RMLTC0015b-CSV   rml        carml-reactive   FAIL no error raised
+rml-test-cases  RMLTC0015b-CSV   rml        carml            FAIL no error raised
+rml-test-cases  RMLTC0015b-JSON  rml        carml-reactive   FAIL no error raised
+rml-test-cases  RMLTC0015b-JSON  rml        carml            FAIL no error raised
+rml-test-cases  RMLTC0015b-XML   rml        carml            FAIL no error raised
+rml-test-cases  RMLTC0015b-XML   rml        carml-reactive   FAIL no error raised
+rml-core        RMLTC0015b-JSON  rml        carml-reactive   FAIL no error raised
+rml-core        RMLTC0015b-JSON  rml        carml            FAIL no error raised
+rml-io          RMLTTC0001f      rml        carml-reactive   FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0001f      rml        carml            FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0002l      rml        carml-reactive   FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002l      rml        carml            FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006d      rml        carml-reactive   FAIL target dump1.nq.tar.xz: different named graphs: got [], expected ['None']
+rml-io          RMLTTC0006d      rml        carml            FAIL target dump1.nq.tar.xz: different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002q      rml        carml-reactive   FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002q      rml        carml            FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0002d      rml        carml            FAIL Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '/mnt/nvme0/d
+rml-io          RMLSTC0002e      rml        carml            FAIL Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '/mnt/nvme0/d
+rml-io          RMLTTC0002k      rml        carml-reactive   FAIL target dump2.nq not written
+rml-io          RMLTTC0002k      rml        carml            FAIL target dump2.nq not written
+rml-io          RMLTTC0006c      rml        carml-reactive   FAIL target dump1.nq.zip does not parse: File is not a zip file
+rml-io          RMLTTC0006c      rml        carml            FAIL target dump1.nq.zip does not parse: File is not a zip file
+rml-io          RMLSTC0002c      rml        carml            FAIL Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '/mnt/nvme0/d
+rml-io          RMLTTC0002i      rml        carml-reactive   FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002i      rml        carml            FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002p      rml        carml-reactive   FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0002p      rml        carml            FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0003       rml        carml            FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-io          RMLSTC0003       rml        carml-reactive   FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-io          RMLSTC0006a      rml        carml-reactive   FAIL error (exit code 1): #block terminated with an error
+		at reactor.core.publisher.BlockingSingleSubscriber.bloc
+rml-io          RMLSTC0001b      rml        carml            FAIL Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '/mnt/nvme0/d
+rml-io          RMLSTC0002b      rml        carml            FAIL Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '/mnt/nvme0/d
+rml-io          RMLTTC0002j      rml        carml-reactive   FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002j      rml        carml            FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004e      rml        carml            FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-io          RMLTTC0004e      rml        carml-reactive   FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-io          RMLTTC0006e      rml        carml-reactive   FAIL target dump1.nq.tar.gz: different named graphs: got [], expected ['None']
+rml-io          RMLTTC0006e      rml        carml            FAIL target dump1.nq.tar.gz: different named graphs: got [], expected ['None']
+rml-io          RMLTTC0001e      rml        carml-reactive   FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0001e      rml        carml            FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-fnml        RMLFNMLTC0001-CSV rml        carml-reactive   FAIL error (exit code 1): #block terminated with an error
+		at reactor.core.publisher.BlockingSingleSubscriber.bloc
+rml-fnml        RMLFNMLTC0001-CSV rml        carml            FAIL error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174)
+		at io.carml.jar.runner.CarmlRunner.exe
+rml-fnml        RMLFNMLTC0200    rml        carml-reactive   FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-fnml        RMLFNMLTC0200    rml        carml            FAIL error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174)
+	at io.carml.jar.runner.CarmlRunner.ex
+rml-cc          RMLTC-CC-0006-IT4 rml        carml-reactive   FAIL graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3
+rml-cc          RMLTC-CC-0006-IT4 rml        carml            FAIL graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3
+rml-cc          RMLTC-CC-0006-IT5 rml        carml-reactive   FAIL graph (default) differs (15 vs 15 triples, 4 and 4 apart); extra: <http://example.com/base/c/a> <http://www.w3
+rml-cc          RMLTC-CC-0006-IT5 rml        carml            FAIL graph (default) differs (15 vs 15 triples, 4 and 4 apart); extra: <http://example.com/base/c/a> <http://www.w3
+rml-cc          RMLTC-CC-0006-IT2 rml        carml-reactive   FAIL graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c52
+rml-cc          RMLTC-CC-0006-IT2 rml        carml            FAIL graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c52
+rml-cc          RMLTC-CC-0006-IT1 rml        carml-reactive   FAIL graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d76
+rml-cc          RMLTC-CC-0006-IT1 rml        carml            FAIL graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d76
+rml-star        RMLSTARTC003a    rml        carml-reactive   FAIL graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object
+rml-star        RMLSTARTC003a    rml        carml            FAIL graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object
+rml-star        RMLSTARTC006b    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:7
+rml-star        RMLSTARTC006b    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:9
+rml-star        RMLSTARTC005b    rml        carml-reactive   FAIL graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; mis
+rml-star        RMLSTARTC009     rml        carml-reactive   FAIL no error raised
+rml-star        RMLSTARTC005b    rml        carml            FAIL graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; mis
+rml-star        RMLSTARTC009     rml        carml            FAIL no error raised
+rml-star        RMLSTARTC004a    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:e
+rml-star        RMLSTARTC004a    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:9
+rml-star        RMLSTARTC001b    rml        carml-reactive   FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f
+rml-star        RMLSTARTC007a    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:1
+rml-star        RMLSTARTC007a    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0
+rml-star        RMLSTARTC001b    rml        carml            FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f
+rml-star        RMLSTARTC008b    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:b
+rml-star        RMLSTARTC008b    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:4
+rml-star        RMLSTARTC002b    rml        carml-reactive   FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49
+rml-star        RMLSTARTC002b    rml        carml            FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49
+rml-star        RMLSTARTC006a    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:d
+rml-star        RMLSTARTC006a    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:8
+rml-star        RMLSTARTC003b    rml        carml-reactive   FAIL graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object
+rml-star        RMLSTARTC005a    rml        carml-reactive   FAIL graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; mis
+rml-star        RMLSTARTC003b    rml        carml            FAIL graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object
+rml-star        RMLSTARTC005a    rml        carml            FAIL graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; mis
+rml-star        RMLSTARTC010     rml        carml-reactive   FAIL no error raised
+rml-star        RMLSTARTC010     rml        carml            FAIL no error raised
+rml-star        RMLSTARTC001a    rml        carml-reactive   FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f
+rml-star        RMLSTARTC001a    rml        carml            FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f
+rml-star        RMLSTARTC004b    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:a
+rml-star        RMLSTARTC004b    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:8
+rml-star        RMLSTARTC002a    rml        carml-reactive   FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49
+rml-star        RMLSTARTC008a    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:5
+rml-star        RMLSTARTC002a    rml        carml            FAIL graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49
+rml-star        RMLSTARTC008a    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:b
+rml-star        RMLSTARTC007b    rml        carml            FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:6
+rml-star        RMLSTARTC007b    rml        carml-reactive   FAIL Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:1
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-cc          JSON  rml        carml               31     4     0     0
+rml-cc          JSON  rml        carml-reactive      31     4     0     0
+rml-core        JSON  rml        carml               75     1     0     0
+rml-core        JSON  rml        carml-reactive      75     1     0     0
+rml-fnml        -     rml        carml                1     1     0     0
+rml-fnml        -     rml        carml-reactive       1     1     0     0
+rml-fnml        CSV   rml        carml               19     1     0     0
+rml-fnml        CSV   rml        carml-reactive      19     1     0     0
+rml-io          CSV   rml        carml                9     0     0     0
+rml-io          CSV   rml        carml-reactive       8     1     0     0
+rml-io          JSON  rml        carml               44    17     0     0
+rml-io          JSON  rml        carml-reactive      49    12     0     0
+rml-io          NT    rml        carml                0     1     0     0
+rml-io          NT    rml        carml-reactive       0     1     0     0
+rml-io          XML   rml        carml                2     0     0     0
+rml-io          XML   rml        carml-reactive       2     0     0     0
+rml-lv          -     rml        carml                1     0     0     0
+rml-lv          -     rml        carml-reactive       1     0     0     0
+rml-lv          CSV   rml        carml                3     0     0     0
+rml-lv          CSV   rml        carml-reactive       3     0     0     0
+rml-lv          JSON  rml        carml               37     0     0     0
+rml-lv          JSON  rml        carml-reactive      37     0     0     0
+rml-star        CSV   rml        carml                0    18     0     0
+rml-star        CSV   rml        carml-reactive       0    18     0     0
+rml-test-cases  CSV   rml        carml               37     2     0     0
+rml-test-cases  CSV   rml        carml-reactive      37     2     0     0
+rml-test-cases  JSON  rml        carml               29    11     0     0
+rml-test-cases  JSON  rml        carml-reactive      26    14     0     0
+rml-test-cases  XML   rml        carml               36     2     0     0
+rml-test-cases  XML   rml        carml-reactive      36     2     0     0
+results/conformance.csv written (764 rows)

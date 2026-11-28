@@ -1,0 +1,426 @@
+rml-test-cases  RMLTC0007h-CSV   rml        morph-kgc        FAIL ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must b
+rml-test-cases  RMLTC0007h-XML   rml        morph-kgc        FAIL ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must b
+rml-test-cases  RMLTC0007h-JSON  rml        morph-kgc        FAIL ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must b
+rml-test-cases  RMLTC0012d-CSV   rml        morph-kgc        FAIL no error raised
+rml-test-cases  RMLTC0012d-JSON  rml        morph-kgc        FAIL no error raised
+rml-test-cases  RMLTC0015b-CSV   rml        morph-kgc        FAIL no error raised
+rml-test-cases  RMLTC0015b-JSON  rml        morph-kgc        FAIL no error raised
+rml-test-cases  RMLTC0015b-XML   rml        morph-kgc        FAIL no error raised
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0019a-CSV   rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0019a-JSON  rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0019a-XML   rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+Juan Daniel> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Juan%20Daniel> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0019b-CSV   rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Juan%20Daniel> <http://xmlns.com/foaf/0.1/na
+Juan Daniel> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Juan%20Daniel> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0019b-JSON  rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Juan%20Daniel> <http://xmlns.com/foaf/0.1/na
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0019b-XML   rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+path%2F..%2FDanny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+path%2F..%2FDanny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0020a-CSV   rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<path%2F..%2FDanny> <http://www.w3.org/1999/0
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0020a-JSON  rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<Bob> <http://www.w3.org/1999/02/22-rdf-synta
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0020a-XML   rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<Bob> <http://www.w3.org/1999/02/22-rdf-synta
+path/../Danny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0020b-JSON  rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<Bob> <http://www.w3.org/1999/02/22-rdf-synta
+path/../Danny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0020b-CSV   rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<path/../Danny> <http://www.w3.org/1999/02/22
+Bob/Charles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+Bob/Charles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases  RMLTC0020b-XML   rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<Bob/Charles> <http://www.w3.org/1999/02/22-r
+rml-test-cases-sql RMLTC0002a-MySQL rml        morph-kgc        FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases-sql RMLTC0002a-PostgreSQL rml        morph-kgc        FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases-sql RMLTC0002a-SQLServer rml        morph-kgc        FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases-sql RMLTC0002f-MySQL rml        morph-kgc        FAIL no error raised
+rml-test-cases-sql RMLTC0002f-SQLServer rml        morph-kgc        FAIL no error raised
+rml-test-cases-sql RMLTC0002i-MySQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0002i-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0002j-MySQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0002i-SQLServer rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0002j-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0002j-SQLServer rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0003b-MySQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0003b-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0003b-SQLServer rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0005a-MySQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example
+rml-test-cases-sql RMLTC0005a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0005a-SQLServer rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example
+rml-test-cases-sql RMLTC0005b-MySQL rml        morph-kgc        FAIL graph (default) differs (8 vs 8 triples); extra: _:cb0 <http://example.com/base/IOUs#amount> "30.0"; missing: 
+rml-test-cases-sql RMLTC0005b-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0005b-SQLServer rml        morph-kgc        FAIL graph (default) differs (8 vs 8 triples); extra: _:cb0 <http://example.com/base/IOUs#amount> "30.0"; missing: 
+rml-test-cases-sql RMLTC0007c-MySQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases-sql RMLTC0007c-PostgreSQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases-sql RMLTC0007c-SQLServer rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases-sql RMLTC0007d-MySQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases-sql RMLTC0007d-PostgreSQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases-sql RMLTC0007d-SQLServer rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases-sql RMLTC0007e-MySQL rml        morph-kgc        FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases-sql RMLTC0007e-PostgreSQL rml        morph-kgc        FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases-sql RMLTC0007e-SQLServer rml        morph-kgc        FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases-sql RMLTC0007f-MySQL rml        morph-kgc        FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases-sql RMLTC0007f-PostgreSQL rml        morph-kgc        FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases-sql RMLTC0007f-SQLServer rml        morph-kgc        FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases-sql RMLTC0007h-MySQL rml        morph-kgc        FAIL ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must b
+rml-test-cases-sql RMLTC0007h-PostgreSQL rml        morph-kgc        FAIL ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must b
+rml-test-cases-sql RMLTC0007h-SQLServer rml        morph-kgc        FAIL ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must b
+rml-test-cases-sql RMLTC0008a-MySQL rml        morph-kgc        FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases-sql RMLTC0008a-PostgreSQL rml        morph-kgc        FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases-sql RMLTC0008a-SQLServer rml        morph-kgc        FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases-sql RMLTC0008b-MySQL rml        morph-kgc        FAIL IndexError: list index out of range
+rml-test-cases-sql RMLTC0008b-PostgreSQL rml        morph-kgc        FAIL IndexError: list index out of range
+rml-test-cases-sql RMLTC0008b-SQLServer rml        morph-kgc        FAIL IndexError: list index out of range
+rml-test-cases-sql RMLTC0009d-MySQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/resource/student_Demi%20Mo
+rml-test-cases-sql RMLTC0009d-PostgreSQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/resource/student_Demi%20Mo
+rml-test-cases-sql RMLTC0009d-SQLServer rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/resource/student_Demi%20Mo
+rml-test-cases-sql RMLTC0011a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0011a-MySQL rml        morph-kgc        FAIL graph (default) differs (19 vs 19 triples, 6 and 6 apart); extra: <http://example.com/10/Venus;Williams> <http
+rml-test-cases-sql RMLTC0011a-SQLServer rml        morph-kgc        FAIL graph (default) differs (19 vs 19 triples, 6 and 6 apart); extra: <http://example.com/10/Venus;Williams> <http
+rml-test-cases-sql RMLTC0011b-MySQL rml        morph-kgc        FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases-sql RMLTC0011b-PostgreSQL rml        morph-kgc        FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases-sql RMLTC0012a-MySQL rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http:
+rml-test-cases-sql RMLTC0011b-SQLServer rml        morph-kgc        FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases-sql RMLTC0012a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0012a-SQLServer rml        morph-kgc        FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http:
+rml-test-cases-sql RMLTC0012d-MySQL rml        morph-kgc        FAIL no error raised
+rml-test-cases-sql RMLTC0012d-SQLServer rml        morph-kgc        FAIL no error raised
+rml-test-cases-sql RMLTC0012e-MySQL rml        morph-kgc        FAIL graph (default) differs (16 vs 16 triples); extra: _:cb149a844af41e864f12d3fd7648b7ddb8065710f6015600538f4a729
+rml-test-cases-sql RMLTC0012e-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0012e-SQLServer rml        morph-kgc        FAIL graph (default) differs (16 vs 16 triples); extra: _:cb149a844af41e864f12d3fd7648b7ddb8065710f6015600538f4a729
+rml-test-cases-sql RMLTC0013a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0015a-MySQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0015a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0016a-MySQL rml        morph-kgc        FAIL graph (default) differs (15 vs 15 triples, 3 and 3 apart); extra: <http://example.com/Patient/10> <http://exam
+rml-test-cases-sql RMLTC0015b-SQLServer rml        morph-kgc        FAIL no error raised
+rml-test-cases-sql RMLTC0016a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0016a-SQLServer rml        morph-kgc        FAIL graph (default) differs (15 vs 15 triples, 3 and 3 apart); extra: <http://example.com/Patient/10> <http://exam
+rml-test-cases-sql RMLTC0016b-MySQL rml        morph-kgc        FAIL graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016b-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0016b-SQLServer rml        morph-kgc        FAIL graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016c-MySQL rml        morph-kgc        FAIL graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016c-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0016c-SQLServer rml        morph-kgc        FAIL graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016d-MySQL rml        morph-kgc        FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016d-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0016e-MySQL rml        morph-kgc        FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016d-SQLServer rml        morph-kgc        FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016e-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0016e-SQLServer rml        morph-kgc        FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0018a-MySQL rml        morph-kgc        FAIL graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/10> <http://example.com/id
+rml-test-cases-sql RMLTC0018a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+rml-test-cases-sql RMLTC0018a-SQLServer rml        morph-kgc        FAIL graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://example.com/id
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0019a-MySQL rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0019a-PostgreSQL rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0019a-SQLServer rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Carlos> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0019b-MySQL rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Carlos> <http://xmlns.com/foaf/0.1/name> "Ca
+rml-test-cases-sql RMLTC0019b-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+path%2F..%2FDanny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+path%2F..%2FDanny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0020a-MySQL rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<path%2F..%2FDanny> <http://www.w3.org/1999/0
+Juan Daniel> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+Juan%20Daniel> <http://xmlns.com/foaf/0.1/name does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0019b-SQLServer rml        morph-kgc        FAIL output does not parse: Invalid line (Predicate must be uriref):
+'<Juan%20Daniel> <http://xmlns.com/foaf/0.1/na
+rml-test-cases-sql RMLTC0020a-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+http%3A%2F%2Fexample.com%2Fcompany%2FAlice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+http%3A%2F%2Fexample.com%2Fcompany%2FAlice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0020a-SQLServer rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<http%3A%2F%2Fexample.com%2Fcompany%2FAlice> 
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-test-cases-sql RMLTC0020b-MySQL rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<Bob> <http://www.w3.org/1999/02/22-rdf-synta
+rml-test-cases-sql RMLTC0020b-PostgreSQL rml        morph-kgc        FAIL (Background on this error at: https://sqlalche.me/e/20/f405)
+Emily Smith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type does not look like a valid URI, trying to serialize this will break.
+rml-core        RMLTC0000-JSON   rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd01cffb9a4764271adbe5cd5621a1c7db2'
+rml-test-cases-sql RMLTC0020b-SQLServer rml        morph-kgc        FAIL output does not parse: Invalid line (Unrecognised object type):
+'<Emily%20Smith> <http://www.w3.org/1999/02/22
+rml-core        RMLTC0001a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n8eb50b4f4b4d4980a9e56cacd570f6beb2'
+rml-core        RMLTC0001b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'naaef48bf26334a568bc08727cae51a0fb2'
+rml-core        RMLTC0002a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n9e95a89a9994461a8eb122ac99ad9d91b2'
+rml-core        RMLTC0002b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0918dfd3905f4d9094ab697d3f25e149b2'
+rml-core        RMLTC0003c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n639c50d527f5481b8bfc12a06610a9b7b2'
+rml-core        RMLTC0004a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n01e283dfe37340749f6f104f9ef3d4b1b2'
+rml-core        RMLTC0005a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n080bf2eb92e0474bb7c0b20be7111ed3b2'
+rml-core        RMLTC0007a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n6bee43c9d31a4d60a688f9cdd4d1f82fb2'
+rml-core        RMLTC0007b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nb53576451f524a27afe489000f70067fb2'
+rml-core        RMLTC0007c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n75f35e44428a4b468dc16d28753e183cb2'
+rml-core        RMLTC0007e-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'na5285a87507b40ee80cddbbf5dbbe328b2'
+rml-core        RMLTC0007d-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n6beb617734ed4117b0f5a62d7881318fb2'
+rml-core        RMLTC0007f-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n8e869a64bdfa429f8eea782050a770a4b2'
+rml-core        RMLTC0007g-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n8023ae545a1e481aabe5eb0edbd9b859b2'
+rml-core        RMLTC0008a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n867e00ccc27a482f8477d571fc3698ddb2'
+rml-core        RMLTC0008b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne43609f634ac4b7e9879df0d9e3e2bf4b2'
+rml-core        RMLTC0008c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n4430e459d7a94b5cb347a3ed691b9744b2'
+rml-core        RMLTC0009a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n7282f07d8cca46359a52daf4417c84a8b2'
+rml-core        RMLTC0009b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ncb64bbc94d8d49f7a45cd6e6f7837811b10'
+rml-core        RMLTC0010a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ned237f11a6fc4210b98fb95082c10be0b2'
+rml-core        RMLTC0010b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n5090d99213f64a40819795ff5862212db2'
+rml-core        RMLTC0010c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ned288d12fac54f39946ddc93feb55834b2'
+rml-core        RMLTC0011b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n2b0591e2018242b78d93d6ab362c0ad9b14'
+rml-core        RMLTC0012a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nda248650be2b4535b06e516863a2329db2'
+rml-core        RMLTC0012b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nb0e54da31ba749938c642f6af988f96bb7'
+rml-core        RMLTC0012e-JSON  rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-core        RMLTC0013a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n25ec3625259941fd8c72dc1c46405ec9b2'
+rml-core        RMLTC0015a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n9b44c41fd5b04a69bedeac57cc38f35fb2'
+rml-core        RMLTC0019a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n1f5b8b4319334624a0a6c3823d200056b2'
+rml-core        RMLTC0020a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne3996e4af003434bbf55b3e003981704b2'
+rml-core        RMLTC0022a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n1fe6a53c0bce49e1a1e3f637337a42d7b2'
+rml-core        RMLTC0021a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n58ced61b37574f40a705ba399c8a0102b3'
+rml-core        RMLTC0022b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n1a35a56850d044ecb2000e0689ffb5cab2'
+rml-core        RMLTC0022c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n6a32eb6bce2145e7ba5b07ad11d4bc72b2'
+rml-core        RMLTC0022d-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nccb52f8b2b4b4ad0946eeec522cbc7adb2'
+rml-core        RMLTC0022e-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n9c4641b70fe9415d84cd41f2996c6978b2'
+rml-core        RMLTC0023f-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n9087f85f8e0a40cb8ba4c128d986f1c2b2'
+rml-core        RMLTC0025a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd0ff932332a843d5a616bdfc4ef44e72b2'
+rml-core        RMLTC0025c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n86d99980c63e462b8792320866648af8b2'
+rml-core        RMLTC0026a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ndcd959e315234f17a9682049216d71e6b2'
+rml-core        RMLTC0026b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n205ca481d3f44ad28300355fa0d73be1b2'
+rml-core        RMLTC0027a-JSON  rml        morph-kgc        FAIL ValueError: Found an invalid subject termtype. Found values {'http://w3id.org/rml/URI'}. Subject maps must be 
+rml-core        RMLTC0026c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nbbb739b8a4694141b2ce91dbad3634f4b2'
+rml-core        RMLTC0026d-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3c96f8417ee74828a38c2e3c24b16df6b2'
+rml-core        RMLTC0027b-JSON  rml        morph-kgc        FAIL ValueError: Found an invalid subject termtype. Found values {'http://w3id.org/rml/UnsafeIRI'}. Subject maps mu
+rml-core        RMLTC0027c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n47773325967044978e851de3565d8c09b2'
+rml-core        RMLTC0028a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n40298eff9b184253bde6d53b25144ed8b2'
+rml-core        RMLTC0028b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3800c8da63534c6c84bd6a0300fd67cab2'
+rml-core        RMLTC0028c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nf32a568b6b8e49abbe23f6d6344f792fb2'
+rml-core        RMLTC0029a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n53cff30101a949f89c5f55491a861d67b2'
+rml-core        RMLTC0030a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n5fc6cb5fdac1426ebd7ab903be3a5baab2'
+rml-core        RMLTC0030b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n347d10282b4f43729fe975d156492e93b12'
+rml-core        RMLTC0030c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3324225144774907bf41def2c4f7c35ab12'
+rml-core        RMLTC0030d-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n49a1d2c973e547b181cff25cc4a770a8b12'
+rml-core        RMLTC0030e-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0886140d605c4be49a05100d0688e35ab12'
+rml-core        RMLTC0030f-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne4f8af514b8e478a93139d8257d188cab12'
+rml-core        RMLTC0031a-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n8cec1218f8d54afc8279fa89363456d5b2'
+rml-core        RMLTC0031b-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n1ac6e4256b3a4ae299dd35b6806492a6b2'
+rml-core        RMLTC0031c-JSON  rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nc6a77a96bf764e0789970c6fc4738166b2'
+rml-io          RMLSTC0007a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n5338d456c6264858889cdf7c01d5ea39b2'
+rml-io          RMLSTC0004a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ndc83147b6e1f4ea4b653765d1683d587b2'
+rml-io          RMLSTC0004c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n84207b8c7583440c8795d00d19525a1fb2'
+rml-io          RMLTTC0001f      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n7c5d918fe0634be7b4d11f5678a1b065b2'
+rml-io          RMLTTC0005b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n4110b489bb2a49da97cc5cc1223b4fa7b2'
+rml-io          RMLTTC0001c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n98c1e574b9434ca2ade35a96c774223bb2'
+rml-io          RMLTTC0002l      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n58cbd3cdb6f946b78fc9396f1fe6e3edb2'
+rml-io          RMLTTC0006d      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n432efd0859fd41aa9d1e6dea0c8f4a2fb2'
+rml-io          RMLSTC0007d      rml        morph-kgc        FAIL UnboundLocalError: cannot access local variable 'data' where it is not associated with a value
+rml-io          RMLTTC0004a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nc8502682959e4725b16713082364e9cab2'
+rml-io          RMLTTC0007a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n439c1f5f726a4e35b092cc7b87b1522eb2'
+rml-io          RMLTTC0002q      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n323501bbc70c47dd8dd19c50aa97860cb2'
+rml-io          RMLSTC0011b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n95cd2d7e366141c694bd8ffc9aee89f9b2'
+rml-io          RMLTTC0004c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'na5b0f8aedad040d68b5b6a8d0c83b8b8b2'
+rml-io          RMLSTC0002d      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n212dc36d862f40f3a0b7f984727c8a1eb2'
+rml-io          RMLSTC0008b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nb7e002ea484b4e8da139ce4725f3682bb2'
+rml-io          RMLSTC0002e      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n014baf94ba8e49ef9848528e699d6efdb2'
+rml-io          RMLTTC0002k      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n1bdcd010c01543439bc6de67bcf4b02cb2'
+rml-io          RMLTTC0005a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne51f36a3b19d4b61bacbfc9e4124f7dbb2'
+rml-io          RMLTTC0004d      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nb7e6e667b7414085a476f5c4d7e97a96b2'
+rml-io          RMLTTC0001d      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3b17b1f67e594c0ca9e5c01200f5f5bfb2'
+rml-io          RMLTTC0002g      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd7e3f19942c14c91aac3dd293b33b6e3b2'
+rml-io          RMLSTC0011a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0b6cb04448fe4615a19db230a78202d8b2'
+rml-io          RMLTTC0001b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd401991af5204fe28d39c702d2823bfab2'
+rml-io          RMLTTC0006c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd48c4629842249cb9bea9d9fed711504b2'
+rml-io          RMLTTC0006a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0da48d6888e14e4dbd4c4972a454870db2'
+rml-io          RMLSTC0009a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0607ba618f394726a70f28b59678d42ab2'
+rml-io          RMLTTC0001a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n1811e85a27e94550a9c10252aea19b4ab2'
+rml-io          RMLSTC0012b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n7bcb43d841274ba8a4444a03354bd52ab2'
+rml-io          RMLSTC0002c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n5279008f0f074b3d9de9b7f3374b7166b2'
+rml-io          RMLSTC0011d      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nf999f7d88a7e482b9d73084b46d9722ab2'
+rml-io          RMLSTC0011e      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n478ca7e3607e4343898e09000fcfc653b2'
+rml-io          RMLTTC0002i      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n752f117773784f8498ab6acbfdda4f63b2'
+rml-io          RMLSTC0012e      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n6d39c4b62e2f4bcab269635933e380b6b2'
+rml-io          RMLTTC0002r      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'naf31db0db0d34d93993ca374ea79d8f5b2'
+rml-io          RMLSTC0012c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n6c50500fa5a240759250b506d3bff77ab2'
+rml-io          RMLTTC0002p      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n14c7f578e7a147cf822db6c7c873e314b2'
+rml-io          RMLSTC0004b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne9baae4a1c8e46ccac9b09c50dd14bfcb2'
+rml-io          RMLTTC0002a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n86170b3d530340e59807831d05af66e9b2'
+rml-io          RMLSTC0003       rml        morph-kgc        FAIL UnboundLocalError: cannot access local variable 'data' where it is not associated with a value
+rml-io          RMLSTC0007c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n08213e03c5c74d9e9c121a68c7c5cfb7b2'
+rml-io          RMLTTC0004f      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3b3f6636fb0c4867ac3d99c03c8a5fe6b2'
+rml-io          RMLSTC0012d      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nab43b059ad424e609a3a83e5ca90d254b2'
+rml-io          RMLTTC0000       rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'necaa177abf8942e78770ebc73de67d5ab2'
+rml-io          RMLTTC0002o      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n20f2af62282f4d6c9bb214aad04f9b16b2'
+rml-io          RMLTTC0004g      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3f94ab56f5a742508b26c1133609217eb2'
+rml-io          RMLTTC0002b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n80a7c62b1f53422486f54ae67f2e40f5b2'
+rml-io          RMLTTC0003a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ncc4c894d92c346c68cc09ba4a7e1c426b2'
+rml-io          RMLTTC0002n      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n45db38ecba604ab6af307ec1756fed9eb2'
+rml-io          RMLTTC0002c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne8579f3f192945eb9c1c82d32af28487b2'
+rml-io          RMLTTC0002d      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n156110ff72c0472790ed8fbb6a41cb03b2'
+rml-io          RMLTTC0002m      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd79d4a358bb24e37b513e253dbb2737fb2'
+rml-io          RMLSTC0006a      rml        morph-kgc        FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0001b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0345afae25924de28b0e9d05b81b85ceb2'
+rml-io          RMLSTC0002b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n37ed371815e54cfca32cfe2bbf5fd501b2'
+rml-io          RMLTTC0002j      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n2f4bfee7388145b385cd16cea284b9f8b2'
+rml-io          RMLSTC0006b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nba3bf1459b4b4892a49f0b5caca42c21b2'
+rml-io          RMLTTC0004e      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n860047a01162494999766afaaa2086e4b2'
+rml-io          RMLSTC0012a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n073a490536c34991abe6762f7a05a7bbb2'
+rml-io          RMLTTC0002e      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n7c755aa2a91d4be7a339029a7abba7f5b2'
+rml-io          RMLTTC0006e      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nc443d5cbb6294796b3d547c2e04d3770b2'
+rml-io          RMLSTC0007b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n4f85ec9c88b0400584682e5d1e138cb9b2'
+rml-io          RMLTTC0001e      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nc187ed7332ce4764aef621bf4334a54ab2'
+rml-io          RMLTTC0004b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n8c1feafcff8945fca6bcde7792310fe0b2'
+rml-io          RMLTTC0006b      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd6877c53591740cf9073c023a3f27ffdb2'
+rml-io          RMLTTC0002f      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n581fe227f99e46a7a0dbe84ab048efb6b2'
+rml-io          RMLTTC0002h      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ndef8ea983633461cad1b3ffba0207cd8b2'
+rml-io          RMLSTC0001a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nc6bb7ed171e04643b09333f368bd3031b2'
+rml-io          RMLSTC0008a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n76eb112e7ef44b6dacecafbfdc9d6bbcb2'
+rml-io          RMLSTC0002a      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nb23106daee06485482b4ee81ee10556ab2'
+rml-io          RMLSTC0011c      rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0a842b444ba54f48984a3e5579aadbcab2'
+rml-fnml        RMLFNMLTC0001-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n09d634911eda46c7b208f7594c84a882b2'
+rml-fnml        RMLFNMLTC0002-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n06d5c3e356164435871a2248a093bbaeb2'
+rml-fnml        RMLFNMLTC0003-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd6a0d8d761df4d38aedc77d5cb553187b2'
+rml-fnml        RMLFNMLTC0004-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nef6bda916cb4427c80049b72295554efb2'
+rml-fnml        RMLFNMLTC0005-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n288100f011c3432c9c481f2af5d22dc9b2'
+rml-fnml        RMLFNMLTC0007-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'na7f8df5eb8e74b3c93682621a02ad603b2'
+rml-fnml        RMLFNMLTC0008-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n85d36ea17ebc4a39956fb1cef673fbbdb2'
+rml-fnml        RMLFNMLTC0011-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n184034501ed04bfb8f413b1a7f2f89e3b2'
+rml-fnml        RMLFNMLTC0031-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ncade727c697045b6b3b56d990d2cf535b2'
+rml-fnml        RMLFNMLTC0021-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nf10f894ae36c42af8c1fb570fb8e4c4ab2'
+rml-fnml        RMLFNMLTC0032-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0be1bc502bdc4404b385bb13bf198ea6b2'
+rml-fnml        RMLFNMLTC0041-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ned6bbf625af8406a8b06b63cdd8072bfb2'
+rml-fnml        RMLFNMLTC0051-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n12672ef0b7cd4a7091732810de3c9405b2'
+rml-fnml        RMLFNMLTC0061-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne6fd479ce83c4d1984f8bbac9d9d779cb2'
+rml-fnml        RMLFNMLTC0071-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n762cac9a7e324243b25901c44491665eb2'
+rml-fnml        RMLFNMLTC0081-CSV rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n52f7291a3ebe4edfbcd9673dd04e8eb4b2'
+rml-fnml        RMLFNMLTC0200    rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0009-DUP-Bag rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0002-Bag rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n2177d711ebc3454d833094611f682cf7b2'
+rml-cc          RMLTC-CC-0001-Bag rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0005-Car2 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0001-Alt rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0003-EL-BN rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n267346391da7428eb3984e9783c006f8b2'
+rml-cc          RMLTC-CC-0001-List rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0006-IT3 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0006-IT4 rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'neb2d3766f3db441b8d34ef4024ae04b9b2'
+rml-cc          RMLTC-CC-0004-SM5 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0006-IT5 rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n2f53773c375f4bf3899c51f41b32d16eb2'
+rml-cc          RMLTC-CC-0006-IT2 rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nd95d10a0bc7c40448da784f6676f16dbb2'
+rml-cc          RMLTC-CC-0004-SM2 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0009-DUP-List rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0004-SM3 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0004-SM4 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0010-Lista rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0005-App2 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0003-NELb rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0008-ROMa rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nfc1d4fe5ad4d4a4dbb7166c733bf402db1'
+rml-cc          RMLTC-CC-0003-NEL rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0001-Seq rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0003-NEB rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0006-IT0 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0005-Car1 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0007-NES rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0004-SM1 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0006-IT1 rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n5c5971f3bad540dd86de0ce126b20d21b2'
+rml-cc          RMLTC-CC-0003-EB rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0003-EL rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-cc          RMLTC-CC-0002-List rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n97418d9a3a164b07aaaf1fc28be04af3b2'
+rml-cc          RMLTC-CC-0008-ROMb rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n2bf8906f1bca4a5cab5fcaf0bb3108e4b1'
+rml-cc          RMLTC-CC-0003-EL-Named rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n805938ba39e241a4abd67845f02a56c6b2'
+rml-cc          RMLTC-CC-0010-Listb rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n7ae54c45b1fa4c08a3051e8a57cd582eb2'
+rml-cc          RMLTC-CC-0005-App1 rml        morph-kgc        FAIL KeyError: 'object_map'
+rml-star        RMLSTARTC003a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n5d0d7b011c564c68b867cfd2e674c01ab2'
+rml-star        RMLSTARTC006b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ndaf0fb8a885e4e40a06c09fe4078f2a9b7'
+rml-star        RMLSTARTC005b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'ne9de79bb430d4e81bf39626c1e35bd47b7'
+rml-star        RMLSTARTC004a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3c307200e54a4a738c7b750d11165984b2'
+rml-star        RMLSTARTC001b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n44dcf41425e84d05bada4d32b4b7b5f6b2'
+rml-star        RMLSTARTC007a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'na1f0fefea4ce40aea8133c1fe50a4ef5b7'
+rml-star        RMLSTARTC008b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3b0c52bc4fda43698b18018206c417e7b17'
+rml-star        RMLSTARTC002b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n0af654108d784b2ea1b80be2c395c5e5b2'
+rml-star        RMLSTARTC006a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nce529dd869ae4f7c987225403988dca4b7'
+rml-star        RMLSTARTC003b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nf5ef64acc94e4e6cbfb5194987c85f86b12'
+rml-star        RMLSTARTC005a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n06fadfa62c784f42854bb04b9626faabb7'
+rml-star        RMLSTARTC001a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'nc8e5ad69208940fcacdd806083d6331ab2'
+rml-star        RMLSTARTC004b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n9c62150198184bfab872042f163d4145b2'
+rml-star        RMLSTARTC002a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'na282b02ca54a4946b8c842fdbc544df1b2'
+rml-star        RMLSTARTC008a    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n4cf43aae5ea440fbac6fad0c497b1241b17'
+rml-star        RMLSTARTC007b    rml        morph-kgc        FAIL FileNotFoundError: [Errno 2] No such file or directory: 'n3ef8710908a74c9e83135b944e2483acb7'
+rml-lv          RMLLVTC0000a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0000b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0000c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0001a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0001b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0001c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0001d     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0002a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0002b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0002c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0003a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0003b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0003c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0004a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0004b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0004c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0004d     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0006a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0006b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0006c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0006d     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0006e     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0006f     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0007a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0007b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0007c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0010a     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0010b     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0010c     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0010d     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+rml-lv          RMLLVTC0010e     rml        morph-kgc        FAIL Exception: No source type could be retrieved for some mapping rules.
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-cc          JSON  rml        morph-kgc            0    35     0     0
+rml-core        JSON  rml        morph-kgc           16    60     0     0
+rml-fnml        -     rml        morph-kgc            1     1     0     0
+rml-fnml        CSV   rml        morph-kgc            4    16     0     0
+rml-io          CSV   rml        morph-kgc            2     7     0     0
+rml-io          JSON  rml        morph-kgc            0    61     0     0
+rml-io          NT    rml        morph-kgc            0     1     0     0
+rml-io          XML   rml        morph-kgc            0     2     0     0
+rml-lv          -     rml        morph-kgc            1     0     0     0
+rml-lv          CSV   rml        morph-kgc            0     3     0     0
+rml-lv          JSON  rml        morph-kgc            9    28     0     0
+rml-star        CSV   rml        morph-kgc            2    16     0     0
+rml-test-cases  CSV   rml        morph-kgc           32     7     0     0
+rml-test-cases  JSON  rml        morph-kgc           33     7     0     0
+rml-test-cases  XML   rml        morph-kgc           32     6     0     0
+rml-test-cases-sql MySQL rml        morph-kgc           29    31     0     0
+rml-test-cases-sql PostgreSQL rml        morph-kgc           30    30     0     0
+rml-test-cases-sql SQLServer rml        morph-kgc           29    31     0     0
+results/conformance.csv written (9422 rows)
