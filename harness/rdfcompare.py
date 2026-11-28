@@ -7,6 +7,7 @@ Outputs are never compared as text. Adapted from the kgc-study harness
 """
 
 import os
+import sys
 import subprocess
 
 import hashlib
@@ -235,56 +236,13 @@ def _normalise(ds):
 # A lexical form that the datatype refuses is left as it is, so it still differs: a
 # fault. A case that passes only so is reported (VALUE_EQUAL).
 VALUE_EQUAL = "value equality"
-_XSD = "http://www.w3.org/2001/XMLSchema#"
-_INTEGER_TYPES = {  # name: (min, max), None for no bound
-    "integer": (None, None), "nonNegativeInteger": (0, None), "positiveInteger": (1, None),
-    "nonPositiveInteger": (None, 0), "negativeInteger": (None, -1),
-    "long": (-2**63, 2**63 - 1), "int": (-2**31, 2**31 - 1), "short": (-2**15, 2**15 - 1),
-    "byte": (-128, 127), "unsignedLong": (0, 2**64 - 1), "unsignedInt": (0, 2**32 - 1),
-    "unsignedShort": (0, 2**16 - 1), "unsignedByte": (0, 255)}
-_RE_INT = re.compile(r"^[+-]?[0-9]+$")
-_RE_DEC = re.compile(r"^[+-]?([0-9]+(\.[0-9]*)?|\.[0-9]+)$")
-_RE_DBL = re.compile(r"^([+-]?([0-9]+(\.[0-9]*)?|\.[0-9]+)([eE][+-]?[0-9]+)?|[+-]?INF|NaN)$")
 
 
 def canonical_value(lexical, datatype):
-    """One spelling of the value of a literal of a numeric or boolean XSD datatype, or
-    None when the datatype is not one of them or the lexical form is not valid for it
-    (XML Schema 1.1 Part 2 lexical spaces; leading and trailing spaces are not
-    collapsed: whiteSpace facet aside, an RML output writes the form it computes)."""
-    if not datatype or not str(datatype).startswith(_XSD):
-        return None
-    t, v = str(datatype)[len(_XSD):], lexical
-    if t == "boolean":
-        return {"true": "true", "1": "true", "false": "false", "0": "false"}.get(v)
-    if t in _INTEGER_TYPES:
-        if not _RE_INT.match(v):
-            return None
-        n = int(v)
-        lo, hi = _INTEGER_TYPES[t]
-        if (lo is not None and n < lo) or (hi is not None and n > hi):
-            return None
-        return str(n)
-    if t == "decimal":
-        if not _RE_DEC.match(v):
-            return None
-        from decimal import Decimal
-        d = Decimal(v).normalize()
-        return "0" if d == 0 else format(d, "f")
-    if t in ("double", "float"):
-        if not _RE_DBL.match(v):
-            return None
-        if v.lstrip("+") == "INF":
-            return "INF"
-        if v in ("-INF", "NaN"):
-            return v
-        x = float(v)
-        if t == "float":
-            import struct
-            x = struct.unpack("f", struct.pack("f", x))[0] if abs(x) < 3.5e38 else x
-            return "%.9g" % x if x == x and abs(x) != float("inf") else ("INF" if x > 0 else "-INF")
-        return repr(x) if abs(x) != float("inf") else ("INF" if x > 0 else "-INF")
-    return None
+    """The canonical form of a literal of a numeric or boolean XSD datatype whose lexical
+    form is valid for it, else None (harness.ntnormalise, shared with the fingerprints)."""
+    from harness import ntnormalise
+    return ntnormalise.canonical_value(lexical, datatype)
 
 
 def value_normalise(ds):
@@ -434,8 +392,7 @@ def riot():
 # \b, and \uXXXX for the others but \t \n \f \r, which riot escapes the same way
 _CANON_CTL = (r"perl -pe 's/\x08/\\b/g; "
               r"s/([\x00-\x07\x0B\x0E-\x1F\x7F])/sprintf(q(\\u%04X), ord $1)/ge'")
-VALUE_LEXICAL = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                             "scripts", "digest", "value_lexical.pl")
+NTNORMALISE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ntnormalise.py")
 # the fingerprint of an output without blank nodes: no limit before (None), a bound now
 # that a stage waits for the value fingerprint (a day: GTFS scale 1000 is tens of GB)
 DIGEST_TIMEOUT_S = 86400
@@ -451,7 +408,7 @@ def rdfc_command():
     return node, os.path.join(ROOT, "scripts", "rdfc", "rdfc.js"), pkg
 
 
-def digest(path, fmt="nt", rdfc_timeout=None, mem_cap=None):
+def digest(path, fmt="nt", rdfc_timeout=None, mem_cap=None, normalise=False):
     """The fingerprint of an output, computed without loading it when it has no
     blank node: the file rewritten in canonical N-Quads (riot, then the escapes of
     RDFC-1.0: one spelling per term), its lines sorted and deduplicated (sort -u,
@@ -462,22 +419,23 @@ def digest(path, fmt="nt", rdfc_timeout=None, mem_cap=None):
     and hashed the same way: both fingerprints compare. Returns {"sha256" ("" when
     RDFC-1.0 did not finish), "quads" (distinct), "bnodes", "reason"}. fmt: "nt"
     (N-Triples or N-Quads) or "turtle". Raises RuntimeError when riot cannot parse
-    the file."""
-    first = _digest(path, fmt, None)
+    the file. normalise: the canonical N-Quads go through harness/ntnormalise.py first
+    (non-ASCII characters of IRIs as the IRI-safe version keeps them, canonical xsd:double)."""
+    first = _digest(path, fmt, None, normalise=normalise)
     first.update(bnodes=first.pop("flag"), reason="")
     if not first["bnodes"]:
         return first
     # the value fingerprint of a dataset with blank nodes would need RDFC-1.0 again
     first["sha256_value"] = ""
     try:
-        second = _digest(path, fmt, rdfc_timeout or RDFC_TIMEOUT_S, mem_cap)
+        second = _digest(path, fmt, rdfc_timeout or RDFC_TIMEOUT_S, mem_cap, normalise)
         first.update(sha256=second["sha256"], quads=second["quads"])
     except RuntimeError as e:
         first.update(sha256="", reason="RDFC-1.0: %s" % str(e)[-200:])
     return first
 
 
-def _digest(path, fmt, rdfc_timeout, mem_cap=None):
+def _digest(path, fmt, rdfc_timeout, mem_cap=None, normalise=False):
     from harness import java, sandbox
     if not os.path.exists(riot()):
         raise RuntimeError("Jena riot not installed (%s): run scripts/fetch_engines.sh"
@@ -496,15 +454,19 @@ def _digest(path, fmt, rdfc_timeout, mem_cap=None):
         node, script, pkg = rdfc_command()
         heap = perf.default_xmx()[:-1]   # 75 % of the memory limit, in MB
         canon = sort + " | %s --max-old-space-size=%s %s %s" % (_q(node), heap, _q(script), _q(pkg))
-    # the value fingerprint (sha256_value), in the same pass: the canonical N-Quads also
-    # go through scripts/digest/value_lexical.pl (numeric and boolean literals respelled
-    # by value), sorted and hashed apart; not for the RDFC-1.0 pass
+    # normalise (a workload that asks for it): harness/ntnormalise.py on the canonical
+    # N-Quads (IRIs and literals) before the fingerprint
+    norm = " | %s -I %s" % (_q(sys.executable), _q(NTNORMALISE)) if normalise else ""
+    # the value fingerprint (sha256_value), in the same pass: the N-Quads also go through
+    # harness/ntnormalise.py --literals (numeric and boolean literals respelled by value,
+    # the rules of the judge's equality by value), sorted and hashed apart; not for the
+    # RDFC-1.0 pass
     vfile = counts + ".value"
-    value = "" if rdfc_timeout else " | tee >(perl %s%s | sha256sum > %s)" % (
-        _q(VALUE_LEXICAL), sort, _q(vfile))
-    cmd = ("set -o pipefail; %s --nocheck --syntax=%s --output=nquads %s | %s%s%s%s"
+    value = "" if rdfc_timeout else " | tee >(%s -I %s --literals%s | sha256sum > %s)" % (
+        _q(sys.executable), _q(NTNORMALISE), sort, _q(vfile))
+    cmd = ("set -o pipefail; %s --nocheck --syntax=%s --output=nquads %s | %s%s%s%s%s"
            " | awk -v f=%s '{print} /_:/ {b=1} END {print NR, b + 0 > f}' | sha256sum%s") % (
-        _q(riot()), syntax, _q(path), _CANON_CTL, value, canon, sort, _q(counts),
+        _q(riot()), syntax, _q(path), _CANON_CTL, norm, value, canon, sort, _q(counts),
         "" if rdfc_timeout else "; s=$?; until [ -s %s ]; do sleep 0.1; done; exit $s" % _q(vfile))
     env = dict(os.environ, LC_ALL="C", JVM_ARGS="-Xmx2g",
                JAVA_HOME=os.path.dirname(os.path.dirname(java())))

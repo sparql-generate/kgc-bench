@@ -50,6 +50,31 @@ class CanonicalValue(unittest.TestCase):
         self.assertIsNone(c("x", None))
 
 
+class SharedFilter(unittest.TestCase):
+    """The judge and the fingerprints use one set of rules (harness.ntnormalise)."""
+
+    def test_literals_filter(self):
+        from harness import ntnormalise as N
+        x = "http://www.w3.org/2001/XMLSchema#"
+        for lex, t, canon in [("34916", "double", "3.4916E4"), ("3.4916E4", "double", "3.4916E4"),
+                              ("0", "boolean", "false"), ("1", "boolean", "true"),
+                              ("007", "integer", "7"), ("+5", "unsignedByte", "5"),
+                              ("1.50", "decimal", "1.5"), ("0.1", "float", "1.0E-1"),
+                              ("0.000", "double", "0.0E0")]:
+            l = '<http://e/s> <http://e/p> "%s"^^<%s%s> .\n' % (lex, x, t)
+            self.assertEqual(N.literals(l), '<http://e/s> <http://e/p> "%s"^^<%s%s> .\n' % (canon, x, t))
+            self.assertEqual(rdfcompare.canonical_value(lex, x + t), canon)
+        for lex, t in [("abc", "integer"), ("300", "byte"), ("TRUE", "boolean"), (" 1", "double"),
+                       ("1e3", "decimal"), ("-1", "nonNegativeInteger")]:
+            l = '<http://e/s> <http://e/p> "%s"^^<%s%s> .\n' % (lex, x, t)
+            self.assertEqual(N.literals(l), l)
+            self.assertIsNone(rdfcompare.canonical_value(lex, x + t))
+        # the IRI part only without --literals
+        l = '<http://x/Zo%C3%AB> <http://e/p> "1"^^<' + x + 'integer> .\n'
+        self.assertEqual(N.literals(l), l)
+        self.assertTrue(N.line(l).startswith("<http://x/Zoë>"))
+
+
 class Judge(unittest.TestCase):
     def setUp(self):
         self.d = tempfile.mkdtemp()
