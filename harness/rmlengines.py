@@ -33,6 +33,19 @@ NEW_RML_ENGINES = ("rocketrml", "flexrml", "burp", "rmlstreamer")
 # benchmark did not measure (scripts/build_ceur_engines.sh): CARML in its two
 # evaluators, MappingWeaver-java without and with RMLViewer, Typhon-RML
 CEUR_ENGINES = ("carml", "carml-reactive", "mappingweaver", "mappingweaver-rmlviewer", "typhon")
+# CARML with its deduplication on (--dedup full: view-level and statement-level), a
+# setting, not a patch: by default an unannotated view is not deduplicated, and on
+# GTFS-Madrid-Bench scale 1 CARML writes 33.7 million lines for 395 953 triples
+CARML_DEDUP_ENGINES = ("carml-dedup", "carml-reactive-dedup")
+# CARML's command line registers no FnO implementation (scripts/patches/carml/, carml-jar
+# PR): with that patch (KGC_BENCH_PATCHES set by scripts/build_ceur_engines.sh), the
+# function descriptions of the rml-fnml suite are given with -fd, as CARML's own test
+# harness registers them
+CARML_FUNCTIONS = "KGC_BENCH_CARML_FUNCTION_DESCRIPTIONS"
+
+
+def is_carml(engine):
+    return engine.startswith("carml")
 # RMLMapper with RMLViewer before it (the KGCW Challenge 2025 entry "RMLMapper supported by
 # RML-view-to-CSV", RMLViewer being the successor of RML-view-to-CSV): conformance only
 VIEWER_ENGINES = ("mappingweaver-rmlviewer", "rmlmapper-rmlviewer")
@@ -54,6 +67,8 @@ def path(engine):
         "shexml": os.path.join(ENGINES, "ShExML-%s.jar" % v["SHEXML_VERSION"]),
         "carml": os.path.join(ENGINES, "carml-%s.jar" % v.get("CARML_VERSION", "")),
         "carml-reactive": os.path.join(ENGINES, "carml-%s.jar" % v.get("CARML_VERSION", "")),
+        "carml-dedup": os.path.join(ENGINES, "carml-%s.jar" % v.get("CARML_VERSION", "")),
+        "carml-reactive-dedup": os.path.join(ENGINES, "carml-%s.jar" % v.get("CARML_VERSION", "")),
         "mappingweaver": os.path.join(ENGINES, "mappingweaver-%s.jar" % v.get("MAPPINGWEAVER_VERSION", "")),
         "mappingweaver-rmlviewer": os.path.join(ENGINES, "mappingweaver-%s.jar"
                                                 % v.get("MAPPINGWEAVER_VERSION", "")),
@@ -99,13 +114,15 @@ def version(engine):
     key = {"rocketrml": "ROCKETRML_VERSION", "flexrml": "FLEXRML_VERSION", "burp": "BURP_VERSION",
            "rmlstreamer": "RMLSTREAMER_VERSION", "shexml": "SHEXML_VERSION",
            "carml": "CARML_VERSION", "carml-reactive": "CARML_VERSION",
+           "carml-dedup": "CARML_VERSION", "carml-reactive-dedup": "CARML_VERSION",
            "mappingweaver": "MAPPINGWEAVER_VERSION"}[engine]
     return VERSIONS.get(key, "")
 
 
 LABEL = {"rocketrml": "RocketRML", "flexrml": "FlexRML", "burp": "BURP",
          "rmlstreamer": "RMLStreamer", "shexml": "ShExML", "carml": "CARML",
-         "carml-reactive": "CARML-reactive", "mappingweaver": "MappingWeaver-java",
+         "carml-reactive": "CARML-reactive", "carml-dedup": "CARML --dedup full",
+         "carml-reactive-dedup": "CARML-reactive --dedup full", "mappingweaver": "MappingWeaver-java",
          "mappingweaver-rmlviewer": "MappingWeaver-java", "typhon": "Typhon-RML",
          "rmlmapper-rmlviewer": "RMLMapper"}
 
@@ -148,15 +165,19 @@ def command(engine, mapping, output, base=None, heap=None, parallelism=None, sou
         return [java_rmlstreamer()] + xmx + ["-jar", path("rmlstreamer"), "toFile", "-m", mapping,
                                              "-o", output] + (["-i", base] if base else []) + (
                                                  ["-p", str(parallelism)] if parallelism else [])
-    if engine in ("carml", "carml-reactive"):
+    if is_carml(engine):
         # as in its Dockerfile and the KROWN integration (carml-jar, branch rml-cg):
         # --add-opens for Arrow (DuckDB), the mapping and the output as absolute paths
         # (a bare file name fails: no parent directory), -r the directory of the sources
         # of the legacy RML (a path literal); output N-Quads, its default
         mapping, output = os.path.abspath(mapping), os.path.abspath(output)
+        functions = os.environ.get(CARML_FUNCTIONS)
         return [java(), "--add-opens=java.base/java.nio=ALL-UNNAMED"] + xmx + [
-            "-jar", path(engine), "map"] + (["-E", "reactive"] if engine == "carml-reactive" else []) + [
-            "-m", mapping, "-r", sources or os.path.dirname(mapping), "-o", output] + (["-b", base] if base else [])
+            "-jar", path(engine), "map"] + (["-E", "reactive"] if "reactive" in engine else []) + (
+            ["--dedup", "full"] if engine.endswith("-dedup") else []) + (
+            ["-fd", functions] if functions else []) + [
+            "-m", mapping, "-r", sources or os.path.dirname(mapping), "-o", output] + (
+                ["-b", base] if base else [])
     if engine in ("mappingweaver", "mappingweaver-rmlviewer"):
         # its output on the standard output (N-Quads), redirected by the caller
         return [java()] + xmx + ["-jar", path(engine), "-m", mapping] + (["-i", base] if base else [])

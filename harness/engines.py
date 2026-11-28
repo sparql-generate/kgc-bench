@@ -485,7 +485,7 @@ class CEUR(Engine):
 
     def prepare(self, job, work, xmx):
         os.makedirs(work, exist_ok=True)
-        if self.name in ("typhon", "carml", "carml-reactive"):
+        if self.name == "typhon" or rmlengines.is_carml(self.name):
             # CARML joins -r and the path of a source, even an absolute one: the relative
             # mapping, -r the data directory (as in its KROWN integration)
             from harness.workloads import to_rml_core
@@ -562,7 +562,8 @@ ALL = [SGJava(), SGJava("sg-java-nostream", stream=False),
        SGJava("sg-java-translated-tau", "sg-java", translated=True, translator=RML2SG_TAU),
        PySG(), PySGTranslated(), PySGTranslated("pysparql-generate-translated-tau", RML2SG_TAU), MorphKGC(), MorphKGC("morph-kgc-4p", 4), RMLMapper(), SDMRDFizer(), SPARQLAnything(), RPT()] + [
            NewRML(n) for n in rmlengines.NEW_RML_ENGINES] + [
-           CEUR(n) for n in rmlengines.CEUR_ENGINES if n != "mappingweaver-rmlviewer"] + [
+           CEUR(n) for n in rmlengines.CEUR_ENGINES + rmlengines.CARML_DEDUP_ENGINES
+           if n != "mappingweaver-rmlviewer"] + [
            OwnLanguage("shexml", "shexml_mapping")]
 BY_NAME = {e.name: e for e in ALL}
 

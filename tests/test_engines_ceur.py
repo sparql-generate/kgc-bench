@@ -84,6 +84,32 @@ class Commands(unittest.TestCase):
         (cmd, _), = conformance.rml_steps("carml-reactive", self.work, "http://ex/")[0]
         self.assertEqual(cmd[cmd.index("-E") + 1], "reactive")
 
+    def test_carml_dedup_and_functions(self):
+        self.write(NO_VIEW)
+        (cmd, _), = conformance.rml_steps("carml-reactive-dedup", self.work, "http://ex/")[0]
+        self.assertEqual(cmd[cmd.index("--dedup") + 1], "full")
+        self.assertEqual(cmd[cmd.index("-E") + 1], "reactive")
+        (cmd, _), = conformance.rml_steps("carml-dedup", self.work, "http://ex/")[0]
+        self.assertNotIn("-E", cmd)
+        self.assertIn("--dedup", cmd)
+        (cmd, _), = conformance.rml_steps("carml", self.work, "http://ex/")[0]
+        self.assertNotIn("--dedup", cmd)
+        self.assertNotIn("-fd", cmd)
+        for engine in rmlengines.CARML_DEDUP_ENGINES:
+            self.assertIn(engine, E.BY_NAME)
+            self.assertIn(engine, perf.ENGINE_ORDER)
+        old = dict(os.environ)
+        try:
+            os.environ[rmlengines.CARML_FUNCTIONS] = "/s/functions.ttl"
+            os.environ["KGC_BENCH_PATCHES"] = "some patch"
+            (cmd, _), = conformance.rml_steps("carml", self.work, "http://ex/")[0]
+            self.assertEqual(cmd[cmd.index("-fd") + 1], "/s/functions.ttl")
+            self.assertTrue(conformance.engine_version("carml").endswith("[patches: some patch]"))
+            self.assertNotIn("patches", conformance.engine_version("mappingweaver"))
+        finally:
+            os.environ.clear()
+            os.environ.update(old)
+
     def test_mappingweaver_stdout(self):
         self.write(NO_VIEW)
         (cmd, stdout), = conformance.rml_steps("mappingweaver", self.work, "http://ex/")[0]

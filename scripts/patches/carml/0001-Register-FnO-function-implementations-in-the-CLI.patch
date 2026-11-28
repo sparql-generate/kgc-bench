@@ -1,0 +1,301 @@
+From dbe07c52a262a0a63792d224f3c9769b5e1561c3 Mon Sep 17 00:00:00 2001
+From: kgc-bench <kgc-bench@invalid>
+Date: Sat, 28 Nov 2026 21:20:23 +0100
+Subject: [PATCH] Register FnO function implementations in the CLI
+
+The map command could not execute any function: no implementation was
+registered, so every rml:functionExecution failed with "no function
+registered for function IRI ..." (for example grel:toUpperCase).
+
+- bundle grel-functions-java and idlab-functions-java, and register
+  their FnO implementation descriptions (grel_java_mapping.ttl,
+  fno/functions_idlab.ttl, fno/functions_idlab_classes_java_mapping.ttl)
+- add -fd/--function-descriptions to register further FnO descriptions,
+  such as the fno:Function and fno:Parameter declarations a mapping uses
+- add the JitPack repository, where grel-functions-java is published
+
+Test: a mapping calling grel:toUpperCase with its description.
+---
+ carml-runner/pom.xml                          |  8 ++++
+ .../io/carml/jar/runner/CarmlMapCommand.java  | 44 +++++++++++++++++++
+ .../carml/jar/runner/option/OptionOrder.java  |  2 +
+ .../carml/jar/runner/CarmlMapCommandTest.java | 37 ++++++++++++++++
+ .../carml-map-command-functions/functions.ttl | 16 +++++++
+ .../mapping.rml.ttl                           | 25 +++++++++++
+ .../carml-map-command-functions/people.csv    |  2 +
+ pom.xml                                       | 20 +++++++++
+ 8 files changed, 154 insertions(+)
+ create mode 100644 carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/functions.ttl
+ create mode 100644 carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/mapping.rml.ttl
+ create mode 100644 carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/people.csv
+
+diff --git a/carml-runner/pom.xml b/carml-runner/pom.xml
+index 68f8ada..6983092 100644
+--- a/carml-runner/pom.xml
++++ b/carml-runner/pom.xml
+@@ -28,6 +28,14 @@
+             <groupId>io.carml</groupId>
+             <artifactId>carml-engine</artifactId>
+         </dependency>
++        <dependency>
++            <groupId>com.github.fnoio</groupId>
++            <artifactId>grel-functions-java</artifactId>
++        </dependency>
++        <dependency>
++            <groupId>be.ugent.idlab.knows</groupId>
++            <artifactId>idlab-functions-java</artifactId>
++        </dependency>
+         <dependency>
+             <groupId>io.carml</groupId>
+             <artifactId>carml-logical-source-resolver-xpath</artifactId>
+diff --git a/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java b/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java
+index 8f3ca8f..94148ff 100644
+--- a/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java
++++ b/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java
+@@ -43,6 +43,7 @@ import io.micrometer.prometheusmetrics.PrometheusConfig;
+ import io.micrometer.prometheusmetrics.PrometheusMeterRegistry;
+ import java.io.BufferedOutputStream;
+ import java.io.IOException;
++import java.io.InputStream;
+ import java.io.OutputStream;
+ import java.nio.file.Files;
+ import java.nio.file.Path;
+@@ -63,6 +64,7 @@ import org.eclipse.rdf4j.model.Model;
+ import org.eclipse.rdf4j.model.Statement;
+ import org.eclipse.rdf4j.model.util.ModelCollector;
+ import org.eclipse.rdf4j.rio.RDFFormat;
++import org.eclipse.rdf4j.rio.Rio;
+ import picocli.CommandLine.Command;
+ import picocli.CommandLine.Mixin;
+ import picocli.CommandLine.Option;
+@@ -121,6 +123,14 @@ public class CarmlMapCommand implements Callable<Integer> {
+       "Raises an error if a reference expression never produces a value across all records of a logical source."})
+   private boolean strict;
+ 
++  @SuppressWarnings("unused")
++  @Option(names = {"-fd", "--function-descriptions"}, split = ",", paramLabel = "<functionDescriptions>",
++      order = OptionOrder.FUNCTION_DESCRIPTIONS_ORDER,
++      description = {"FnO function description file(s) to register, in addition to the bundled ones.",
++          "The GREL (grel-functions-java) and IDLab (idlab-functions-java) implementations are",
++          "bundled; a file declares the functions (fno:Function, fno:Parameter) that mappings call."})
++  private List<Path> functionDescriptions = List.of();
++
+   @SuppressWarnings("unused")
+   @Option(names = {"-E", "--evaluator"}, defaultValue = "auto", order = OptionOrder.EVALUATOR_ORDER,
+       converter = EvaluatorMode.Converter.class,
+@@ -358,11 +368,45 @@ public class CarmlMapCommand implements Callable<Integer> {
+       mapperBuilder.targetRouter(targetRouter);
+     }
+ 
++    addFunctionDescriptions(mapperBuilder);
++
+     rmlMapperConfigurers.forEach(rmlMapperConfigurer -> rmlMapperConfigurer.configureMapper(mapperBuilder));
+ 
+     return mapperBuilder.build();
+   }
+ 
++  /**
++   * The Java mappings (FnO implementation descriptions) of the bundled function libraries, read from
++   * their jars on the classpath: GREL (grel-functions-java) and the IDLab functions
++   * (idlab-functions-java). The functions themselves (fno:Function, fno:Parameter) are declared in
++   * the files given with --function-descriptions.
++   */
++  static final List<String> BUNDLED_FUNCTION_DESCRIPTIONS =
++      List.of("/grel_java_mapping.ttl", "/fno/functions_idlab.ttl", "/fno/functions_idlab_classes_java_mapping.ttl");
++
++  private void addFunctionDescriptions(RdfRmlMapper.Builder mapperBuilder) {
++    for (var resource : BUNDLED_FUNCTION_DESCRIPTIONS) {
++      try (InputStream input = CarmlMapCommand.class.getResourceAsStream(resource)) {
++        if (input != null) {
++          LOG.debug("Registering bundled function descriptions {} ...", resource);
++          mapperBuilder.addFunctionDescriptions(input, RDFFormat.TURTLE);
++        }
++      } catch (IOException exception) {
++        throw new CarmlJarException(String.format("Could not read function descriptions %s", resource), exception);
++      }
++    }
++    for (var path : functionDescriptions) {
++      var format = Rio.getParserFormatForFileName(path.toString())
++          .orElse(RDFFormat.TURTLE);
++      LOG.info("Registering function descriptions {} ...", path);
++      try (InputStream input = Files.newInputStream(path)) {
++        mapperBuilder.addFunctionDescriptions(input, format);
++      } catch (IOException exception) {
++        throw new CarmlJarException(String.format("Could not read function descriptions %s", path), exception);
++      }
++    }
++  }
++
+   private Mapping loadMapping() {
+     List<Path> paths = mappingFileOptions.getGroup()
+         .getMappingFiles();
+diff --git a/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java b/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java
+index 371c958..e462057 100644
+--- a/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java
++++ b/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java
+@@ -38,6 +38,8 @@ public final class OptionOrder {
+ 
+   public static final int DEDUP_ORDER = 148;
+ 
++  public static final int FUNCTION_DESCRIPTIONS_ORDER = 149;
++
+   public static final int METRICS_ORDER = 150;
+ 
+   public static final int SOURCE_ROWS_ORDER = 200;
+diff --git a/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java b/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java
+index bb0d319..fb31b6f 100644
+--- a/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java
++++ b/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java
+@@ -221,6 +221,43 @@ class CarmlMapCommandTest {
+     verify(outputHandler).outputStreamingBytes(bytesCaptor.capture(), isA(BufferedOutputStream.class));
+   }
+ 
++  @Test
++  void givenMappingCallingGrelFunctionAndItsDescription_whenMapCommandRun_thenFunctionIsExecuted() {
++    // Given
++    var functionsPath = getTestSourcePath(Paths.get("carml-map-command-functions"));
++    var mapping = getStringForPath(functionsPath, "mapping.rml.ttl");
++    var functionDescriptions = getStringForPath(functionsPath, "functions.ttl");
++    var output = new StringBuilder();
++    var collectingOutputHandler = new TestOutputHandler() {
++      @Override
++      public long outputStreamingBytes(@NonNull Flux<byte[]> byteFlux, @NonNull OutputStream outputStream) {
++        byteFlux.map(bytes -> new String(bytes, StandardCharsets.UTF_8))
++            .doOnNext(output::append)
++            .blockLast();
++        return 1;
++      }
++    };
++    var prefixMapper = new DefaultNamespacePrefixMapper(new ObjectMapper(), new YAMLMapper());
++    var mapCommand = new CarmlMapCommand(new Rdf4jModelLoader(), collectingOutputHandler, prefixMapper, List.of());
++    var rdfFormats = RDFWriterRegistry.getInstance()
++        .getKeys()
++        .stream()
++        .map(RDFFormat::getDefaultFileExtension)
++        .collect(Collectors.toCollection(LinkedHashSet::new));
++    var localCommandLine = new CommandLine(new CarmlCommand(), createFactory(new OutputRdfFormats(rdfFormats)))
++        .setExecutionStrategy(LoggingOptions::executionStrategy)
++        .addSubcommand("map", mapCommand);
++    var args = new String[] {"map", "-m", mapping, "-F", "nt", "-E", "reactive", "-fd", functionDescriptions};
++
++    // When
++    int exitCode = localCommandLine.execute(args);
++
++    // Then
++    assertThat(exitCode, is(0));
++    assertThat(output.toString(),
++        containsString("<http://example.com/venus> <http://xmlns.com/foaf/0.1/name> \"VENUS\""));
++  }
++
+   @Test
+   void givenIncorrectPrefixMapping_whenMapCommandRun_thenExitWithUsageCode() throws Exception {
+     // Given
+diff --git a/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/functions.ttl b/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/functions.ttl
+new file mode 100644
+index 0000000..5aa1b9d
+--- /dev/null
++++ b/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/functions.ttl
+@@ -0,0 +1,16 @@
++@prefix fno: <https://w3id.org/function/ontology#> .
++@prefix grel: <http://users.ugent.be/~bjdmeest/function/grel.ttl#> .
++@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
++
++grel:toUpperCase a fno:Function ;
++    fno:expects ( grel:valueParam ) ;
++    fno:returns ( grel:stringOut ) .
++
++grel:valueParam a fno:Parameter ;
++    fno:predicate grel:valueParameter ;
++    fno:type xsd:string ;
++    fno:required "true"^^xsd:boolean .
++
++grel:stringOut a fno:Output ;
++    fno:predicate grel:stringOutput ;
++    fno:type xsd:string .
+diff --git a/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/mapping.rml.ttl b/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/mapping.rml.ttl
+new file mode 100644
+index 0000000..8d9a976
+--- /dev/null
++++ b/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/mapping.rml.ttl
+@@ -0,0 +1,25 @@
++@prefix foaf: <http://xmlns.com/foaf/0.1/> .
++@prefix rml: <http://w3id.org/rml/> .
++@prefix grel: <http://users.ugent.be/~bjdmeest/function/grel.ttl#> .
++
++<http://example.com/TriplesMap1>
++    rml:logicalSource [
++        rml:source [ a rml:RelativePathSource ;
++            rml:root rml:MappingDirectory ;
++            rml:path "people.csv" ] ;
++        rml:referenceFormulation rml:CSV
++    ] ;
++    rml:subjectMap [ rml:template "http://example.com/{name}" ] ;
++    rml:predicateObjectMap [
++        rml:predicate foaf:name ;
++        rml:objectMap [
++            rml:functionExecution [
++                rml:function grel:toUpperCase ;
++                rml:input [
++                    rml:parameter grel:valueParam ;
++                    rml:inputValueMap [ rml:reference "name" ]
++                ]
++            ] ;
++            rml:return grel:stringOut
++        ]
++    ] .
+diff --git a/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/people.csv b/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/people.csv
+new file mode 100644
+index 0000000..bf62e35
+--- /dev/null
++++ b/carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/people.csv
+@@ -0,0 +1,2 @@
++name
++venus
+diff --git a/pom.xml b/pom.xml
+index c87deb8..853eebc 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -58,6 +58,8 @@
+         <slf4j.version>2.0.16</slf4j.version>
+         <commons-lang3.version>3.20.0</commons-lang3.version>
+         <commons-io.version>2.18.0</commons-io.version>
++        <grel-functions-java.version>v0.10.1</grel-functions-java.version>
++        <idlab-functions-java.version>1.4.0</idlab-functions-java.version>
+         <system-lambda.version>1.2.1</system-lambda.version>
+         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
+         <sonar.organization>carml</sonar.organization>
+@@ -127,6 +129,16 @@
+                 <artifactId>carml-engine</artifactId>
+                 <version>${carml.version}</version>
+             </dependency>
++            <dependency>
++                <groupId>com.github.fnoio</groupId>
++                <artifactId>grel-functions-java</artifactId>
++                <version>${grel-functions-java.version}</version>
++            </dependency>
++            <dependency>
++                <groupId>be.ugent.idlab.knows</groupId>
++                <artifactId>idlab-functions-java</artifactId>
++                <version>${idlab-functions-java.version}</version>
++            </dependency>
+             <dependency>
+                 <groupId>io.carml</groupId>
+                 <artifactId>carml-logical-source-resolver-xpath</artifactId>
+@@ -230,6 +242,14 @@
+     </distributionManagement>
+ 
+     <repositories>
++        <!-- grel-functions-java (com.github.fnoio) is published on JitPack only -->
++        <repository>
++            <id>jitpack.io</id>
++            <url>https://jitpack.io</url>
++            <snapshots>
++                <enabled>false</enabled>
++            </snapshots>
++        </repository>
+         <repository>
+             <name>Central Portal Snapshots</name>
+             <id>central-portal-snapshots</id>
+-- 
+2.43.0
+

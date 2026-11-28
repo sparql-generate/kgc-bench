@@ -70,7 +70,8 @@ ENGINE_ORDER = ["sg-java", "sg-java-nostream", "sg-java-translated", "sg-java-tr
                 "pysparql-generate", "pysparql-generate-translated", "pysparql-generate-translated-tau",
                 "morph-kgc", "morph-kgc-4p", "rmlmapper", "sdm-rdfizer", "rpt", "sparql-anything",
                 "rocketrml", "flexrml", "burp", "rmlstreamer", "shexml",
-                "carml", "carml-reactive", "mappingweaver", "typhon"]
+                "carml", "carml-reactive", "carml-dedup", "carml-reactive-dedup", "mappingweaver",
+                "typhon"]
 # (workload, engine) pairs not run, with the reason
 SKIP = {}
 
@@ -85,7 +86,7 @@ def engine_env(engine):
 
 def engine_version(engine):
     patches = [p.strip() for p in os.environ.get("KGC_BENCH_PATCHES", "").split(",") if p.strip()]
-    if patches and engine_env(engine):
+    if patches and (engine_env(engine) or engine.name.startswith("carml")):
         return engine.version() + " [patches: %s]" % ", ".join(patches)
     return engine.version()
 

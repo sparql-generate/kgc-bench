@@ -74,7 +74,7 @@ from harness import database, rdfcompare, rmlengines, sandbox, sg
 
 SG_ENGINES = ("sg-java", "sg-java-2.1.0", "pysparql-generate")
 RML_ENGINES = ("rpt", "morph-kgc", "rmlmapper", "sdm-rdfizer") + rmlengines.NEW_RML_ENGINES + \
-    rmlengines.CEUR_ENGINES + ("rmlmapper-rmlviewer",)
+    rmlengines.CEUR_ENGINES + rmlengines.CARML_DEDUP_ENGINES + ("rmlmapper-rmlviewer",)
 MODES = {"hand": SG_ENGINES, "translated": SG_ENGINES, "rml": RML_ENGINES}
 
 # the KG-Construct CG modules: metadata.csv without data format nor base IRI,
@@ -471,7 +471,7 @@ def rml_steps(engine, work, base, db=None, expects_error=False):
         # part files in a directory, merged into OUTPUT by run_rml_engine
         return [(rmlengines.command(engine, "mapping.ttl", "rmlstreamer-parts", base), None)], \
             os.path.join(work, "rmlstreamer-parts")
-    if engine in ("carml", "carml-reactive"):
+    if rmlengines.is_carml(engine):
         return [(rmlengines.command(engine, os.path.join(work, "mapping.ttl"), out, base), None)], out
     if engine in ("mappingweaver", "mappingweaver-rmlviewer"):
         steps, mapping = viewer_steps(engine, work)
@@ -647,8 +647,13 @@ def engine_version(engine):
         return "RPT " + VERSIONS.get("RPT_VERSION", "")
     if engine == "rmlmapper":
         return "RMLMapper " + VERSIONS.get("RMLMAPPER_VERSION", "")
-    if engine in rmlengines.NEW_RML_ENGINES + rmlengines.CEUR_ENGINES + ("rmlmapper-rmlviewer",):
-        return rmlengines.LABEL[engine] + " " + rmlengines.version(engine)
+    if engine in rmlengines.NEW_RML_ENGINES + rmlengines.CEUR_ENGINES + \
+            rmlengines.CARML_DEDUP_ENGINES + ("rmlmapper-rmlviewer",):
+        label = rmlengines.LABEL[engine] + " " + rmlengines.version(engine)
+        # a build with patches proposed upstream (scripts/build_ceur_engines.sh)
+        if rmlengines.is_carml(engine) and os.environ.get("KGC_BENCH_PATCHES"):
+            label += " [patches: %s]" % os.environ["KGC_BENCH_PATCHES"]
+        return label
     if engine in ("morph-kgc", "sdm-rdfizer"):
         # the version installed (and run), pinned in requirements.txt
         from importlib import metadata
