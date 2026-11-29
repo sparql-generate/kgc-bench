@@ -1,0 +1,66 @@
+memory cap: 16G per process, 21474836480 for slice agents-ceur.slice
+machine: {"date": "2026-11-29T00:53:39", "host": "FAYOL-LEFRANCOI", "cpu": "Intel(R) Xeon(R) W-11955M CPU @ 2.60GHz", "cpus": 16, "ram_gb": 62.0, "kernel": "6.14.0-37-generic", "os": "Ubuntu 24.04.5 LTS", "java": "openjdk version \"21.0.13.1\" 2026-11-17", "python": "3.12.3", "loadavg": ["9.99", "10.58", "8.82"], "mem_available_gb": 46.3, "mem_cap": "16G", "busy": [{"pid": 12695, "name": "code", "cpu": 1, "rss_gb": 1.2, "cmd": "/usr/share/code/code ~/.vscode/extensions/ms-python.vscode-pylanc"}], "cpus_allowed": "all", "limits": {"memory": "16G", "time_s": 600, "time_s_at": [], "xmx": "12288m"}}
+== gtfs scale 10
+  morph-kgc
+    run 1: ok 9.16s 2846.4 MB
+    run 2: ok 9.29s 2800.0 MB
+    run 3: ok 9.05s 2822.4 MB
+  morph-kgc            ok    best 9.051s  peak 2822.4 MB  3959530 triples  
+  carml
+    run 1: oom 13.24s 16368.5 MB
+  carml                OOM   best s  peak  MB   triples  killed at the memory cap (16G)
+  carml-reactive
+    run 1: timeout 600.30s 3832.0 MB
+  carml-reactive       DNF   best s  peak  MB   triples  
+  carml-dedup
+    run 1: ok 23.13s 7420.7 MB
+    run 2: ok 23.61s 7342.8 MB
+    run 3: ok 23.73s 7436.9 MB
+  carml-dedup          ok    best 23.127s  peak 7420.7 MB  3959530 triples  
+  carml-reactive-dedup
+    run 1: timeout 600.55s 9818.0 MB
+  carml-reactive-dedup DNF   best s  peak  MB   triples  
+  typhon
+    run 1: ok 35.05s 4250.5 MB
+    run 2: ok 35.86s 3853.8 MB
+    run 3: ok 34.56s 5906.2 MB
+  typhon               ok    best 34.563s  peak 5906.2 MB  3959530 triples  
+  check carml-dedup          vs morph-kgc: value
+  check typhon               vs morph-kgc: no fingerprint differs: 3959530 triples, 3959530 for morph-kgc
+== gtfs-inverted scale 10
+  morph-kgc
+    run 1: ok 8.75s 2717.0 MB
+    run 2: ok 9.15s 2711.6 MB
+    run 3: ok 9.40s 2816.9 MB
+  morph-kgc            ok    best 8.752s  peak 2717.0 MB  3959530 triples  
+  carml
+    run 1: ok 37.78s 5933.7 MB
+    run 2: ok 38.55s 6220.0 MB
+    run 3: ok 40.60s 5782.1 MB
+  carml                ok    best 37.776s  peak 5933.7 MB  3959530 triples  
+  carml-reactive
+    run 1: ok 70.56s 2090.2 MB
+    run 2: ok 68.88s 2316.9 MB
+    run 3: ok 71.63s 2453.7 MB
+  carml-reactive       ok    best 68.876s  peak 2316.9 MB  3959530 triples  
+  carml-dedup
+    run 1: ok 25.18s 7373.5 MB
+    run 2: ok 24.15s 7163.1 MB
+    run 3: ok 23.70s 7390.6 MB
+  carml-dedup          ok    best 23.704s  peak 7390.6 MB  3959530 triples  
+  carml-reactive-dedup
+    run 1: ok 45.82s 4987.4 MB
+    run 2: ok 45.99s 5480.1 MB
+    run 3: ok 47.10s 5195.3 MB
+  carml-reactive-dedup ok    best 45.816s  peak 4987.4 MB  3959530 triples  
+  typhon
+    run 1: ok 36.04s 5044.4 MB
+    run 2: ok 34.77s 4812.2 MB
+    run 3: ok 35.36s 5175.9 MB
+  typhon               ok    best 34.769s  peak 4812.2 MB  3959530 triples  
+  check carml                vs morph-kgc: value
+  check carml-reactive       vs morph-kgc: value
+  check carml-dedup          vs morph-kgc: value
+  check carml-reactive-dedup vs morph-kgc: value
+  check typhon               vs morph-kgc: no fingerprint differs: 3959530 triples, 3959530 for morph-kgc
+results/perf.csv, results/machine.json written

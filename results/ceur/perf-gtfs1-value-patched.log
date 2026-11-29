@@ -1,0 +1,80 @@
+memory cap: 16G per process, 21474836480 for slice agents-ceur.slice
+machine: {"date": "2026-11-28T23:00:50", "host": "FAYOL-LEFRANCOI", "cpu": "Intel(R) Xeon(R) W-11955M CPU @ 2.60GHz", "cpus": 16, "ram_gb": 62.0, "kernel": "6.14.0-37-generic", "os": "Ubuntu 24.04.5 LTS", "java": "openjdk version \"21.0.13.1\" 2026-11-17", "python": "3.12.3", "loadavg": ["13.73", "13.12", "13.56"], "mem_available_gb": 45.8, "mem_cap": "16G", "busy": [{"pid": 12695, "name": "code", "cpu": 0, "rss_gb": 1.1, "cmd": "/usr/share/code/code ~/.vscode/extensions/ms-python.vscode-pylanc"}], "cpus_allowed": "all", "limits": {"memory": "16G", "time_s": 600, "time_s_at": [], "xmx": "12288m"}}
+== gtfs scale 1
+  morph-kgc
+    run 1: ok 3.95s 583.0 MB
+    run 2: ok 3.94s 567.0 MB
+    run 3: ok 3.90s 593.9 MB
+  morph-kgc            ok    best 3.903s  peak 593.9 MB  395953 triples  
+  carml
+    run 1: ok 162.76s 4048.3 MB
+    run 2: ok 162.66s 3753.3 MB
+    run 3: error 3.30s 2274.4 MB
+  carml                ok    best 162.659s  peak 3753.3 MB  395953 triples  at io.carml.jar.app.CarmlJarRdf4jApplication.main(CarmlJarRdf4jApplication.java:14)
+  carml-reactive
+    run 1: ok 159.76s 2212.8 MB
+    run 2: ok 160.90s 2009.9 MB
+    run 3: ok 164.60s 1949.5 MB
+  carml-reactive       ok    best 159.76s  peak 2212.8 MB  395953 triples  
+  carml-dedup
+    run 1: ok 4.97s 2533.2 MB
+    run 2: ok 5.05s 2679.5 MB
+    run 3: ok 4.64s 1936.2 MB
+  carml-dedup          ok    best 4.639s  peak 1936.2 MB  395953 triples  
+  carml-reactive-dedup
+    run 1: ok 166.07s 3303.8 MB
+    run 2: ok 168.68s 3167.3 MB
+    run 3: ok 167.33s 3325.5 MB
+  carml-reactive-dedup ok    best 166.07s  peak 3303.8 MB  395953 triples  
+  typhon
+    run 1: ok 9.04s 892.2 MB
+    run 2: ok 9.17s 976.0 MB
+    run 3: ok 9.15s 975.0 MB
+  typhon               ok    best 9.041s  peak 892.2 MB  395953 triples  
+  mappingweaver
+    run 1: timeout 600.77s 13740.7 MB
+  mappingweaver        DNF   best s  peak  MB   triples  SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+  check carml                vs morph-kgc: value
+  check carml-reactive       vs morph-kgc: value
+  check carml-dedup          vs morph-kgc: value
+  check carml-reactive-dedup vs morph-kgc: value
+  check typhon               vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+== gtfs-inverted scale 1
+  morph-kgc
+    run 1: ok 4.19s 608.9 MB
+    run 2: ok 3.69s 655.9 MB
+    run 3: ok 3.69s 652.8 MB
+  morph-kgc            ok    best 3.685s  peak 655.9 MB  395953 triples  
+  carml
+    run 1: ok 6.81s 2733.4 MB
+    run 2: ok 6.77s 2418.6 MB
+    run 3: ok 6.67s 2681.8 MB
+  carml                ok    best 6.671s  peak 2681.8 MB  395953 triples  
+  carml-reactive
+    run 1: ok 9.45s 1511.2 MB
+    run 2: ok 9.38s 1316.3 MB
+    run 3: ok 9.25s 1531.4 MB
+  carml-reactive       ok    best 9.248s  peak 1531.4 MB  395953 triples  
+  carml-dedup
+    run 1: ok 4.97s 1963.2 MB
+    run 2: ok 4.89s 2149.1 MB
+    run 3: ok 5.00s 2114.2 MB
+  carml-dedup          ok    best 4.888s  peak 2149.1 MB  395953 triples  
+  carml-reactive-dedup
+    run 1: ok 6.80s 2088.9 MB
+    run 2: ok 6.68s 2139.7 MB
+    run 3: ok 6.76s 2101.7 MB
+  carml-reactive-dedup ok    best 6.682s  peak 2139.7 MB  395953 triples  
+  typhon
+    run 1: ok 9.17s 984.2 MB
+    run 2: error 1.12s 225.2 MB
+  typhon               ok    best 9.171s  peak 984.2 MB  395953 triples  ... 1 more
+  mappingweaver
+    run 1: timeout 600.72s 13830.5 MB
+  mappingweaver        DNF   best s  peak  MB   triples  SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+  check carml                vs morph-kgc: value
+  check carml-reactive       vs morph-kgc: value
+  check carml-dedup          vs morph-kgc: value
+  check carml-reactive-dedup vs morph-kgc: value
+  check typhon               vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+results/perf.csv, results/machine.json written

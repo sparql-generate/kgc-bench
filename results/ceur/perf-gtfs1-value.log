@@ -1,0 +1,80 @@
+memory cap: 16G per process, 21474836480 for slice agents-ceur.slice
+machine: {"date": "2026-11-28T23:56:27", "host": "FAYOL-LEFRANCOI", "cpu": "Intel(R) Xeon(R) W-11955M CPU @ 2.60GHz", "cpus": 16, "ram_gb": 62.0, "kernel": "6.14.0-37-generic", "os": "Ubuntu 24.04.5 LTS", "java": "openjdk version \"21.0.13.1\" 2026-11-17", "python": "3.12.3", "loadavg": ["6.11", "9.74", "8.93"], "mem_available_gb": 46.0, "mem_cap": "16G", "busy": [{"pid": 571065, "name": "chrome", "cpu": 39, "rss_gb": 0.3, "cmd": "/opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=784444 --enable"}, {"pid": 785167, "name": "chrome", "cpu": 21, "rss_gb": 0.3, "cmd": "/opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=784444 --enable"}, {"pid": 12695, "name": "code", "cpu": 0, "rss_gb": 1.2, "cmd": "/usr/share/code/code ~/.vscode/extensions/ms-python.vscode-pylanc"}], "cpus_allowed": "all", "limits": {"memory": "16G", "time_s": 600, "time_s_at": [], "xmx": "12288m"}}
+== gtfs scale 1
+  morph-kgc
+    run 1: ok 3.76s 603.1 MB
+    run 2: ok 3.80s 665.6 MB
+    run 3: ok 3.86s 624.7 MB
+  morph-kgc            ok    best 3.761s  peak 603.1 MB  395953 triples  
+  carml
+    run 1: ok 160.17s 3762.4 MB
+    run 2: ok 161.28s 3950.6 MB
+    run 3: ok 159.34s 3824.1 MB
+  carml                ok    best 159.343s  peak 3824.1 MB  395953 triples  
+  carml-reactive
+    run 1: ok 162.74s 1965.8 MB
+    run 2: ok 162.69s 2111.9 MB
+    run 3: ok 161.19s 2051.4 MB
+  carml-reactive       ok    best 161.19s  peak 2051.4 MB  395953 triples  
+  carml-dedup
+    run 1: ok 5.05s 2597.1 MB
+    run 2: ok 5.43s 2612.3 MB
+    run 3: ok 4.96s 2487.7 MB
+  carml-dedup          ok    best 4.964s  peak 2487.7 MB  395953 triples  
+  carml-reactive-dedup
+    run 1: ok 166.36s 3461.6 MB
+    run 2: ok 160.23s 3358.2 MB
+    run 3: ok 165.74s 3255.0 MB
+  carml-reactive-dedup ok    best 160.227s  peak 3358.2 MB  395953 triples  
+  typhon
+    run 1: ok 9.15s 995.7 MB
+    run 2: error 1.08s 238.2 MB
+  typhon               ok    best 9.153s  peak 995.7 MB  395953 triples  ... 1 more
+  mappingweaver
+    run 1: timeout 600.71s 13639.4 MB
+  mappingweaver        DNF   best s  peak  MB   triples  SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+  check carml                vs morph-kgc: value
+  check carml-reactive       vs morph-kgc: value
+  check carml-dedup          vs morph-kgc: value
+  check carml-reactive-dedup vs morph-kgc: value
+  check typhon               vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+== gtfs-inverted scale 1
+  morph-kgc
+    run 1: ok 3.72s 626.4 MB
+    run 2: ok 3.68s 653.1 MB
+    run 3: ok 3.75s 580.8 MB
+  morph-kgc            ok    best 3.684s  peak 653.1 MB  395953 triples  
+  carml
+    run 1: ok 6.70s 2483.4 MB
+    run 2: ok 6.73s 2687.2 MB
+    run 3: ok 6.78s 2369.0 MB
+  carml                ok    best 6.704s  peak 2483.4 MB  395953 triples  
+  carml-reactive
+    run 1: ok 9.18s 1438.8 MB
+    run 2: ok 8.98s 1451.3 MB
+    run 3: ok 9.10s 1530.3 MB
+  carml-reactive       ok    best 8.985s  peak 1451.3 MB  395953 triples  
+  carml-dedup
+    run 1: ok 5.10s 1987.3 MB
+    run 2: ok 4.89s 1983.3 MB
+    run 3: ok 5.18s 2717.5 MB
+  carml-dedup          ok    best 4.892s  peak 1983.3 MB  395953 triples  
+  carml-reactive-dedup
+    run 1: ok 6.80s 2155.4 MB
+    run 2: ok 6.81s 2039.5 MB
+    run 3: ok 7.01s 2233.4 MB
+  carml-reactive-dedup ok    best 6.803s  peak 2155.4 MB  395953 triples  
+  typhon
+    run 1: ok 9.37s 1095.9 MB
+    run 2: ok 9.37s 1003.6 MB
+    run 3: ok 9.50s 969.9 MB
+  typhon               ok    best 9.368s  peak 1095.9 MB  395953 triples  
+  mappingweaver
+    run 1: timeout 600.71s 13699.8 MB
+  mappingweaver        DNF   best s  peak  MB   triples  SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+  check carml                vs morph-kgc: value
+  check carml-reactive       vs morph-kgc: value
+  check carml-dedup          vs morph-kgc: value
+  check carml-reactive-dedup vs morph-kgc: value
+  check typhon               vs morph-kgc: no fingerprint differs: 395953 triples, 395953 for morph-kgc
+results/perf.csv, results/machine.json written
