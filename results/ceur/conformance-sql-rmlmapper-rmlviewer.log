@@ -1,0 +1,21 @@
+rml-test-cases-sql RMLTC0002f-MySQL rml        rmlmapper-rmlviewer FAIL no error raised
+rml-test-cases-sql RMLTC0002f-PostgreSQL rml        rmlmapper-rmlviewer FAIL no error raised
+rml-test-cases-sql RMLTC0002f-SQLServer rml        rmlmapper-rmlviewer FAIL no error raised
+rml-test-cases-sql RMLTC0002i-PostgreSQL rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: column "name" does not exist
+rml-test-cases-sql RMLTC0002j-PostgreSQL rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: column "nocolumnname" does not exist
+rml-test-cases-sql RMLTC0002j-MySQL rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Unknown column 'NoColumnName' in 'field list'
+rml-test-cases-sql RMLTC0002j-SQLServer rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - Invalid column name 'NoColumnName'.
+rml-test-cases-sql RMLTC0011a-MySQL rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_dat
+rml-test-cases-sql RMLTC0011a-PostgreSQL rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_dat
+rml-test-cases-sql RMLTC0011a-SQLServer rml        rmlmapper-rmlviewer FAIL Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_dat
+rml-test-cases-sql RMLTC0015a-PostgreSQL rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: relation "Country" does not exist
+rml-test-cases-sql RMLTC0015a-MySQL rml        rmlmapper-rmlviewer FAIL ERROR be.ugent.rml.cli.Main               .run(442) - You have an error in your SQL syntax; check the manual t
+rml-test-cases-sql RMLTC0016e-PostgreSQL rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0016e-SQLServer rml        rmlmapper-rmlviewer FAIL graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example
+rml-test-cases-sql RMLTC0018a-MySQL rml        rmlmapper-rmlviewer FAIL graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://xmlns.com/foaf
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-test-cases-sql MySQL rml        rmlmapper-rmlviewer    55     5     0     0
+rml-test-cases-sql PostgreSQL rml        rmlmapper-rmlviewer    54     6     0     0
+rml-test-cases-sql SQLServer rml        rmlmapper-rmlviewer    56     4     0     0
+results/conformance.csv written (9962 rows)
