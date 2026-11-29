@@ -327,6 +327,20 @@ such characters; an engine that writes the URI-safe version gives the same IRI a
 filter); an `xsd:double` literal takes its canonical form. Real data need it (GTFS France);
 GTFS-Madrid-Bench does not.
 
+A run stopped at the **time limit** (`DNF`) still gives its peak memory (`rss_mb`, the
+largest of GNU time and the polled anonymous memory of its scope) and the number of triples
+it wrote before the limit (`partial_triples`: the lines of its partial output, part files
+merged, duplicates included; a Turtle output is counted by its lines, an approximation),
+counted once and untimed before the output is discarded; an `OOM` run gives the same two
+columns. Its completion time is then estimated two ways, in `perf.csv`:
+`est_rate_s`, the limit times `expected_lines` over `partial_triples` (the run's own output
+rate, taken as constant; `expected_lines` is the reference's distinct triples at that scale,
+times the engine's lines per distinct triple at its largest smaller scale, for an engine that
+writes duplicates), and `est_scaling_s`, the power law of the engine's median times at its two
+largest smaller scales (linear from a single one). An estimate below the limit contradicts the
+run and is left empty; an engine that writes nothing before the limit has no `est_rate_s`.
+The engine is not run again on that workload: no other run at that scale, no larger scale.
+
 The disk then holds one output at a time, plus the spill files of its sort. On
 GTFS-Madrid-Bench an N-Triples output takes about 180 bytes a triple: about 70 MB at scale
 1, 0.7 GB at 10, 7 GB at 100 and 70 GB at 1000, plus about a fifth of that in compressed

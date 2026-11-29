@@ -38,7 +38,12 @@ is not run, the triple counts are compared with the reference's count kept in
 perf.csv (a count does not depend on the machine). An output that is not
 the reference's (another number of distinct triples, or another set at the
 smallest scale) is recorded wrong-output, whatever the exit code: it is not
-a measurement. Timings taken while other
+a measurement. A run stopped at the time limit (DNF) still gives its peak memory and the
+triples it wrote before the limit (partial_triples: lines of its partial output, duplicates
+included); its completion time is then estimated two ways (est_rate_s: the limit times the
+expected lines over the lines written, at the rate of the run; est_scaling_s: the power law of
+the engine's median times at its two largest smaller scales, linear from one), and the engine
+is not run again on that workload (no other run, no larger scale). Timings taken while other
 jobs load the machine are provisional: machine.json records the load before
 and after.
 """
@@ -205,6 +210,88 @@ def drop_short_outputs(ok, row):
     return [r for r in ok if r["status"] == "ok"]
 
 
+def partial_lines(engine, work):
+    """Triples written by a run stopped at a limit: the lines of its partial output (part
+    files merged when the engine has some), counted before the output is discarded."""
+    out = engine.output(work)
+    try:
+        engine.collect(work)
+    except Exception:
+        pass
+    return _lines(out) if os.path.exists(out) else 0
+
+
+def completion_estimate(limit_s, partial, expected, done):
+    """(est_rate_s, est_scaling_s) of a run stopped at limit_s after writing `partial`
+    lines, when `expected` lines make the whole output, and `done` holds the
+    (scale, median_s) of the engine at smaller scales of the workload, with `scale` the
+    scale of the stopped run as its last item: done = [(s1, t1), ..., (scale, None)].
+    est_rate_s: limit_s * expected / partial (the run's own output rate, constant);
+    est_scaling_s: t2 * (scale / s2) ** a, with a = log(t2 / t1) / log(s2 / s1) from the two
+    largest smaller scales (a = 1 from one). An estimate below the limit contradicts the
+    run and is not given (None)."""
+    import math
+    rate = None
+    if partial and expected and expected > partial:
+        rate = round(limit_s * expected / partial, 1)
+    scaling = None
+    scale = done[-1][0]
+    prev = [(float(s), float(t)) for s, t in done[:-1] if t]
+    if prev:
+        s2, t2 = prev[-1]
+        a = 1.0
+        if len(prev) > 1:
+            s1, t1 = prev[-2]
+            if t1 > 0 and t2 > 0 and s2 != s1:
+                a = math.log(t2 / t1) / math.log(s2 / s1)
+        scaling = round(t2 * (float(scale) / s2) ** a, 1)
+    return (rate if rate and rate > limit_s else None,
+            scaling if scaling and scaling > limit_s else None)
+
+
+def expected_lines(rows, wname, scale, engine, reference=None):
+    """Lines of the whole output of `engine` at (wname, scale): the reference's distinct
+    triples at that scale (a row of this command, else `reference`, the stored one), else the
+    engine's own at its largest smaller scale, times the ratio of the scales; times the
+    engine's lines per distinct triple at its largest smaller scale (an engine that writes
+    duplicates). None when nothing gives it."""
+    mine = sorted((float(r["scale"]), r) for r in rows if r["workload"] == wname
+                  and r["engine"] == engine and r.get("status") in ("ok", "wrong-output")
+                  and r.get("triples") and float(r["scale"]) < float(scale))
+    ref = [r for r in rows if r["workload"] == wname and float(r["scale"]) == float(scale)
+           and r["engine"] in ("morph-kgc", "sg-java") and r.get("status") == "ok"
+           and r.get("triples")]
+    if ref:
+        triples = float(ref[0]["triples"])
+    elif reference and reference.get("triples"):
+        triples = float(reference["triples"])
+    elif mine:
+        triples = float(mine[-1][1]["triples"]) * float(scale) / mine[-1][0]
+    else:
+        return None
+    ratio = 1.0
+    if mine and mine[-1][1].get("lines"):
+        ratio = float(mine[-1][1]["lines"]) / float(mine[-1][1]["triples"])
+    return round(triples * ratio)
+
+
+def add_estimates(rows, wname, scale):
+    """est_rate_s and est_scaling_s of the DNF rows measured at (wname, scale)."""
+    for r in rows:
+        if r["workload"] != wname or float(r["scale"]) != float(scale) \
+                or r.get("status") != "DNF" or r.get("partial_triples") in (None, ""):
+            continue
+        done = sorted((float(x["scale"]), x.get("wall_median_s") or x.get("wall_s"))
+                      for x in rows if x["workload"] == wname and x["engine"] == r["engine"]
+                      and x.get("status") == "ok" and float(x["scale"]) < float(scale))
+        exp = expected_lines(rows, wname, scale, r["engine"], stored_reference(wname, scale))
+        rate, scaling = completion_estimate(float(r["time_limit_s"]), int(r["partial_triples"]),
+                                            exp, done + [(float(scale), None)])
+        r.update(expected_lines=exp if exp is not None else "",
+                 est_rate_s=rate if rate is not None else "",
+                 est_scaling_s=scaling if scaling is not None else "")
+
+
 def run_one(workload, scale, engine, args, log):
     work_root = os.path.join(TMP, workload.name, str(scale))
     job = workload.job(scale, work_root)
@@ -254,14 +341,18 @@ def run_one(workload, scale, engine, args, log):
         # lines of the first good output only: counting a later one rereads it
         # (82 GB at GTFS scale 1000: 40 min a run)
         lines = _lines(out) if status == "ok" and "triples" not in row_counts else None
+        partial = None
         if status != "ok":
-            # a partial output: not counted, and it may be tens of GB
+            # a run stopped at a limit: the triples it wrote before it (counted once,
+            # untimed), then the partial output, which may be tens of GB, is discarded
+            if status in ("timeout", "oom"):
+                partial = partial_lines(engine, ework)
             if os.path.exists(out):
                 os.remove(out)
             engine.discard(ework)
         runs.append({"workload": workload.name, "scale": scale, "engine": engine.name,
                      "run": k + 1, "status": status, "wall_s": wall, "rss_mb": rss,
-                     "lines": lines, "cg_peak_mb": res["cg_peak_mb"],
+                     "lines": lines, "partial_lines": partial, "cg_peak_mb": res["cg_peak_mb"],
                      "anon_peak_mb": res.get("anon_peak_mb"),
                      "translation_s": translations[-1] if translations else "",
                      "mem_cap": res["mem_cap"], "load1": load1,
@@ -292,12 +383,17 @@ def run_one(workload, scale, engine, args, log):
     if not ok:
         row["status"] = {"timeout": "DNF", "out-of-memory": "OOM", "oom": "OOM"}.get(
             runs[-1]["status"], "error")
+        if row["status"] in ("DNF", "OOM"):
+            # the peak memory and the triples written before the limit (Maxime, 2026-11-29)
+            row["rss_mb"] = runs[-1]["rss_mb"] or runs[-1].get("anon_peak_mb") or ""
+            row["partial_triples"] = runs[-1].get("partial_lines")
         return row, None
     best = min(ok, key=lambda r: r["wall_s"])
     walls = sorted(r["wall_s"] for r in ok)
     row.update(status="ok", wall_s=best["wall_s"], rss_mb=best["rss_mb"],
                wall_median_s=walls[len(walls) // 2])
     row["triples"] = row_counts.get("triples")
+    row["lines"] = row_counts.get("lines") or ""
     row["digest"] = row_counts.get("digest", "")
     row["digest_value"] = row_counts.get("digest_value", "")
     row.update(translation_columns(translations))
@@ -464,7 +560,8 @@ def apply_cap_option(args):
 
 
 RUN_FIELDS = ["date", "campaign", "workload", "scale", "engine", "run", "status", "wall_s",
-              "rss_mb", "cg_peak_mb", "mem_cap", "load1", "anon_peak_mb", "translation_s"]
+              "rss_mb", "cg_peak_mb", "mem_cap", "load1", "anon_peak_mb", "translation_s",
+              "partial_lines"]
 
 
 def open_runs_log(path):
@@ -643,6 +740,16 @@ def main(argv=None):
                     eng.name, row["status"], row["wall_s"], row["rss_mb"],
                     row["triples"], row["note"]), flush=True)
                 save()
+            add_estimates(rows, wname, scale)
+            for x in rows:
+                if x["workload"] == wname and float(x["scale"]) == float(scale) \
+                        and x.get("status") == "DNF" and x.get("partial_triples") not in (None, ""):
+                    publiclog.event(event="estimate", workload=wname, scale=scale,
+                                    engine=x["engine"], mem_mb=x.get("rss_mb"),
+                                    partial_triples=x.get("partial_triples"),
+                                    expected=x.get("expected_lines"),
+                                    est_rate_s=x.get("est_rate_s"),
+                                    est_scaling_s=x.get("est_scaling_s"))
             check_scale(rows, wname, scale, outputs, args)
             for x in rows:
                 if x["workload"] == wname and x["scale"] == scale and x.get("equivalent"):
@@ -660,7 +767,8 @@ def main(argv=None):
 FIELDS = ["workload", "scale", "engine", "version", "status", "viable", "runs", "wall_s",
           "wall_median_s", "rss_mb", "mem_cap", "triples", "equivalent", "note", "date",
           "campaign", "digest", "digest_value", "time_limit_s", "translation_s", "translation_min_s",
-          "translation_max_s"]
+          "translation_max_s", "lines", "partial_triples", "expected_lines", "est_rate_s",
+          "est_scaling_s"]
 
 
 def write_rows(rows, date):
