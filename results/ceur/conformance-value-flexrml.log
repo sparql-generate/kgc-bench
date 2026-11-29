@@ -1,0 +1,355 @@
+rml-test-cases  RMLTC0002a-JSON  rml        flexrml          FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases  RMLTC0002a-XML   rml        flexrml          FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases  RMLTC0002a-CSV   rml        flexrml          FAIL graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.
+rml-test-cases  RMLTC0007c-JSON  rml        flexrml          FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007c-CSV   rml        flexrml          FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007c-XML   rml        flexrml          FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007d-CSV   rml        flexrml          FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007d-XML   rml        flexrml          FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007d-JSON  rml        flexrml          FAIL graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://
+rml-test-cases  RMLTC0007e-JSON  rml        flexrml          FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007e-CSV   rml        flexrml          FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007f-XML   rml        flexrml          FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007f-CSV   rml        flexrml          FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007f-JSON  rml        flexrml          FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0007e-XML   rml        flexrml          FAIL graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Stude
+rml-test-cases  RMLTC0008a-CSV   rml        flexrml          FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases  RMLTC0008a-JSON  rml        flexrml          FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases  RMLTC0008a-XML   rml        flexrml          FAIL graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <ht
+rml-test-cases  RMLTC0008b-CSV   rml        flexrml          FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-test-cases  RMLTC0008b-JSON  rml        flexrml          FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-test-cases  RMLTC0008b-XML   rml        flexrml          FAIL graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20William
+rml-test-cases  RMLTC0011b-XML   rml        flexrml          FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases  RMLTC0011b-JSON  rml        flexrml          FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases  RMLTC0011b-CSV   rml        flexrml          FAIL graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://examp
+rml-test-cases  RMLTC0012a-CSV   rml        flexrml          FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/20
+rml-test-cases  RMLTC0012a-JSON  rml        flexrml          FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/20
+rml-test-cases  RMLTC0012a-XML   rml        flexrml          FAIL graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/20
+rml-test-cases  RMLTC0019b-CSV   rml        flexrml          FAIL error (exit code 1): 
+rml-test-cases  RMLTC0019b-JSON  rml        flexrml          FAIL error (exit code 1): 
+rml-test-cases  RMLTC0019b-XML   rml        flexrml          FAIL error (exit code 1): 
+rml-test-cases  RMLTC0020b-CSV   rml        flexrml          FAIL error (exit code 1): 
+rml-test-cases  RMLTC0020b-XML   rml        flexrml          FAIL error (exit code 1): 
+rml-test-cases  RMLTC0020b-JSON  rml        flexrml          FAIL error (exit code 1): 
+rml-test-cases-sql RMLTC0000-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0000-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0001a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0000-MySQL  rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0001a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0001b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0001b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0001a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0001b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002d-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002d-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002d-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002i-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002i-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002j-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002j-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002i-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0003b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0002j-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0003b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0003c-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0003c-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0004a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0004a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0003b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0003c-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0004a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0005a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0005a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0005b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0005b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0006a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0006a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0005a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0005b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0006a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007c-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007c-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007d-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007d-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007c-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007e-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007e-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007f-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007f-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007d-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007g-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007g-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007e-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007f-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007h-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007h-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007h-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0007g-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008c-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008c-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0008c-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009c-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009c-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009d-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009d-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009c-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0009d-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010c-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010c-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0011a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0011a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0010c-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0011b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0011b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0011a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0011b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012e-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012e-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0013a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0013a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0012e-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0014d-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0013a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0014d-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0015a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0015a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0014d-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0015a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016c-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016c-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016d-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016d-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016e-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016e-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016c-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016d-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0018a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0018a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0016e-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0019a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0019a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0018a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0019b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0019b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0020a-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0020a-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0019a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0020b-PostgreSQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0019b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0020b-MySQL rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0020a-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-test-cases-sql RMLTC0020b-SQLServer rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-io          RMLSTC0004a      rml        flexrml          FAIL graph (default) differs (10 vs 12 triples, 5 and 7 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0004c      rml        flexrml          FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0005b      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0001f      rml        flexrml          FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0001c      rml        flexrml          FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0002l      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0007d      rml        flexrml          FAIL error (exit code 1): Error: Unsupported reference formulation for source '/mnt/nvme0/dev/github.com/sparql-gen
+rml-io          RMLSTC0010a      rml        flexrml          FAIL no error raised
+rml-io          RMLTTC0006d      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004a      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0007a      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0004c      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002q      rml        flexrml          FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0002d      rml        flexrml          FAIL error (exit code 1): Error: Unknown exception caught while executing simple mapping.
+rml-io          RMLSTC0008b      rml        flexrml          FAIL graph (default) differs (12 vs 12 triples, 1 and 1 apart); extra: <http://example.org/6> <http://xmlns.com/foa
+rml-io          RMLTTC0005a      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0002e      rml        flexrml          FAIL error (exit code 1): Error: Unknown exception caught while executing simple mapping.
+rml-io          RMLTTC0002k      rml        flexrml          FAIL different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected ['None']
+rml-io          RMLTTC0002g      rml        flexrml          FAIL different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0004d      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0001d      rml        flexrml          FAIL different named graphs: got ['http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0006c      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006a      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0009a      rml        flexrml          FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0001b      rml        flexrml          FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLSTC0012b      rml        flexrml          FAIL error (exit code 1): Error: Attribute not found: '../@id'
+rml-io          RMLSTC0002c      rml        flexrml          FAIL error (exit code 1): Error: Unknown exception caught while executing simple mapping.
+rml-io          RMLTTC0001a      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0012e      rml        flexrml          FAIL error (exit code 1): Error: Attribute not found: 'skills/skill'
+rml-io          RMLTTC0002i      rml        flexrml          FAIL different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0002r      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0012c      rml        flexrml          FAIL error (exit code 1): Error: Attribute not found: '../../../@id'
+rml-io          RMLTTC0002a      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002p      rml        flexrml          FAIL graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0004b      rml        flexrml          FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLSTC0003       rml        flexrml          FAIL error (exit code 1): ence formulation for source './res
+rml-io          RMLTTC0004f      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0012d      rml        flexrml          FAIL error (exit code 1): Error: Attribute not found: '../../@id'
+rml-io          RMLTTC0004g      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002o      rml        flexrml          FAIL different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected [
+rml-io          RMLTTC0002b      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002n      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0003a      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002c      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002d      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002m      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0010b      rml        flexrml          FAIL no error raised
+rml-io          RMLSTC0001b      rml        flexrml          FAIL error (exit code 1): Error: Unknown exception caught while executing simple mapping.
+rml-io          RMLTTC0002j      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0002b      rml        flexrml          FAIL error (exit code 1): Error: Unknown exception caught while executing simple mapping.
+rml-io          RMLSTC0006b      rml        flexrml          FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0004e      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002e      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0006e      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLSTC0007b      rml        flexrml          FAIL graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foa
+rml-io          RMLTTC0004b      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0001e      rml        flexrml          FAIL graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf
+rml-io          RMLTTC0006b      rml        flexrml          FAIL different named graphs: got ['None'], expected []
+rml-io          RMLTTC0002f      rml        flexrml          FAIL different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected []
+rml-io          RMLTTC0002h      rml        flexrml          FAIL different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected []
+rml-io          RMLSTC0006a      rml        flexrml          FAIL error (exit code 1): Error: No logical source path found.
+rml-fnml        RMLFNMLTC0003-CSV rml        flexrml          FAIL error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab
+rml-fnml        RMLFNMLTC0011-CSV rml        flexrml          FAIL error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab
+rml-fnml        RMLFNMLTC0031-CSV rml        flexrml          FAIL error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab
+rml-fnml        RMLFNMLTC0061-CSV rml        flexrml          FAIL error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab
+rml-fnml        RMLFNMLTC0200    rml        flexrml          FAIL error (exit code 1): Error: No logical source found for TriplesMap.
+rml-cc          RMLTC-CC-0009-DUP-Bag rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0002-Bag rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0001-Alt rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0005-Car2 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0001-Bag rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0006-IT3 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0003-EL-BN rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0001-List rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0006-IT4 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0006-IT5 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0006-IT2 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0004-SM5 rml        flexrml          FAIL error (exit code 1): Error: Function resolution failed.
+rml-cc          RMLTC-CC-0009-DUP-List rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0004-SM2 rml        flexrml          FAIL error (exit code 1): Error: Function resolution failed.
+rml-cc          RMLTC-CC-0004-SM3 rml        flexrml          FAIL error (exit code 1): Error: Function resolution failed.
+rml-cc          RMLTC-CC-0004-SM4 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0010-Lista rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0005-App2 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0003-NELb rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0003-NEB rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0003-NEL rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0001-Seq rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0006-IT0 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0006-IT1 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0005-Car1 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0007-NES rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0004-SM1 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0003-EL rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0003-EB rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0002-List rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0003-EL-Named rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0010-Listb rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-cc          RMLTC-CC-0005-App1 rml        flexrml          FAIL error (exit code 1): Error: Could not open JSON source: B738439
+rml-io          RMLSTC0007c      rml        flexrml          FAIL error (exit code 139): 
+rml-cc          RMLTC-CC-0008-ROMa rml        flexrml          FAIL error (exit code 139): 
+rml-cc          RMLTC-CC-0008-ROMb rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC009     rml        flexrml          FAIL no error raised
+rml-star        RMLSTARTC003a    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC006b    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC007a    rml        flexrml          FAIL error (exit code 1): 
+rml-star        RMLSTARTC008b    rml        flexrml          FAIL error (exit code 1): 
+rml-star        RMLSTARTC005b    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC004a    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC001b    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC002b    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC010     rml        flexrml          FAIL no error raised
+rml-star        RMLSTARTC006a    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC003b    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC005a    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC008a    rml        flexrml          FAIL error (exit code 1): 
+rml-star        RMLSTARTC007b    rml        flexrml          FAIL error (exit code 1): 
+rml-lv          RMLLVTC0000a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0000b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0000c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0001a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0001b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0001c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0001d     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0002a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0002b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0002c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0003a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0003b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0003c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0004a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0004b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0004c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0004d     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0006a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0006b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0006c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0006d     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0006e     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0006f     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0007a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0007b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0007c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0010a     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0010b     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0010c     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0010d     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-lv          RMLLVTC0010e     rml        flexrml          FAIL error (exit code 1): Error: No source found for logical source.
+rml-star        RMLSTARTC001a    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC004b    rml        flexrml          FAIL error (exit code 139): 
+rml-star        RMLSTARTC002a    rml        flexrml          FAIL error (exit code 139): 
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-cc          JSON  rml        flexrml              0    35     0     0
+rml-core        JSON  rml        flexrml             76     0     0     0
+rml-fnml        -     rml        flexrml              1     1     0     0
+rml-fnml        CSV   rml        flexrml             16     4     0     0
+rml-io          CSV   rml        flexrml              0     9     0     0
+rml-io          JSON  rml        flexrml             11    50     0     0
+rml-io          NT    rml        flexrml              0     1     0     0
+rml-io          XML   rml        flexrml              0     2     0     0
+rml-lv          -     rml        flexrml              1     0     0     0
+rml-lv          CSV   rml        flexrml              0     3     0     0
+rml-lv          JSON  rml        flexrml              9    28     0     0
+rml-star        CSV   rml        flexrml              0    18     0     0
+rml-test-cases  CSV   rml        flexrml             28    11     0     0
+rml-test-cases  JSON  rml        flexrml             29    11     0     0
+rml-test-cases  XML   rml        flexrml             27    11     0     0
+rml-test-cases-sql MySQL rml        flexrml             10    50     0     0
+rml-test-cases-sql PostgreSQL rml        flexrml             10    50     0     0
+rml-test-cases-sql SQLServer rml        flexrml             10    50     0     0
+results/conformance.csv written (9422 rows)

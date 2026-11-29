@@ -1,0 +1,401 @@
+rml-test-cases  RMLTC0009b-CSV   rml        rmlstreamer      FAIL different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected
+rml-test-cases  RMLTC0009b-JSON  rml        rmlstreamer      FAIL different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected
+rml-test-cases  RMLTC0009b-XML   rml        rmlstreamer      FAIL different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected
+rml-test-cases-sql RMLTC0001a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0000-MySQL  rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0001a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0000-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0001b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0001a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0001b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0001b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0002a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002d-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0002d-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002d-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002i-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002i-PostgreSQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002i-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002j-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002j-PostgreSQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0002j-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0003b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0003c-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0003b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0003b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0004a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0003c-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0003c-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0004a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0005a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0004a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0005b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0005a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0005a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0005b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0006a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/graph/student']
+rml-test-cases-sql RMLTC0005b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0006a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0006a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/PersonGraph']
+rml-test-cases-sql RMLTC0007a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007c-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0007b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007c-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007d-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0007c-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007e-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/PersonGraph']
+rml-test-cases-sql RMLTC0007d-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007d-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007f-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/PersonGraph']
+rml-test-cases-sql RMLTC0007e-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007e-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007f-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007g-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0007f-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007g-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007g-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0007h-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0008a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/graph/Student/10/Venus%20Williams']
+rml-test-cases-sql RMLTC0008b-MySQL rml        rmlstreamer      FAIL Exception in thread "main" java.util.NoSuchElementException: None.get
+rml-test-cases-sql RMLTC0008b-PostgreSQL rml        rmlstreamer      FAIL Exception in thread "main" java.util.NoSuchElementException: None.get
+rml-test-cases-sql RMLTC0008b-SQLServer rml        rmlstreamer      FAIL Exception in thread "main" java.util.NoSuchElementException: None.get
+rml-test-cases-sql RMLTC0007h-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0008c-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0008a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0008a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0008c-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0008c-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009a-PostgreSQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009b-PostgreSQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009c-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0009b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009c-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009d-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0009c-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0010a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0009d-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0009d-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0010a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0010b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0010b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0010a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0010c-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0010b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0010c-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0011a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0010c-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0011b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0011a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0011a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0011b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0012a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0011b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0012a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0012b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0012a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0012b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0012e-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0012b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0013a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0012e-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0012e-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0013a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0014d-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0013a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0014d-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0014d-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0015a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0015a-PostgreSQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0015a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0016a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016c-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0016b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016d-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0016c-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016c-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016e-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0016d-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016d-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0018a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0016e-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0016e-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0019a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0018a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0018a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0019b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0019a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0019a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0020a-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0019b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0019b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0020a-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0020b-PostgreSQL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0001a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0001b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0002a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0002b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0003c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0004a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0005a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0006a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/graph/student']
+rml-core        RMLTC0007a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0007b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/PersonGraph']
+rml-core        RMLTC0007c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0007d-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0007e-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/PersonGraph']
+rml-core        RMLTC0007f-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/PersonGraph']
+rml-core        RMLTC0007g-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0008a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/graph/Student/10/Venus%20Williams']
+rml-core        RMLTC0008b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0008c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0009a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0009b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/graph/practise', 'http://example.com/graph/sport
+rml-core        RMLTC0010a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0010b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0010c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0011b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0012a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0012b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0012e-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0013a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0015a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0019a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0020a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0021a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0022a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0022b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0022c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0022d-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0022e-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0023f-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0025a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0025c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0020b-MySQL rml        rmlstreamer      FAIL timeout (120s)
+rml-test-cases-sql RMLTC0020a-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-core        RMLTC0026a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0026b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0026c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0026d-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0027a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0027b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0027c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0028a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0028b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None', 'graph:1']
+rml-core        RMLTC0028c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0029a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0030a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0030b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0030d-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0030c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0030e-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0031a-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0030f-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0031b-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-core        RMLTC0031c-JSON  rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0007a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0004a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0001f      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0004c      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0005b      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0001c      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002l      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0006d      rml        rmlstreamer      FAIL target dump1.nq.tar.xz not written
+rml-io          RMLTTC0004a      rml        rmlstreamer      FAIL target dump1.jsonld not written
+rml-io          RMLSTC0007d      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0007a      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002q      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0011b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0004c      rml        rmlstreamer      FAIL target dump1.nt not written
+rml-io          RMLSTC0002d      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0008b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0002e      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002k      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0005a      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0001d      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0004d      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002g      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0011a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0001b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0006c      rml        rmlstreamer      FAIL target dump1.nq.zip not written
+rml-io          RMLSTC0009a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0006a      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0001a      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0012b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0011d      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0002c      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0011e      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002i      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0012e      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0012c      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002r      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002p      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002a      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0004b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0003       rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0004f      rml        rmlstreamer      FAIL target dump1.rdfxml not written
+rml-io          RMLSTC0012d      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0007c      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0004g      rml        rmlstreamer      FAIL target dump1.ttl not written
+rml-io          RMLTTC0002o      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0000       rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002b      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0003a      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002n      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002c      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002d      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002m      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0001b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0006a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0002j      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0002b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0006b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0012a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0004e      rml        rmlstreamer      FAIL target dump1.rdfjson not written
+rml-io          RMLTTC0002e      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0007b      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0006e      rml        rmlstreamer      FAIL target dump1.nq.tar.gz not written
+rml-io          RMLTTC0001e      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLTTC0004b      rml        rmlstreamer      FAIL target dump1.n3 not written
+rml-io          RMLTTC0006b      rml        rmlstreamer      FAIL target dump1.nq.gz not written
+rml-io          RMLTTC0002f      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLTTC0002h      rml        rmlstreamer      FAIL target dump1.nq not written
+rml-io          RMLSTC0008a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0001a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0002a      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-io          RMLSTC0011c      rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0001-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0003-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0002-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0004-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0007-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0005-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0021-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0011-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0031-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0041-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0032-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0051-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0061-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['HTTP://EXAMPLE.COM/VENUS']
+rml-fnml        RMLFNMLTC0071-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0081-CSV rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-fnml        RMLFNMLTC0200    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0002-Bag rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0009-DUP-Bag rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0001-Bag rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0005-Car2 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0001-Alt rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0003-EL-BN rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0006-IT3 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0001-List rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0006-IT4 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0006-IT5 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0006-IT2 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0004-SM5 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0009-DUP-List rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0004-SM2 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0004-SM3 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0004-SM4 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0010-Lista rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/base/g/1', 'http://example.com/base/g/2']
+rml-cc          RMLTC-CC-0008-ROMa rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0005-App2 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0003-NELb rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0003-NEL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0001-Seq rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0003-NEB rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0006-IT0 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0006-IT1 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0005-Car1 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0007-NES rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0004-SM1 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0003-EB rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0003-EL rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0002-List rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0008-ROMb rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0003-EL-Named rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0005-App1 rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-cc          RMLTC-CC-0010-Listb rml        rmlstreamer      FAIL different named graphs: got [], expected ['http://example.com/base/g/1', 'http://example.com/base/g/2']
+rml-star        RMLSTARTC003a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC006b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC005b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC004a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC001b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC007a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-test-cases-sql RMLTC0020b-SQLServer rml        rmlstreamer      FAIL timeout (120s)
+rml-star        RMLSTARTC008b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC002b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC006a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC003b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC005a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC001a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC004b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC002a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC008a    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-star        RMLSTARTC007b    rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0000a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0000c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0000b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0001a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0001b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0001c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0001d     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0002a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0002b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0002c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0003a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0003b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0003c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0004a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0004b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0004c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0004d     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0006a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0006c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0006b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0006d     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0006e     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0007a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0006f     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0007b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0007c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0010a     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0010c     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0010b     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0010d     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+rml-lv          RMLLVTC0010e     rml        rmlstreamer      FAIL different named graphs: got [], expected ['None']
+
+suite           fmt   mode       engine            PASS  FAIL   N/A  TODO
+rml-cc          JSON  rml        rmlstreamer          0    35     0     0
+rml-core        JSON  rml        rmlstreamer         16    60     0     0
+rml-fnml        -     rml        rmlstreamer          1     1     0     0
+rml-fnml        CSV   rml        rmlstreamer          5    15     0     0
+rml-io          CSV   rml        rmlstreamer          2     7     0     0
+rml-io          JSON  rml        rmlstreamer          0    61     0     0
+rml-io          NT    rml        rmlstreamer          0     1     0     0
+rml-io          XML   rml        rmlstreamer          0     2     0     0
+rml-lv          -     rml        rmlstreamer          1     0     0     0
+rml-lv          CSV   rml        rmlstreamer          0     3     0     0
+rml-lv          JSON  rml        rmlstreamer          9    28     0     0
+rml-star        CSV   rml        rmlstreamer          2    16     0     0
+rml-test-cases  CSV   rml        rmlstreamer         38     1     0     0
+rml-test-cases  JSON  rml        rmlstreamer         39     1     0     0
+rml-test-cases  XML   rml        rmlstreamer         37     1     0     0
+rml-test-cases-sql MySQL rml        rmlstreamer         10    50     0     0
+rml-test-cases-sql PostgreSQL rml        rmlstreamer         12    48     0     0
+rml-test-cases-sql SQLServer rml        rmlstreamer         10    50     0     0
+results/conformance.csv written (9422 rows)
