@@ -9,7 +9,8 @@ As a filter of canonical N-Quads (stdin to stdout), applied before a fingerprint
   refuses is left as it is, so it still differs (a fault). This is the equality by value of
   the judge (Maxime, 2026-11-28: strict on the definition of the datatype rather than on the
   lexical forms of the expected outputs): "3.4916E4" and "34916" as xsd:double, "0" and
-  "false" as xsd:boolean, "01" and "1" as xsd:integer. RML-Core's natural RDF lexical form
+  "false" as xsd:boolean, "01" and "1" as xsd:integer, "2009-10-10T12:12:22.0" and
+  "2009-10-10T12:12:22" as xsd:dateTime (also xsd:date and xsd:time). RML-Core's natural RDF lexical form
   is the one on which implementations SHOULD apply the XSD canonical mapping;
 - without option (the workloads that ask for it, GTFS France: real data, whose identifiers
   have non-ASCII characters and whose numbers are written in several ways), the literals as
@@ -41,7 +42,7 @@ INTEGER_TYPES = {
     "long": (-2**63, 2**63 - 1), "int": (-2**31, 2**31 - 1), "short": (-2**15, 2**15 - 1),
     "byte": (-128, 127), "unsignedLong": (0, 2**64 - 1), "unsignedInt": (0, 2**32 - 1),
     "unsignedShort": (0, 2**16 - 1), "unsignedByte": (0, 255)}
-TYPES = tuple(INTEGER_TYPES) + ("decimal", "double", "float", "boolean")
+TYPES = tuple(INTEGER_TYPES) + ("decimal", "double", "float", "boolean", "dateTime", "date", "time")
 LITERAL = re.compile(r'"((?:[^"\\]|\\.)*)"\^\^<%s(%s)>' % (re.escape(XSD), "|".join(TYPES)))
 DT = "^^<%s" % XSD
 
@@ -138,6 +139,98 @@ def canonical_integer(lex, datatype="integer"):
     return str(n)
 
 
+RE_DATETIME = re.compile(r"^(-?[0-9]{4,})-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9]{2})"
+                         r"(\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})?$")
+RE_DATE = re.compile(r"^(-?[0-9]{4,})-([0-9]{2})-([0-9]{2})(Z|[+-][0-9]{2}:[0-9]{2})?$")
+RE_TIME = re.compile(r"^([0-9]{2}):([0-9]{2}):([0-9]{2})(\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})?$")
+
+
+def _fraction(f):
+    """The fractional seconds without trailing zeros ('' for none: '.0' is '')."""
+    f = (f or "").rstrip("0")
+    return "" if f in ("", ".") else f
+
+
+def _tz_minutes(tz):
+    if tz in ("Z", "+00:00", "-00:00"):
+        return 0
+    sign = -1 if tz[0] == "-" else 1
+    h, m = int(tz[1:3]), int(tz[4:6])
+    if h > 14 or m > 59 or (h == 14 and m):
+        raise ValueError(tz)
+    return sign * (h * 60 + m)
+
+
+def canonical_datetime(lex):
+    """The canonical form of an xsd:dateTime: fractional seconds without trailing zeros, a
+    time zone converted to UTC and written Z (XSD 1.1); None outside the lexical space.
+    Years outside 1-9999 and 24:00:00 keep their time zone as written."""
+    import datetime
+    m = RE_DATETIME.match(lex)
+    if not m:
+        return None
+    y, mo, d, h, mi, sec, frac, tz = m.groups()
+    try:
+        if h == "24":
+            if mi != "00" or sec != "00" or _fraction(frac):
+                return None
+            datetime.date(int(y), int(mo), int(d))
+            return "%s-%s-%sT24:00:00%s" % (y, mo, d, "Z" if tz and _tz_minutes(tz) == 0 else tz or "")
+        t = datetime.datetime(int(y), int(mo), int(d), int(h), int(mi), int(sec))
+        if tz is not None:
+            off = _tz_minutes(tz)
+            t = t - datetime.timedelta(minutes=off)
+            return t.strftime("%Y-%m-%dT%H:%M:%S") + _fraction(frac) + "Z"
+        return "%s-%s-%sT%s:%s:%s%s" % (y, mo, d, h, mi, sec, _fraction(frac))
+    except (ValueError, OverflowError):
+        # out of datetime's range (years), or an invalid date or time zone
+        try:
+            int(y), _tz_minutes(tz) if tz else 0
+        except ValueError:
+            return None
+        if not (1 <= int(mo) <= 12 and 1 <= int(d) <= 31 and int(h) < 24 and int(mi) < 60
+                and int(sec) < 60) or 1 <= int(y) <= 9999:
+            return None
+        return "%s-%s-%sT%s:%s:%s%s%s" % (y, mo, d, h, mi, sec, _fraction(frac), tz or "")
+
+
+def canonical_date(lex):
+    """xsd:date: its lexical form if valid (a date's time zone is part of its value and is
+    not normalised), with +00:00 and -00:00 written Z; None outside the lexical space."""
+    import datetime
+    m = RE_DATE.match(lex)
+    if not m:
+        return None
+    y, mo, d, tz = m.groups()
+    try:
+        if 1 <= int(y) <= 9999:
+            datetime.date(int(y), int(mo), int(d))
+        if tz:
+            _tz_minutes(tz)
+    except ValueError:
+        return None
+    return "%s-%s-%s%s" % (y, mo, d, "Z" if tz and _tz_minutes(tz) == 0 else tz or "")
+
+
+def canonical_time(lex):
+    """xsd:time: fractional seconds without trailing zeros, a time zone converted to UTC and
+    written Z; None outside the lexical space."""
+    m = RE_TIME.match(lex)
+    if not m:
+        return None
+    h, mi, sec, frac, tz = m.groups()
+    if int(mi) > 59 or int(sec) > 59 or int(h) > 24 or (int(h) == 24 and (mi, sec) != ("00", "00")):
+        return None
+    try:
+        off = _tz_minutes(tz) if tz else None
+    except ValueError:
+        return None
+    if off is None:
+        return "%s:%s:%s%s" % (h, mi, sec, _fraction(frac))
+    total = (int(h) * 60 + int(mi) - off) % (24 * 60)
+    return "%02d:%02d:%s%sZ" % (total // 60, total % 60, sec, _fraction(frac))
+
+
 def canonical_value(lex, datatype):
     """The canonical form of a literal of a numeric or boolean XSD datatype (full IRI or
     local name), or None when the datatype is none of them or the lexical form is not valid
@@ -156,6 +249,12 @@ def canonical_value(lex, datatype):
     if t in ("double", "float"):
         c = (canonical_double if t == "double" else canonical_float)(lex)
         return c if RE_FLOAT.match(lex) else None
+    if t == "dateTime":
+        return canonical_datetime(lex)
+    if t == "date":
+        return canonical_date(lex)
+    if t == "time":
+        return canonical_time(lex)
     return None
 
 

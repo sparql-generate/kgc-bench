@@ -45,8 +45,8 @@ class CanonicalValue(unittest.TestCase):
         self.assertIsNone(c("-1", XSD.nonNegativeInteger))
         self.assertIsNone(c("1e3", XSD.decimal))
         self.assertIsNone(c(" 1", XSD.integer))
-        # not a numeric or boolean datatype: left as it is
-        self.assertIsNone(c("2020-01-01", XSD.date))
+        # a datatype with no canonical form here: left as it is
+        self.assertIsNone(c("2020", XSD.gYear))
         self.assertIsNone(c("x", None))
 
 
@@ -73,6 +73,26 @@ class SharedFilter(unittest.TestCase):
         l = '<http://x/Zo%C3%AB> <http://e/p> "1"^^<' + x + 'integer> .\n'
         self.assertEqual(N.literals(l), l)
         self.assertTrue(N.line(l).startswith("<http://x/Zoë>"))
+
+
+class DateTimeValues(unittest.TestCase):
+    def test_same_value(self):
+        c = rdfcompare.canonical_value
+        x = "http://www.w3.org/2001/XMLSchema#"
+        self.assertEqual(c("2009-10-10T12:12:22.0", x + "dateTime"), c("2009-10-10T12:12:22", x + "dateTime"))
+        self.assertEqual(c("2009-10-10T14:12:22+02:00", x + "dateTime"), c("2009-10-10T12:12:22Z", x + "dateTime"))
+        self.assertEqual(c("2009-10-10T12:12:22+00:00", x + "dateTime"), "2009-10-10T12:12:22Z")
+        self.assertEqual(c("12:00:00.10", x + "time"), "12:00:00.1")
+        self.assertEqual(c("2020-01-01-00:00", x + "date"), "2020-01-01Z")
+        # with and without a time zone: different values
+        self.assertNotEqual(c("2009-10-10T12:12:22", x + "dateTime"), c("2009-10-10T12:12:22Z", x + "dateTime"))
+
+    def test_refused(self):
+        c = rdfcompare.canonical_value
+        x = "http://www.w3.org/2001/XMLSchema#"
+        for lex, t in [("2009-10-10 12:12:22", "dateTime"), ("2009-13-10T12:12:22", "dateTime"),
+                       ("2020-02-30", "date"), ("25:00:00", "time"), ("2009-10-10T12:12:22+15:00", "dateTime")]:
+            self.assertIsNone(c(lex, x + t), lex)
 
 
 class Judge(unittest.TestCase):
