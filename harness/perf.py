@@ -447,7 +447,7 @@ def check_scale(rows, wname, scale, outputs, args):
         detail = ""
         if x.get("digest") and refrow.get("digest"):
             ok = x["digest"] == refrow["digest"]
-            if not ok and x.get("digest_value") and x["digest_value"] == refrow.get("digest_value"):
+            if not ok and x.get("digest_value") and x["digest_value"] == value_digest(srows, wname, scale, refrow):
                 # equal by value (rdfcompare.VALUE_EQUAL): the same literals in other
                 # lexical forms valid for their datatypes
                 x["equivalent"] = "value"
@@ -598,6 +598,24 @@ def stored_reference(workload, scale):
         for r in rs:
             if r["engine"] == n:
                 return dict(r, engine="%s (stored, %s)" % (n, r.get("date", "")[:10]))
+    return None
+
+
+def value_digest(srows, wname, scale, refrow):
+    """The fingerprint by value of the reference's output: its own, else that of another row
+    of the same (workload, scale) with the same fingerprint, measured now or stored (a
+    reference row stored before the fingerprints by value has none)."""
+    if refrow.get("digest_value"):
+        return refrow["digest_value"]
+    paths = [os.path.join(d, "perf.csv") for d in
+             (RESULTS, os.environ.get("KGC_BENCH_REFERENCE_RESULTS")) if d]
+    stored = [r for path in paths if os.path.exists(path)
+              for r in csv.DictReader(open(path, newline=""))]
+    for r in list(srows) + stored:
+        if r["workload"] == wname and float(r["scale"]) == float(scale) \
+                and r.get("status") == "ok" and r.get("digest") == refrow.get("digest") \
+                and r.get("digest_value"):
+            return r["digest_value"]
     return None
 
 

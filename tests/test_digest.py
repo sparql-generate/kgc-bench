@@ -150,6 +150,17 @@ class CheckScale(unittest.TestCase):
         self.assertEqual(rows[2]["status"], "wrong-output")
         self.assertIn("fingerprint differs", rows[2]["note"])
 
+    def test_value_digest_of_another_reference_row(self):
+        # the reference (Morph-KGC, stored before the fingerprints by value) has no
+        # digest_value; SPARQL-Generate, with the same fingerprint, has one
+        sg = dict(self.row("sg-java", "abc"), digest_value="val")
+        rows = [self.row("morph-kgc", "abc"), sg, dict(self.row("carml", "val"), digest_value="val"),
+                dict(self.row("typhon", "xyz"), digest_value="xyz")]
+        perf.check_scale(rows, "w", 1, {}, SimpleNamespace(no_check=False, keep_outputs=False))
+        self.assertEqual([r["equivalent"] for r in rows], ["reference", "yes", "value", "no"])
+        self.assertEqual(rows[2]["status"], "ok")
+        self.assertEqual(rows[3]["status"], "wrong-output")
+
     def test_no_fingerprint_counts_only(self):
         rows = [self.row("morph-kgc", "abc"), self.row("rpt", ""), self.row("sdm-rdfizer", "", 4)]
         perf.check_scale(rows, "w", 1, {}, SimpleNamespace(no_check=False, keep_outputs=False))
