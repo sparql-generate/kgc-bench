@@ -1,0 +1,6 @@
+workload,scale,engine,version,status,viable,runs,wall_s,wall_median_s,rss_mb,mem_cap,triples,equivalent,note,date,campaign,digest,digest_value,time_limit_s,translation_s,translation_min_s,translation_max_s,lines,partial_triples,expected_lines,est_rate_s,est_scaling_s
+gtfs,1,rmlmapper,8.1.0,DNF,no: time,1,,,2169.9,24G,,,,2026-11-30T15:44:54,2026-11-30-dnf,,,600,,,,,0,395953,,
+gtfs,1,burp,0.1.3,DNF,no: time,1,,,18925.8,24G,,,SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.,2026-11-30T15:54:55,2026-11-30-dnf,,,600,,,,,0,395953,,
+gtfs,1,rmlstreamer,2.5.0,DNF,no: time,1,,,2355.8,24G,,,WARNING: All illegal access operations will be denied in a future release,2026-11-30T16:04:57,2026-11-30-dnf,,,600,,,,,152419057,395953,,
+gtfs,10,sparql-anything,1.3.0,DNF,no: time,1,,,5660.2,24G,,,,2026-11-30T16:49:47,2026-11-30-dnf,,,600,,,,,0,3959530,,
+gtfs,10,shexml,0.7.1,DNF,no: time,1,,,1185.7,24G,,,,2026-11-30T16:39:46,2026-11-30-dnf,,,600,,,,,0,3959530,,

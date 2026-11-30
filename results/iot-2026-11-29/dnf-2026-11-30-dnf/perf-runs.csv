@@ -1,0 +1,6 @@
+date,campaign,workload,scale,engine,run,status,wall_s,rss_mb,cg_peak_mb,mem_cap,load1,anon_peak_mb,translation_s,partial_lines
+2026-11-30T15:44:54,2026-11-30-dnf,gtfs,1,rmlmapper,1,timeout,600.117,2169.9,2203.5,24G,525.08,2169.9,,0
+2026-11-30T15:54:55,2026-11-30-dnf,gtfs,1,burp,1,timeout,600.24,18925.8,18967.5,24G,0.96,18925.8,,0
+2026-11-30T16:04:57,2026-11-30-dnf,gtfs,1,rmlstreamer,1,timeout,600.141,2355.8,24576.0,24G,2.55,2355.8,,152419057
+2026-11-30T16:39:46,2026-11-30-dnf,gtfs,10,shexml,1,timeout,600.122,1185.7,1256.9,24G,1.01,1185.7,,0
+2026-11-30T16:49:47,2026-11-30-dnf,gtfs,10,sparql-anything,1,timeout,600.134,5660.2,5693.1,24G,1.04,5660.2,,0
