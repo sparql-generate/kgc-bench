@@ -88,7 +88,11 @@ rmlmapper)
 burp)
   # the shaded jar of the release (profile deploy, as the release workflow)
   clone https://github.com/kg-construct/BURP.git 906bb5a
+  # the SHACL shapes of the jar (shapes/*.ttl) come from the rml-modules submodules: without
+  # them the jar builds, but every mapping fails ("InputStream is null", exit code 1)
+  git -C "$src" submodule update -q --init rml-modules >&2
   (cd "$src" && JAVA_HOME=$JAVA_HOME_BUILD "$root/scripts/capped.sh" mvn -B -q -T 1 -DskipTests -Pdeploy -Dgpg.skip package >&2)
+  unzip -l "$src/target/burp.jar" shapes/core.ttl > /dev/null || { echo "burp.jar without shapes/core.ttl" >&2; exit 1; }
   cp "$src/target/burp.jar" "$root/engines/burp-$BURP_VERSION+patched.jar"
   echo "export KGC_BENCH_PIN_BURP_VERSION=$BURP_VERSION+patched"
   echo "export KGC_BENCH_PATCHES='$(names)'" ;;
