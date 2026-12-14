@@ -23,7 +23,7 @@ if [ ! -s "$jar" ]; then
         "$PWD"/scripts/patches/carml/*.patch
     (cd "$src" && JAVA_HOME=$J25 $CAP mvn -q -B -Dmaven.repo.local="$M2" -Pquick -DskipTests \
         -Dspotless.check.skip=true install) >&2
-    cp "$src"/carml-app/carml-app-rdf4j/target/carml-jar-rdf4j-$CARML_VERSION-*.jar "$jar"
+    cp "$src"/carml-app/carml-app-rdf4j/target/carml-jar-rdf4j-$CARML_VERSION-$CARML_LIBRARY_VERSION.jar "$jar"
 fi
 names=$(for p in scripts/patches/carml/*.patch; do sed -n 's/^Subject: \[PATCH[^]]*\] //p' "$p" | head -1; done | paste -sd, -)
 echo "export KGC_BENCH_PIN_CARML_VERSION=$CARML_VERSION+fno"

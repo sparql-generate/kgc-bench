@@ -27,7 +27,7 @@ if [ ! -s "engines/carml-$CARML_VERSION.jar" ]; then
     src carml-jar "$CARML_JAR_REPO" "$CARML_JAR_COMMIT"
     (cd build/src/carml-jar && JAVA_HOME=$J25 $CAP mvn -q -B -Dmaven.repo.local="$M2" -Pquick -DskipTests \
         -Dspotless.check.skip=true install)
-    cp build/src/carml-jar/carml-app/carml-app-rdf4j/target/carml-jar-rdf4j-$CARML_VERSION-*.jar \
+    cp build/src/carml-jar/carml-app/carml-app-rdf4j/target/carml-jar-rdf4j-$CARML_VERSION-$CARML_LIBRARY_VERSION.jar \
         "engines/carml-$CARML_VERSION.jar"
 fi
 echo "engines/carml-$CARML_VERSION.jar $(sha256sum "engines/carml-$CARML_VERSION.jar" | cut -c1-16)"
