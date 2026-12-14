@@ -8,71 +8,121 @@ Each case is solved twice by a SPARQL-Generate engine: by a hand-written query (
 
 PASS / FAIL / N/A per suite (all tracks):
 
-| engine | mode | rml-test-cases | rml-core | rml-io | rml-fnml | rml-cc | rml-star | rml-lv |
-|---|---|---|---|---|---|---|---|---|
-| SPARQL-Generate 2.5.0 (release) | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 |
-| SPARQL-Generate 2.5.0 (release) | translated | 114 / 3 / 0 | 73 / 3 / 0 | 24 / 49 / 0 | 21 / 1 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 40 / 1 / 0 |
-| pysparql-generate 17c9eb2da7 | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 |
-| pysparql-generate 17c9eb2da7 | translated | 114 / 3 / 0 | 73 / 3 / 0 | 20 / 53 / 0 | 20 / 2 / 0 | 2 / 33 / 0 | 2 / 16 / 0 | 36 / 5 / 0 |
-| sg-java-2.1.0 | hand | 71 / 28 / 18 | 61 / 0 / 15 |  |  |  |  |  |
-| sg-java-2.1.0 | translated | 62 / 37 / 18 | 60 / 9 / 7 |  |  |  |  |  |
-| RPT 2.0.0-rc7 | rml | 85 / 32 / 0 | 15 / 61 / 0 | 5 / 68 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 |
-| Morph-KGC 2.10.0 | rml | 95 / 22 / 0 | 16 / 60 / 0 | 2 / 71 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 1 / 17 / 0 | 10 / 31 / 0 |
-| RMLMapper 8.1.0 | rml | 114 / 3 / 0 | 41 / 35 / 0 | 15 / 58 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 |
-| SDM-RDFizer 4.7.5.15.4.1 | rml | 62 / 55 / 0 | 54 / 22 / 0 | 64 / 9 / 0 | 14 / 8 / 0 | 34 / 1 / 0 | 8 / 10 / 0 | 32 / 9 / 0 |
+| engine | mode | rml-test-cases | rml-core | rml-io | rml-fnml | rml-cc | rml-star | rml-lv | rml-test-cases-sql |
+|---|---|---|---|---|---|---|---|---|---|
+| SPARQL-Generate 2.6.4 (release) | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
+| SPARQL-Generate 2.6.4 (release) | translated | 117 / 0 / 0 | 76 / 0 / 0 | 72 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
+| pysparql-generate 53e856329b | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
+| pysparql-generate 53e856329b | translated | 117 / 0 / 0 | 76 / 0 / 0 | 72 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
+| sg-java-2.1.0 | hand | 71 / 28 / 18 | 61 / 0 / 15 |  |  |  |  |  |  |
+| sg-java-2.1.0 | translated | 62 / 37 / 18 | 60 / 9 / 7 |  |  |  |  |  |  |
+| RPT 2.0.0-rc7 | rml | 91 / 26 / 0 | 16 / 60 / 0 | 5 / 68 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| Morph-KGC 2.10.0 | rml | 97 / 20 / 0 | 16 / 60 / 0 | 2 / 71 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 88 / 92 / 0 |
+| RMLMapper 8.1.0 | rml | 117 / 0 / 0 | 43 / 33 / 0 | 16 / 57 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 165 / 15 / 0 |
+| SDM-RDFizer 4.7.5.15.4.1 | rml | 76 / 41 / 0 | 63 / 13 / 0 | 65 / 8 / 0 | 17 / 5 / 0 | 34 / 1 / 0 | 18 / 0 / 0 | 39 / 2 / 0 | 77 / 103 / 0 |
+| burp BURP 0.1.3 | rml | 24 / 93 / 0 | 76 / 0 / 0 | 68 / 5 / 0 | 17 / 5 / 0 | 35 / 0 / 0 | 1 / 17 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
+| carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | rml | 102 / 15 / 0 | 75 / 1 / 0 | 55 / 18 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 78 / 102 / 0 |
+| carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | rml | 99 / 18 / 0 | 75 / 1 / 0 | 59 / 14 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 39 / 141 / 0 |
+| flexrml FlexRML 3.1.0 | rml | 84 / 33 / 0 | 76 / 0 / 0 | 11 / 62 / 0 | 17 / 5 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| mappingweaver MappingWeaver-java 0.3.0 | rml | 76 / 41 / 0 | 70 / 6 / 0 | 21 / 52 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 26 / 15 / 0 | 42 / 138 / 0 |
+| mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | rml | 76 / 41 / 0 | 70 / 6 / 0 | 21 / 52 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
+| rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | rml | 117 / 0 / 0 | 43 / 33 / 0 | 16 / 57 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 21 / 20 / 0 | 165 / 15 / 0 |
+| rmlstreamer RMLStreamer 2.5.0 | rml | 114 / 3 / 0 | 16 / 60 / 0 | 2 / 71 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 32 / 148 / 0 |
+| rocketrml RocketRML 3.0.0 | rml | 93 / 24 / 0 | 15 / 61 / 0 | 2 / 71 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | rml | 18 / 99 / 0 | 34 / 42 / 0 | 9 / 64 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 |  |
 
 Per track:
 
 | suite | track | mode | engine | PASS | FAIL | N/A | TODO |
 |---|---|---|---|---|---|---|---|
-| rml-test-cases | CSV | hand | SPARQL-Generate 2.5.0 (release) | 33 | 0 | 6 | 0 |
-| rml-test-cases | JSON | hand | SPARQL-Generate 2.5.0 (release) | 34 | 0 | 6 | 0 |
-| rml-test-cases | XML | hand | SPARQL-Generate 2.5.0 (release) | 32 | 0 | 6 | 0 |
-| rml-test-cases | CSV | hand | pysparql-generate 17c9eb2da7 | 33 | 0 | 6 | 0 |
-| rml-test-cases | JSON | hand | pysparql-generate 17c9eb2da7 | 34 | 0 | 6 | 0 |
-| rml-test-cases | XML | hand | pysparql-generate 17c9eb2da7 | 32 | 0 | 6 | 0 |
+| rml-test-cases | CSV | hand | SPARQL-Generate 2.6.4 (release) | 33 | 0 | 6 | 0 |
+| rml-test-cases | JSON | hand | SPARQL-Generate 2.6.4 (release) | 34 | 0 | 6 | 0 |
+| rml-test-cases | XML | hand | SPARQL-Generate 2.6.4 (release) | 32 | 0 | 6 | 0 |
+| rml-test-cases | CSV | hand | pysparql-generate 53e856329b | 33 | 0 | 6 | 0 |
+| rml-test-cases | JSON | hand | pysparql-generate 53e856329b | 34 | 0 | 6 | 0 |
+| rml-test-cases | XML | hand | pysparql-generate 53e856329b | 32 | 0 | 6 | 0 |
 | rml-test-cases | CSV | hand | sg-java-2.1.0 | 33 | 0 | 6 | 0 |
 | rml-test-cases | JSON | hand | sg-java-2.1.0 | 34 | 0 | 6 | 0 |
 | rml-test-cases | XML | hand | sg-java-2.1.0 | 4 | 28 | 6 | 0 |
-| rml-test-cases | CSV | rml | RPT 2.0.0-rc7 | 31 | 8 | 0 | 0 |
-| rml-test-cases | JSON | rml | RPT 2.0.0-rc7 | 23 | 17 | 0 | 0 |
-| rml-test-cases | XML | rml | RPT 2.0.0-rc7 | 31 | 7 | 0 | 0 |
+| rml-test-cases | CSV | rml | RPT 2.0.0-rc7 | 33 | 6 | 0 | 0 |
+| rml-test-cases | JSON | rml | RPT 2.0.0-rc7 | 25 | 15 | 0 | 0 |
+| rml-test-cases | XML | rml | RPT 2.0.0-rc7 | 33 | 5 | 0 | 0 |
 | rml-test-cases | CSV | rml | Morph-KGC 2.10.0 | 32 | 7 | 0 | 0 |
-| rml-test-cases | JSON | rml | Morph-KGC 2.10.0 | 32 | 8 | 0 | 0 |
-| rml-test-cases | XML | rml | Morph-KGC 2.10.0 | 31 | 7 | 0 | 0 |
-| rml-test-cases | CSV | rml | RMLMapper 8.1.0 | 38 | 1 | 0 | 0 |
-| rml-test-cases | JSON | rml | RMLMapper 8.1.0 | 39 | 1 | 0 | 0 |
-| rml-test-cases | XML | rml | RMLMapper 8.1.0 | 37 | 1 | 0 | 0 |
-| rml-test-cases | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 23 | 16 | 0 | 0 |
-| rml-test-cases | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 21 | 19 | 0 | 0 |
-| rml-test-cases | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 18 | 20 | 0 | 0 |
-| rml-test-cases | CSV | translated | SPARQL-Generate 2.5.0 (release) | 38 | 1 | 0 | 0 |
-| rml-test-cases | JSON | translated | SPARQL-Generate 2.5.0 (release) | 39 | 1 | 0 | 0 |
-| rml-test-cases | XML | translated | SPARQL-Generate 2.5.0 (release) | 37 | 1 | 0 | 0 |
-| rml-test-cases | CSV | translated | pysparql-generate 17c9eb2da7 | 38 | 1 | 0 | 0 |
-| rml-test-cases | JSON | translated | pysparql-generate 17c9eb2da7 | 39 | 1 | 0 | 0 |
-| rml-test-cases | XML | translated | pysparql-generate 17c9eb2da7 | 37 | 1 | 0 | 0 |
+| rml-test-cases | JSON | rml | Morph-KGC 2.10.0 | 33 | 7 | 0 | 0 |
+| rml-test-cases | XML | rml | Morph-KGC 2.10.0 | 32 | 6 | 0 | 0 |
+| rml-test-cases | CSV | rml | RMLMapper 8.1.0 | 39 | 0 | 0 | 0 |
+| rml-test-cases | JSON | rml | RMLMapper 8.1.0 | 40 | 0 | 0 | 0 |
+| rml-test-cases | XML | rml | RMLMapper 8.1.0 | 38 | 0 | 0 | 0 |
+| rml-test-cases | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 28 | 11 | 0 | 0 |
+| rml-test-cases | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 26 | 14 | 0 | 0 |
+| rml-test-cases | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 22 | 16 | 0 | 0 |
+| rml-test-cases | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 38 | 1 | 0 | 0 |
+| rml-test-cases | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 2 | 0 | 0 |
+| rml-test-cases | CSV | rml | burp BURP 0.1.3 | 8 | 31 | 0 | 0 |
+| rml-test-cases | CSV | rml | rocketrml RocketRML 3.0.0 | 31 | 8 | 0 | 0 |
+| rml-test-cases | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 33 | 0 | 0 |
+| rml-test-cases | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 39 | 0 | 0 | 0 |
+| rml-test-cases | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 2 | 0 | 0 |
+| rml-test-cases | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | CSV | rml | flexrml FlexRML 3.1.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 29 | 11 | 0 | 0 |
+| rml-test-cases | JSON | rml | burp BURP 0.1.3 | 8 | 32 | 0 | 0 |
+| rml-test-cases | JSON | rml | rocketrml RocketRML 3.0.0 | 32 | 8 | 0 | 0 |
+| rml-test-cases | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 34 | 0 | 0 |
+| rml-test-cases | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 40 | 0 | 0 | 0 |
+| rml-test-cases | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 26 | 14 | 0 | 0 |
+| rml-test-cases | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | flexrml FlexRML 3.1.0 | 29 | 11 | 0 | 0 |
+| rml-test-cases | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 39 | 1 | 0 | 0 |
+| rml-test-cases | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 38 | 0 | 0 | 0 |
+| rml-test-cases | XML | rml | rocketrml RocketRML 3.0.0 | 30 | 8 | 0 | 0 |
+| rml-test-cases | XML | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 36 | 2 | 0 | 0 |
+| rml-test-cases | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 32 | 0 | 0 |
+| rml-test-cases | XML | rml | flexrml FlexRML 3.1.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | XML | rml | burp BURP 0.1.3 | 8 | 30 | 0 | 0 |
+| rml-test-cases | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 37 | 1 | 0 | 0 |
+| rml-test-cases | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | XML | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 36 | 2 | 0 | 0 |
+| rml-test-cases | CSV | translated | SPARQL-Generate 2.6.4 (release) | 39 | 0 | 0 | 0 |
+| rml-test-cases | JSON | translated | SPARQL-Generate 2.6.4 (release) | 40 | 0 | 0 | 0 |
+| rml-test-cases | XML | translated | SPARQL-Generate 2.6.4 (release) | 38 | 0 | 0 | 0 |
+| rml-test-cases | CSV | translated | pysparql-generate 53e856329b | 39 | 0 | 0 | 0 |
+| rml-test-cases | JSON | translated | pysparql-generate 53e856329b | 40 | 0 | 0 | 0 |
+| rml-test-cases | XML | translated | pysparql-generate 53e856329b | 38 | 0 | 0 | 0 |
 | rml-test-cases | CSV | translated | sg-java-2.1.0 | 27 | 6 | 6 | 0 |
 | rml-test-cases | JSON | translated | sg-java-2.1.0 | 28 | 6 | 6 | 0 |
 | rml-test-cases | XML | translated | sg-java-2.1.0 | 7 | 25 | 6 | 0 |
-| rml-core | JSON | hand | SPARQL-Generate 2.5.0 (release) | 61 | 0 | 15 | 0 |
-| rml-core | JSON | hand | pysparql-generate 17c9eb2da7 | 61 | 0 | 15 | 0 |
+| rml-core | JSON | hand | SPARQL-Generate 2.6.4 (release) | 61 | 0 | 15 | 0 |
+| rml-core | JSON | hand | pysparql-generate 53e856329b | 61 | 0 | 15 | 0 |
 | rml-core | JSON | hand | sg-java-2.1.0 | 61 | 0 | 15 | 0 |
-| rml-core | JSON | rml | RPT 2.0.0-rc7 | 15 | 61 | 0 | 0 |
+| rml-core | JSON | rml | RPT 2.0.0-rc7 | 16 | 60 | 0 | 0 |
 | rml-core | JSON | rml | Morph-KGC 2.10.0 | 16 | 60 | 0 | 0 |
-| rml-core | JSON | rml | RMLMapper 8.1.0 | 41 | 35 | 0 | 0 |
-| rml-core | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 54 | 22 | 0 | 0 |
-| rml-core | JSON | translated | SPARQL-Generate 2.5.0 (release) | 73 | 3 | 0 | 0 |
-| rml-core | JSON | translated | pysparql-generate 17c9eb2da7 | 73 | 3 | 0 | 0 |
+| rml-core | JSON | rml | RMLMapper 8.1.0 | 43 | 33 | 0 | 0 |
+| rml-core | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 63 | 13 | 0 | 0 |
+| rml-core | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 75 | 1 | 0 | 0 |
+| rml-core | JSON | rml | burp BURP 0.1.3 | 76 | 0 | 0 | 0 |
+| rml-core | JSON | rml | rocketrml RocketRML 3.0.0 | 15 | 61 | 0 | 0 |
+| rml-core | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 70 | 6 | 0 | 0 |
+| rml-core | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 34 | 42 | 0 | 0 |
+| rml-core | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 43 | 33 | 0 | 0 |
+| rml-core | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 75 | 1 | 0 | 0 |
+| rml-core | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 70 | 6 | 0 | 0 |
+| rml-core | JSON | rml | flexrml FlexRML 3.1.0 | 76 | 0 | 0 | 0 |
+| rml-core | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 16 | 60 | 0 | 0 |
+| rml-core | JSON | translated | SPARQL-Generate 2.6.4 (release) | 76 | 0 | 0 | 0 |
+| rml-core | JSON | translated | pysparql-generate 53e856329b | 76 | 0 | 0 | 0 |
 | rml-core | JSON | translated | sg-java-2.1.0 | 60 | 9 | 7 | 0 |
-| rml-io | CSV | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 9 | 0 |
-| rml-io | JSON | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 61 | 0 |
-| rml-io | NT | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 1 | 0 |
-| rml-io | XML | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 2 | 0 |
-| rml-io | CSV | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 9 | 0 |
-| rml-io | JSON | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 61 | 0 |
-| rml-io | NT | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 1 | 0 |
-| rml-io | XML | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 2 | 0 |
+| rml-io | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 9 | 0 |
+| rml-io | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 61 | 0 |
+| rml-io | NT | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
+| rml-io | XML | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 2 | 0 |
+| rml-io | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 9 | 0 |
+| rml-io | JSON | hand | pysparql-generate 53e856329b | 0 | 0 | 61 | 0 |
+| rml-io | NT | hand | pysparql-generate 53e856329b | 0 | 0 | 1 | 0 |
+| rml-io | XML | hand | pysparql-generate 53e856329b | 0 | 0 | 2 | 0 |
 | rml-io | CSV | rml | RPT 2.0.0-rc7 | 5 | 4 | 0 | 0 |
 | rml-io | JSON | rml | RPT 2.0.0-rc7 | 0 | 61 | 0 | 0 |
 | rml-io | NT | rml | RPT 2.0.0-rc7 | 0 | 1 | 0 | 0 |
@@ -81,60 +131,140 @@ Per track:
 | rml-io | JSON | rml | Morph-KGC 2.10.0 | 0 | 61 | 0 | 0 |
 | rml-io | NT | rml | Morph-KGC 2.10.0 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | Morph-KGC 2.10.0 | 0 | 2 | 0 | 0 |
-| rml-io | CSV | rml | RMLMapper 8.1.0 | 4 | 5 | 0 | 0 |
+| rml-io | CSV | rml | RMLMapper 8.1.0 | 5 | 4 | 0 | 0 |
 | rml-io | JSON | rml | RMLMapper 8.1.0 | 10 | 51 | 0 | 0 |
 | rml-io | NT | rml | RMLMapper 8.1.0 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | RMLMapper 8.1.0 | 1 | 1 | 0 | 0 |
-| rml-io | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 7 | 2 | 0 | 0 |
+| rml-io | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 8 | 1 | 0 | 0 |
 | rml-io | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 57 | 4 | 0 | 0 |
 | rml-io | NT | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 2 | 0 | 0 |
-| rml-io | CSV | translated | SPARQL-Generate 2.5.0 (release) | 5 | 4 | 0 | 0 |
-| rml-io | JSON | translated | SPARQL-Generate 2.5.0 (release) | 18 | 43 | 0 | 0 |
-| rml-io | NT | translated | SPARQL-Generate 2.5.0 (release) | 0 | 1 | 0 | 0 |
-| rml-io | XML | translated | SPARQL-Generate 2.5.0 (release) | 1 | 1 | 0 | 0 |
-| rml-io | CSV | translated | pysparql-generate 17c9eb2da7 | 5 | 4 | 0 | 0 |
-| rml-io | JSON | translated | pysparql-generate 17c9eb2da7 | 14 | 47 | 0 | 0 |
-| rml-io | NT | translated | pysparql-generate 17c9eb2da7 | 0 | 1 | 0 | 0 |
-| rml-io | XML | translated | pysparql-generate 17c9eb2da7 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 2 | 0 |
-| rml-fnml | CSV | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 20 | 0 |
-| rml-fnml | - | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 2 | 0 |
-| rml-fnml | CSV | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 20 | 0 |
+| rml-io | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 5 | 4 | 0 | 0 |
+| rml-io | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 5 | 4 | 0 | 0 |
+| rml-io | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
+| rml-io | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 8 | 1 | 0 | 0 |
+| rml-io | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
+| rml-io | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 9 | 0 | 0 |
+| rml-io | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 7 | 0 | 0 |
+| rml-io | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | burp BURP 0.1.3 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 7 | 0 | 0 |
+| rml-io | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 10 | 51 | 0 | 0 |
+| rml-io | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 49 | 12 | 0 | 0 |
+| rml-io | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 47 | 0 | 0 |
+| rml-io | JSON | rml | flexrml FlexRML 3.1.0 | 11 | 50 | 0 | 0 |
+| rml-io | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 61 | 0 | 0 |
+| rml-io | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 44 | 17 | 0 | 0 |
+| rml-io | JSON | rml | burp BURP 0.1.3 | 56 | 5 | 0 | 0 |
+| rml-io | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 61 | 0 | 0 |
+| rml-io | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 47 | 0 | 0 |
+| rml-io | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 57 | 0 | 0 |
+| rml-io | NT | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-io | NT | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | flexrml FlexRML 3.1.0 | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | burp BURP 0.1.3 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | rocketrml RocketRML 3.0.0 | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
+| rml-io | XML | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 2 | 0 | 0 | 0 |
+| rml-io | CSV | translated | SPARQL-Generate 2.6.4 (release) | 9 | 0 | 0 | 0 |
+| rml-io | JSON | translated | SPARQL-Generate 2.6.4 (release) | 61 | 0 | 0 | 0 |
+| rml-io | NT | translated | SPARQL-Generate 2.6.4 (release) | 0 | 1 | 0 | 0 |
+| rml-io | XML | translated | SPARQL-Generate 2.6.4 (release) | 2 | 0 | 0 | 0 |
+| rml-io | CSV | translated | pysparql-generate 53e856329b | 9 | 0 | 0 | 0 |
+| rml-io | JSON | translated | pysparql-generate 53e856329b | 61 | 0 | 0 | 0 |
+| rml-io | NT | translated | pysparql-generate 53e856329b | 0 | 1 | 0 | 0 |
+| rml-io | XML | translated | pysparql-generate 53e856329b | 2 | 0 | 0 | 0 |
+| rml-fnml | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 2 | 0 |
+| rml-fnml | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 20 | 0 |
+| rml-fnml | - | hand | pysparql-generate 53e856329b | 0 | 0 | 2 | 0 |
+| rml-fnml | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 20 | 0 |
 | rml-fnml | - | rml | RPT 2.0.0-rc7 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | RPT 2.0.0-rc7 | 4 | 16 | 0 | 0 |
 | rml-fnml | - | rml | Morph-KGC 2.10.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | Morph-KGC 2.10.0 | 4 | 16 | 0 | 0 |
 | rml-fnml | - | rml | RMLMapper 8.1.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | RMLMapper 8.1.0 | 5 | 15 | 0 | 0 |
-| rml-fnml | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 2 | 0 | 0 |
-| rml-fnml | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 14 | 6 | 0 | 0 |
-| rml-fnml | - | translated | SPARQL-Generate 2.5.0 (release) | 2 | 0 | 0 | 0 |
-| rml-fnml | CSV | translated | SPARQL-Generate 2.5.0 (release) | 19 | 1 | 0 | 0 |
-| rml-fnml | - | translated | pysparql-generate 17c9eb2da7 | 2 | 0 | 0 | 0 |
-| rml-fnml | CSV | translated | pysparql-generate 17c9eb2da7 | 18 | 2 | 0 | 0 |
-| rml-cc | JSON | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 35 | 0 |
-| rml-cc | JSON | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 35 | 0 |
+| rml-fnml | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 1 | 0 | 0 |
+| rml-fnml | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 16 | 4 | 0 | 0 |
+| rml-fnml | - | rml | flexrml FlexRML 3.1.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | burp BURP 0.1.3 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | rocketrml RocketRML 3.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 15 | 0 | 0 |
+| rml-fnml | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 6 | 14 | 0 | 0 |
+| rml-fnml | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 18 | 2 | 0 | 0 |
+| rml-fnml | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 16 | 0 | 0 |
+| rml-fnml | CSV | rml | flexrml FlexRML 3.1.0 | 16 | 4 | 0 | 0 |
+| rml-fnml | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 6 | 14 | 0 | 0 |
+| rml-fnml | CSV | rml | burp BURP 0.1.3 | 16 | 4 | 0 | 0 |
+| rml-fnml | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 5 | 15 | 0 | 0 |
+| rml-fnml | CSV | rml | rocketrml RocketRML 3.0.0 | 4 | 16 | 0 | 0 |
+| rml-fnml | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 18 | 2 | 0 | 0 |
+| rml-fnml | - | translated | SPARQL-Generate 2.6.4 (release) | 2 | 0 | 0 | 0 |
+| rml-fnml | CSV | translated | SPARQL-Generate 2.6.4 (release) | 20 | 0 | 0 | 0 |
+| rml-fnml | - | translated | pysparql-generate 53e856329b | 2 | 0 | 0 | 0 |
+| rml-fnml | CSV | translated | pysparql-generate 53e856329b | 20 | 0 | 0 | 0 |
+| rml-cc | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 35 | 0 |
+| rml-cc | JSON | hand | pysparql-generate 53e856329b | 0 | 0 | 35 | 0 |
 | rml-cc | JSON | rml | RPT 2.0.0-rc7 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | Morph-KGC 2.10.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | RMLMapper 8.1.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 34 | 1 | 0 | 0 |
-| rml-cc | JSON | translated | SPARQL-Generate 2.5.0 (release) | 35 | 0 | 0 | 0 |
-| rml-cc | JSON | translated | pysparql-generate 17c9eb2da7 | 2 | 33 | 0 | 0 |
-| rml-star | CSV | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 18 | 0 |
-| rml-star | CSV | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 18 | 0 |
+| rml-cc | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | burp BURP 0.1.3 | 35 | 0 | 0 | 0 |
+| rml-cc | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | flexrml FlexRML 3.1.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | translated | SPARQL-Generate 2.6.4 (release) | 35 | 0 | 0 | 0 |
+| rml-cc | JSON | translated | pysparql-generate 53e856329b | 35 | 0 | 0 | 0 |
+| rml-star | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 18 | 0 |
+| rml-star | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 18 | 0 |
 | rml-star | CSV | rml | RPT 2.0.0-rc7 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | Morph-KGC 2.10.0 | 1 | 17 | 0 | 0 |
+| rml-star | CSV | rml | Morph-KGC 2.10.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | RMLMapper 8.1.0 | 0 | 18 | 0 | 0 |
-| rml-star | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 8 | 10 | 0 | 0 |
-| rml-star | CSV | translated | SPARQL-Generate 2.5.0 (release) | 18 | 0 | 0 | 0 |
-| rml-star | CSV | translated | pysparql-generate 17c9eb2da7 | 2 | 16 | 0 | 0 |
-| rml-lv | - | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 1 | 0 |
-| rml-lv | CSV | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 3 | 0 |
-| rml-lv | JSON | hand | SPARQL-Generate 2.5.0 (release) | 0 | 0 | 37 | 0 |
-| rml-lv | - | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 1 | 0 |
-| rml-lv | CSV | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 3 | 0 |
-| rml-lv | JSON | hand | pysparql-generate 17c9eb2da7 | 0 | 0 | 37 | 0 |
+| rml-star | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 18 | 0 | 0 | 0 |
+| rml-star | CSV | rml | burp BURP 0.1.3 | 1 | 17 | 0 | 0 |
+| rml-star | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 18 | 0 | 0 |
+| rml-star | CSV | translated | SPARQL-Generate 2.6.4 (release) | 18 | 0 | 0 | 0 |
+| rml-star | CSV | translated | pysparql-generate 53e856329b | 18 | 0 | 0 | 0 |
+| rml-lv | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
+| rml-lv | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 3 | 0 |
+| rml-lv | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 37 | 0 |
+| rml-lv | - | hand | pysparql-generate 53e856329b | 0 | 0 | 1 | 0 |
+| rml-lv | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 3 | 0 |
+| rml-lv | JSON | hand | pysparql-generate 53e856329b | 0 | 0 | 37 | 0 |
 | rml-lv | - | rml | RPT 2.0.0-rc7 | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | RPT 2.0.0-rc7 | 0 | 3 | 0 | 0 |
 | rml-lv | JSON | rml | RPT 2.0.0-rc7 | 9 | 28 | 0 | 0 |
@@ -146,215 +276,132 @@ Per track:
 | rml-lv | JSON | rml | RMLMapper 8.1.0 | 9 | 28 | 0 | 0 |
 | rml-lv | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 3 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 28 | 9 | 0 | 0 |
-| rml-lv | - | translated | SPARQL-Generate 2.5.0 (release) | 1 | 0 | 0 | 0 |
-| rml-lv | CSV | translated | SPARQL-Generate 2.5.0 (release) | 3 | 0 | 0 | 0 |
-| rml-lv | JSON | translated | SPARQL-Generate 2.5.0 (release) | 36 | 1 | 0 | 0 |
-| rml-lv | - | translated | pysparql-generate 17c9eb2da7 | 1 | 0 | 0 | 0 |
-| rml-lv | CSV | translated | pysparql-generate 17c9eb2da7 | 1 | 2 | 0 | 0 |
-| rml-lv | JSON | translated | pysparql-generate 17c9eb2da7 | 34 | 3 | 0 | 0 |
+| rml-lv | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 35 | 2 | 0 | 0 |
+| rml-lv | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | flexrml FlexRML 3.1.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | rocketrml RocketRML 3.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | burp BURP 0.1.3 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | rocketrml RocketRML 3.0.0 | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 2 | 0 | 0 |
+| rml-lv | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 2 | 0 | 0 |
+| rml-lv | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 3 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | burp BURP 0.1.3 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 19 | 18 | 0 | 0 |
+| rml-lv | JSON | rml | rocketrml RocketRML 3.0.0 | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 24 | 13 | 0 | 0 |
+| rml-lv | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | flexrml FlexRML 3.1.0 | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 9 | 28 | 0 | 0 |
+| rml-lv | - | translated | SPARQL-Generate 2.6.4 (release) | 1 | 0 | 0 | 0 |
+| rml-lv | CSV | translated | SPARQL-Generate 2.6.4 (release) | 3 | 0 | 0 | 0 |
+| rml-lv | JSON | translated | SPARQL-Generate 2.6.4 (release) | 37 | 0 | 0 | 0 |
+| rml-lv | - | translated | pysparql-generate 53e856329b | 1 | 0 | 0 | 0 |
+| rml-lv | CSV | translated | pysparql-generate 53e856329b | 3 | 0 | 0 | 0 |
+| rml-lv | JSON | translated | pysparql-generate 53e856329b | 37 | 0 | 0 | 0 |
+| rml-test-cases-sql | MySQL | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | PostgreSQL | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | SQLServer | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | MySQL | hand | pysparql-generate 53e856329b | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | PostgreSQL | hand | pysparql-generate 53e856329b | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | SQLServer | hand | pysparql-generate 53e856329b | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | MySQL | rml | RPT 2.0.0-rc7 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | RPT 2.0.0-rc7 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | RPT 2.0.0-rc7 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | Morph-KGC 2.10.0 | 29 | 31 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | Morph-KGC 2.10.0 | 30 | 30 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | Morph-KGC 2.10.0 | 29 | 31 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | RMLMapper 8.1.0 | 55 | 5 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | RMLMapper 8.1.0 | 54 | 6 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | RMLMapper 8.1.0 | 56 | 4 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | SDM-RDFizer 4.7.5.15.4.1 | 32 | 28 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | SDM-RDFizer 4.7.5.15.4.1 | 30 | 30 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | SDM-RDFizer 4.7.5.15.4.1 | 15 | 45 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 55 | 5 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 52 | 8 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 54 | 6 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rmlstreamer RMLStreamer 2.5.0 | 12 | 48 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 56 | 4 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | translated | SPARQL-Generate 2.6.4 (release) | 59 | 1 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | translated | SPARQL-Generate 2.6.4 (release) | 57 | 3 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | translated | SPARQL-Generate 2.6.4 (release) | 58 | 2 | 0 | 0 |
+| rml-test-cases-sql | MySQL | translated | pysparql-generate 53e856329b | 59 | 1 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | translated | pysparql-generate 53e856329b | 57 | 3 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | translated | pysparql-generate 53e856329b | 58 | 2 | 0 | 0 |
 
-<details><summary>Failures of SPARQL-Generate 2.5.0 (release) (<code>sg-java</code>): 57</summary>
+<details><summary>Failures of SPARQL-Generate 2.6.4 (release) (<code>sg-java</code>): 7</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-test-cases | RMLTC0002c-CSV | translated | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-JSON | translated | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-XML | translated | no error raised (empty output) |
-| rml-core | RMLTC0019b-JSON | translated | no error raised (empty output) |
-| rml-core | RMLTC0025b-JSON | translated | no error raised |
-| rml-core | RMLTC0027b-JSON | translated | graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-n |
-| rml-io | RMLSTC0003 | translated | translator reports: unsupported logical source (SPARQL_Results_CSV) |
-| rml-io | RMLSTC0004a | translated | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
-| rml-io | RMLSTC0006a | translated | translator reports: unsupported logical source (SQL2008Table) |
-| rml-io | RMLSTC0007d | translated | translator reports: unsupported logical source (_:4d8e1adb0051f3fda00d88fb2d55fff7) |
-| rml-io | RMLSTC0010a | translated | no error raised |
-| rml-io | RMLSTC0010b | translated | no error raised |
-| rml-io | RMLSTC0012b | translated | different named graphs: got [], expected ['None'] |
-| rml-io | RMLSTC0012c | translated | different named graphs: got [], expected ['None'] |
-| rml-io | RMLSTC0012d | translated | different named graphs: got [], expected ['None'] |
-| rml-io | RMLTTC0001a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0001b | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
-| rml-io | RMLTTC0001c | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
-| rml-io | RMLTTC0001d | translated | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0001e | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
-| rml-io | RMLTTC0001f | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
-| rml-io | RMLTTC0002a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002c | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002d | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002e | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002f | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002g | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002h | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002i | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002j | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002k | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected ['None'] |
-| rml-io | RMLTTC0002l | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002m | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002n | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002o | translated | different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected [] |
-| rml-io | RMLTTC0002p | translated | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
-| rml-io | RMLTTC0002q | translated | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33.0"^^<http://www.w3.org/2001/XMLSche |
-| rml-io | RMLTTC0002r | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0003a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004c | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004d | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004e | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004f | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004g | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0005a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0005b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006c | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006d | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006e | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0007a | translated | different named graphs: got ['None'], expected [] |
-| rml-fnml | RMLFNMLTC0101-CSV | translated | no error raised |
-| rml-lv | RMLLVTC0010b | translated | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.org/person/tobias> <http://example.org/hasBirthYear> "2005"^^<http:/ |
+| rml-io | RMLSTC0003 | translated | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-test-cases-sql | RMLTC0002f-MySQL | translated | no error raised |
+| rml-test-cases-sql | RMLTC0002f-PostgreSQL | translated | no error raised |
+| rml-test-cases-sql | RMLTC0002f-SQLServer | translated | no error raised |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | translated | ERROR fr.mines_stetienne.ci.sparql_generate.cli.SPARQLExtCli:199 - SQL error: ERROR: relation "Country" does not exist |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | translated | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,5C7838393530344534 |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | translated | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,383935303445343730 |
 
 </details>
 
-<details><summary>Failures of pysparql-generate 17c9eb2da7 (<code>pysparql-generate</code>): 115</summary>
+<details><summary>Failures of pysparql-generate 53e856329b (<code>pysparql-generate</code>): 7</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-test-cases | RMLTC0002c-CSV | translated | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-JSON | translated | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-XML | translated | no error raised (empty output) |
-| rml-core | RMLTC0019b-JSON | translated | no error raised (empty output) |
-| rml-core | RMLTC0025b-JSON | translated | no error raised |
-| rml-core | RMLTC0027b-JSON | translated | graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-n |
-| rml-io | RMLSTC0001b | translated | le "./build/pysparql-generate-17c9eb2da7/src/sparql_generate/engine.py", line 83, in execute     return self.con.execute(sql)            ^^^^^^^^^^^^^^^^^^^^^ U |
-| rml-io | RMLSTC0002c | translated | Input Error: Expected top-level JSON array with format='array', but first character is 'P' in file "<work>/pysparql-generate/translated/rml-io/RMLSTC0002c/Frien |
-| rml-io | RMLSTC0002d | translated | le "./build/pysparql-generate-17c9eb2da7/src/sparql_generate/engine.py", line 83, in execute     return self.con.execute(sql)            ^^^^^^^^^^^^^^^^^^^^^ U |
-| rml-io | RMLSTC0002e | translated | ut Error: Expected top-level JSON array with format='array', but first character is 'F' in file "<work>/pysparql-generate/translated/rml-io/RMLSTC0002e/Friends. |
-| rml-io | RMLSTC0003 | translated | translator reports: unsupported logical source (SPARQL_Results_CSV) |
-| rml-io | RMLSTC0004a | translated | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
-| rml-io | RMLSTC0006a | translated | translator reports: unsupported logical source (SQL2008Table) |
-| rml-io | RMLSTC0007d | translated | translator reports: unsupported logical source (_:a2b83c82decca76df1974e1c080f67f9) |
-| rml-io | RMLSTC0010a | translated | no error raised |
-| rml-io | RMLSTC0010b | translated | no error raised |
-| rml-io | RMLSTC0012b | translated | different named graphs: got [], expected ['None'] |
-| rml-io | RMLSTC0012c | translated | different named graphs: got [], expected ['None'] |
-| rml-io | RMLSTC0012d | translated | different named graphs: got [], expected ['None'] |
-| rml-io | RMLTTC0001a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0001b | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
-| rml-io | RMLTTC0001c | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
-| rml-io | RMLTTC0001d | translated | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0001e | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
-| rml-io | RMLTTC0001f | translated | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
-| rml-io | RMLTTC0002a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002c | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002d | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002e | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002f | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002g | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002h | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002i | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
-| rml-io | RMLTTC0002j | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002k | translated | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected ['None'] |
-| rml-io | RMLTTC0002l | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002m | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002n | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0002o | translated | different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected [] |
-| rml-io | RMLTTC0002p | translated | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
-| rml-io | RMLTTC0002q | translated | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33.0"^^<http://www.w3.org/2001/XMLSche |
-| rml-io | RMLTTC0002r | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0003a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004c | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004d | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004e | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004f | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0004g | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0005a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0005b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006a | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006b | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006c | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006d | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0006e | translated | different named graphs: got ['None'], expected [] |
-| rml-io | RMLTTC0007a | translated | different named graphs: got ['None'], expected [] |
-| rml-fnml | RMLFNMLTC0051-CSV | translated | error: Invalid Input Error: Unrecognized Regex option q |
-| rml-fnml | RMLFNMLTC0101-CSV | translated | no error raised (empty output) |
-| rml-cc | RMLTC-CC-0001-Alt | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0001-Bag | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0001-List | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0001-Seq | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0002-Bag | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0002-List | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0003-EB | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0003-EL | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0003-EL-BN | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0003-EL-Named | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0003-NEB | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0003-NEL | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0003-NELb | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0004-SM1 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0004-SM2 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0004-SM3 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0004-SM4 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0004-SM5 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0005-App1 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0005-App2 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0005-Car1 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0005-Car2 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0006-IT0 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0006-IT1 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0006-IT2 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0006-IT3 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0006-IT4 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0006-IT5 | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0007-NES | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0008-ROMa | translated | different named graphs: got [], expected ['None'] |
-| rml-cc | RMLTC-CC-0008-ROMb | translated | different named graphs: got [], expected ['None'] |
-| rml-cc | RMLTC-CC-0009-DUP-Bag | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-cc | RMLTC-CC-0009-DUP-List | translated | different named graphs: got ['urn:x-arq:DefaultGraphNode'], expected ['None'] |
-| rml-star | RMLSTARTC001a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC001b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC002a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC002b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC003a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC003b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC004a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC004b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC005a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC005b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC006a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC006b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC007a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC007b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC008a | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-star | RMLSTARTC008b | translated | error: unknown function <http://jena.apache.org/ARQ/function#triple> |
-| rml-lv | RMLLVTC0006f | translated | different named graphs: got [], expected ['None'] |
-| rml-lv | RMLLVTC0007a | translated | different named graphs: got [], expected ['None'] |
-| rml-lv | RMLLVTC0007b | translated | different named graphs: got [], expected ['None'] |
-| rml-lv | RMLLVTC0007c | translated | different named graphs: got [], expected ['None'] |
-| rml-lv | RMLLVTC0010b | translated | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.org/person/tobias> <http://example.org/hasBirthYear> "2005"^^<http:/ |
+| rml-io | RMLSTC0003 | translated | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-test-cases-sql | RMLTC0002f-MySQL | translated | no error raised |
+| rml-test-cases-sql | RMLTC0002f-PostgreSQL | translated | no error raised |
+| rml-test-cases-sql | RMLTC0002f-SQLServer | translated | no error raised |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | translated | error: SQL error: relation "Country" does not exist: "SELECT \"Code\", \"Name\", \"Lan\"\n        FROM \"Country\"\n        WHERE \"Lan\" = 'ES'" |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | translated | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,5C7838393530344534 |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | translated | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,383935303445343730 |
 
 </details>
 
-<details><summary>Failures of RPT 2.0.0-rc7 (<code>rpt</code>): 260</summary>
+<details><summary>Failures of RPT 2.0.0-rc7 (<code>rpt</code>): 403</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
 | rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
-| rml-test-cases | RMLTC0002c-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-XML | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0004b-CSV | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0004b-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0004b-XML | rml | no error raised (empty output) |
 | rml-test-cases | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
 | rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
 | rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
 | rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007h-CSV | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: No key Name |
 | rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
 | rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
 | rml-test-cases | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
@@ -364,19 +411,18 @@ Per track:
 | rml-test-cases | RMLTC0015b-CSV | rml | no error raised |
 | rml-test-cases | RMLTC0015b-JSON | rml | no error raised |
 | rml-test-cases | RMLTC0015b-XML | rml | no error raised |
-| rml-test-cases | RMLTC0019a-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$Fib8hRFs cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019a-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$LCeG6BD2 cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019a-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$oVntinj3 cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$r1VlXyVr cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$9irh3YZC cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$SX26ka8F cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0020a-CSV | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-CSV/Bob> <http://www.w3.org/1999/02/22-rdf; mis |
-| rml-test-cases | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-JSON/Bob> <http://www.w3.org/1999/02/22-rd; mis |
-| rml-test-cases | RMLTC0020a-XML | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-XML/Bob> <http://www.w3.org/1999/02/22-rdf; mis |
-| rml-test-cases | RMLTC0020b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$sLc5HpMA cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0020b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$JTu8L6kw cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0020b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$2awkH0s5 cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-core | RMLTC0000-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-test-cases | RMLTC0019a-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$S8cAhUSY cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019a-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$tS0WulGa cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019a-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$TuNP8Mg7 cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$sJ3Hh9Ya cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$8QTujH14 cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$wYavvz6W cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0020a-CSV | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-CSV/Bob> <http://www.w3.org/1999/02/2; missing: |
+| rml-test-cases | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-JSON/Bob> <http://www.w3.org/1999/02/; missing: |
+| rml-test-cases | RMLTC0020a-XML | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-XML/Bob> <http://www.w3.org/1999/02/2; missing: |
+| rml-test-cases | RMLTC0020b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$gV3qeoeW cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0020b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$65FFIWOy cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0020b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$HwqeLACw cannot be cast to class org.aksw.rmltk.model.ba |
 | rml-core | RMLTC0001a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0001b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0002a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
@@ -421,8 +467,8 @@ Per track:
 | rml-core | RMLTC0026b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0026c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0026d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0027a-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:00d5d72b8b0684fd01eaf6a24fbc4fb5 (javaInterfaces: [interface |
-| rml-core | RMLTC0027b-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:11f67a6b0233efd9885972c8688e1454 (javaInterfaces: [interface |
+| rml-core | RMLTC0027a-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:45951329642ff72895d32b8bd6f6d0cf (javaInterfaces: [interface |
+| rml-core | RMLTC0027b-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:94c4ac3343d1e4013aefe8f0b2c4c1f6 (javaInterfaces: [interface |
 | rml-core | RMLTC0027c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0028a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0028b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
@@ -604,15 +650,163 @@ Per track:
 | rml-lv | RMLLVTC0010c | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-lv | RMLLVTC0010d | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-lv | RMLLVTC0010e | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0000-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0000-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0000-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$ATzemjEY cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$yfbGArPD cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$8jp3zyhM cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0002i-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002i-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002j-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$Am5WfExd cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$qMPXRz4J cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$0EMsJotV cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 
 </details>
 
-<details><summary>Failures of Morph-KGC 2.10.0 (<code>morph-kgc</code>): 253</summary>
+<details><summary>Failures of Morph-KGC 2.10.0 (<code>morph-kgc</code>): 342</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-test-cases | RMLTC0002c-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-XML | rml | no error raised (empty output) |
 | rml-test-cases | RMLTC0007h-CSV | rml | ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must be http://w3id.org/rml/IRI. |
 | rml-test-cases | RMLTC0007h-JSON | rml | ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must be http://w3id.org/rml/IRI. |
 | rml-test-cases | RMLTC0007h-XML | rml | ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must be http://w3id.org/rml/IRI. |
@@ -627,170 +821,170 @@ Per track:
 | rml-test-cases | RMLTC0019b-CSV | rml | output does not parse: Invalid line (Predicate must be uriref): '<Juan%20Daniel> <http://xmlns.com/foaf/0.1/name> "Juan Daniel"  .' |
 | rml-test-cases | RMLTC0019b-JSON | rml | output does not parse: Invalid line (Predicate must be uriref): '<Juan%20Daniel> <http://xmlns.com/foaf/0.1/name> "Juan Daniel"  .' |
 | rml-test-cases | RMLTC0019b-XML | rml | output does not parse: Invalid line (Predicate must be uriref): '<Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"  .' |
-| rml-test-cases | RMLTC0020a-CSV | rml | output does not parse: Invalid line (Unrecognised object type): '<Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Pe |
-| rml-test-cases | RMLTC0020a-JSON | rml | output does not parse: Invalid line (Unrecognised object type): '<Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Pe |
-| rml-test-cases | RMLTC0020a-XML | rml | output does not parse: Invalid line (Unrecognised object type): '<http%3A%2F%2Fexample.com%2Fcompany%2FAlice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  |
-| rml-test-cases | RMLTC0020b-CSV | rml | output does not parse: Invalid line (Unrecognised object type): '<Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Pe |
+| rml-test-cases | RMLTC0020a-CSV | rml | output does not parse: Invalid line (Unrecognised object type): '<path%2F..%2FDanny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0. |
+| rml-test-cases | RMLTC0020a-JSON | rml | output does not parse: Invalid line (Unrecognised object type): '<Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person>  .' |
+| rml-test-cases | RMLTC0020a-XML | rml | output does not parse: Invalid line (Unrecognised object type): '<Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person>  .' |
+| rml-test-cases | RMLTC0020b-CSV | rml | output does not parse: Invalid line (Unrecognised object type): '<path/../Danny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Pe |
 | rml-test-cases | RMLTC0020b-JSON | rml | output does not parse: Invalid line (Unrecognised object type): '<Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person>  .' |
-| rml-test-cases | RMLTC0020b-XML | rml | output does not parse: Invalid line (Unrecognised object type): '<path/../Danny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Pe |
-| rml-core | RMLTC0000-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n488904d4384d498f902e35eb21399644b2' |
-| rml-core | RMLTC0001a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4a1dfe151c8546e58c94fd90dafe573eb2' |
-| rml-core | RMLTC0001b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n38c2482980134dbbb4e4c3e2d3c9ad5bb2' |
-| rml-core | RMLTC0002a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nab3dac4aad2948c5a85a578f889853a3b2' |
-| rml-core | RMLTC0002b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2d854d3f517d48e7aed4b4f681e9ca9fb2' |
-| rml-core | RMLTC0003c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n719051f3c54542ce85835e6e837beb72b2' |
-| rml-core | RMLTC0004a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nba5965528c1a4fda83baa8ad1819ccefb2' |
-| rml-core | RMLTC0005a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n009482acda5a4725a6c6a43c378f38b4b2' |
-| rml-core | RMLTC0007a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3cf8ddd610554f5298dd3385f5776235b2' |
-| rml-core | RMLTC0007b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n30fe3b620e924e1fb01239dc40641bcdb2' |
-| rml-core | RMLTC0007c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'neaef257a0b014aaabc5b293651bd5823b2' |
-| rml-core | RMLTC0007d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n019d25cf45d448d68bcfb6465f743910b2' |
-| rml-core | RMLTC0007e-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf19b493a20b24feba467e781afa9a6d2b2' |
-| rml-core | RMLTC0007f-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n682dd6fe9c05499b9b3971be0b125fd5b2' |
-| rml-core | RMLTC0007g-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0f71520eacb0420b9e07bb0e7603b00cb2' |
-| rml-core | RMLTC0008a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n87217a327ac44406afc4f9a689850355b2' |
-| rml-core | RMLTC0008b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n19b80873d1a64b20abd260bc18be7a9fb2' |
-| rml-core | RMLTC0008c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n68697b6080f440448eed78f668bd40dfb2' |
-| rml-core | RMLTC0009a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n930032e5e3b443cf9028ecfebab59946b2' |
-| rml-core | RMLTC0009b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n66ec87021bdf453b838b8dee74bd862db2' |
-| rml-core | RMLTC0010a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n73a4e050e8f04d5ea307bc775b015bf9b2' |
-| rml-core | RMLTC0010b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8d2feec574e1435b850a0099171a22b7b2' |
-| rml-core | RMLTC0010c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc71b0d7ab2f34acda6d36b01d10867d9b2' |
-| rml-core | RMLTC0011b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nfd04404b570c4b1a82497ddc95212368b14' |
-| rml-core | RMLTC0012a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nef7586c93a274d3c9dafbe50a56ead16b2' |
-| rml-core | RMLTC0012b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6c9671f33943453daddf952582195f96b7' |
+| rml-test-cases | RMLTC0020b-XML | rml | output does not parse: Invalid line (Unrecognised object type): '<Bob/Charles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Pers |
+| rml-core | RMLTC0000-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd01cffb9a4764271adbe5cd5621a1c7db2' |
+| rml-core | RMLTC0001a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8eb50b4f4b4d4980a9e56cacd570f6beb2' |
+| rml-core | RMLTC0001b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'naaef48bf26334a568bc08727cae51a0fb2' |
+| rml-core | RMLTC0002a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9e95a89a9994461a8eb122ac99ad9d91b2' |
+| rml-core | RMLTC0002b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0918dfd3905f4d9094ab697d3f25e149b2' |
+| rml-core | RMLTC0003c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n639c50d527f5481b8bfc12a06610a9b7b2' |
+| rml-core | RMLTC0004a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n01e283dfe37340749f6f104f9ef3d4b1b2' |
+| rml-core | RMLTC0005a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n080bf2eb92e0474bb7c0b20be7111ed3b2' |
+| rml-core | RMLTC0007a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6bee43c9d31a4d60a688f9cdd4d1f82fb2' |
+| rml-core | RMLTC0007b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb53576451f524a27afe489000f70067fb2' |
+| rml-core | RMLTC0007c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n75f35e44428a4b468dc16d28753e183cb2' |
+| rml-core | RMLTC0007d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6beb617734ed4117b0f5a62d7881318fb2' |
+| rml-core | RMLTC0007e-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na5285a87507b40ee80cddbbf5dbbe328b2' |
+| rml-core | RMLTC0007f-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8e869a64bdfa429f8eea782050a770a4b2' |
+| rml-core | RMLTC0007g-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8023ae545a1e481aabe5eb0edbd9b859b2' |
+| rml-core | RMLTC0008a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n867e00ccc27a482f8477d571fc3698ddb2' |
+| rml-core | RMLTC0008b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne43609f634ac4b7e9879df0d9e3e2bf4b2' |
+| rml-core | RMLTC0008c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4430e459d7a94b5cb347a3ed691b9744b2' |
+| rml-core | RMLTC0009a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7282f07d8cca46359a52daf4417c84a8b2' |
+| rml-core | RMLTC0009b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ncb64bbc94d8d49f7a45cd6e6f7837811b10' |
+| rml-core | RMLTC0010a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ned237f11a6fc4210b98fb95082c10be0b2' |
+| rml-core | RMLTC0010b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5090d99213f64a40819795ff5862212db2' |
+| rml-core | RMLTC0010c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ned288d12fac54f39946ddc93feb55834b2' |
+| rml-core | RMLTC0011b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2b0591e2018242b78d93d6ab362c0ad9b14' |
+| rml-core | RMLTC0012a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nda248650be2b4535b06e516863a2329db2' |
+| rml-core | RMLTC0012b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb0e54da31ba749938c642f6af988f96bb7' |
 | rml-core | RMLTC0012e-JSON | rml | KeyError: 'object_map' |
-| rml-core | RMLTC0013a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5926821a9b984a6a851346809ac1d5a0b2' |
-| rml-core | RMLTC0015a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'naa426e6fdbc24a2bbc60f66271c6835db2' |
-| rml-core | RMLTC0019a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc26e1bc85e96419f939867f73506657cb2' |
-| rml-core | RMLTC0020a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0c03fe633a4f49c5bb755ab81d8b7ed3b2' |
-| rml-core | RMLTC0021a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n17167f36170741a581b04da42b16ec2fb3' |
-| rml-core | RMLTC0022a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n84498b0180564c7bb82b060818c22b79b2' |
-| rml-core | RMLTC0022b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6b5b007e67d946ceaa525f8c3853368eb2' |
-| rml-core | RMLTC0022c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3c50a575168a4adabb270e10adee4b9bb2' |
-| rml-core | RMLTC0022d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd1093e9706b848f5991c91bcbfe7310bb2' |
-| rml-core | RMLTC0022e-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n49b6841058154582a1e20e23f8bd1996b2' |
-| rml-core | RMLTC0023f-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf09b206a4c9d46ee9be067fe814fb5edb2' |
-| rml-core | RMLTC0025a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n14da32d8b5a7477fbe20692cca216198b2' |
-| rml-core | RMLTC0025c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n73f8bc9001f548dcbec12685219cfffeb2' |
-| rml-core | RMLTC0026a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8d8209ccdc3042b9b318b5d893585413b2' |
-| rml-core | RMLTC0026b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9206c58c71404356928a64cefd92d3d9b2' |
-| rml-core | RMLTC0026c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc800316f0b6c4095ac7269184f1f4534b2' |
-| rml-core | RMLTC0026d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2068fe2ced50497faaf20ca1d54fadc1b2' |
+| rml-core | RMLTC0013a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n25ec3625259941fd8c72dc1c46405ec9b2' |
+| rml-core | RMLTC0015a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9b44c41fd5b04a69bedeac57cc38f35fb2' |
+| rml-core | RMLTC0019a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1f5b8b4319334624a0a6c3823d200056b2' |
+| rml-core | RMLTC0020a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne3996e4af003434bbf55b3e003981704b2' |
+| rml-core | RMLTC0021a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n58ced61b37574f40a705ba399c8a0102b3' |
+| rml-core | RMLTC0022a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1fe6a53c0bce49e1a1e3f637337a42d7b2' |
+| rml-core | RMLTC0022b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1a35a56850d044ecb2000e0689ffb5cab2' |
+| rml-core | RMLTC0022c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6a32eb6bce2145e7ba5b07ad11d4bc72b2' |
+| rml-core | RMLTC0022d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nccb52f8b2b4b4ad0946eeec522cbc7adb2' |
+| rml-core | RMLTC0022e-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9c4641b70fe9415d84cd41f2996c6978b2' |
+| rml-core | RMLTC0023f-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9087f85f8e0a40cb8ba4c128d986f1c2b2' |
+| rml-core | RMLTC0025a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd0ff932332a843d5a616bdfc4ef44e72b2' |
+| rml-core | RMLTC0025c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n86d99980c63e462b8792320866648af8b2' |
+| rml-core | RMLTC0026a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndcd959e315234f17a9682049216d71e6b2' |
+| rml-core | RMLTC0026b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n205ca481d3f44ad28300355fa0d73be1b2' |
+| rml-core | RMLTC0026c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nbbb739b8a4694141b2ce91dbad3634f4b2' |
+| rml-core | RMLTC0026d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3c96f8417ee74828a38c2e3c24b16df6b2' |
 | rml-core | RMLTC0027a-JSON | rml | ValueError: Found an invalid subject termtype. Found values {'http://w3id.org/rml/URI'}. Subject maps must be http://w3id.org/rml/IRI, http://w3id.org/rml/Blank |
 | rml-core | RMLTC0027b-JSON | rml | ValueError: Found an invalid subject termtype. Found values {'http://w3id.org/rml/UnsafeIRI'}. Subject maps must be http://w3id.org/rml/IRI, http://w3id.org/rml |
-| rml-core | RMLTC0027c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n063c60b39e2946749457e67bd15c03dbb2' |
-| rml-core | RMLTC0028a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne4ded9e122a34d8f80f97c2edc984093b2' |
-| rml-core | RMLTC0028b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7b6073c039024a05a2577d24c5f30520b2' |
-| rml-core | RMLTC0028c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n47e9003f351c4779bdd75a17a668f5a7b2' |
-| rml-core | RMLTC0029a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf4dfdc953f824d44b430c0efa5458024b2' |
-| rml-core | RMLTC0030a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne3cd1b4c944248c09c7785fe3178f481b12' |
-| rml-core | RMLTC0030b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'naa51b17a47214f25893c00631f772528b12' |
-| rml-core | RMLTC0030c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n59c29915fc5448b29b12392ed2a9eb06b2' |
-| rml-core | RMLTC0030d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc49a8174e3c34a748052ae0bb0e1e71eb2' |
-| rml-core | RMLTC0030e-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n48b1f2e3e884468780cf3d59637e4b48b12' |
-| rml-core | RMLTC0030f-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n16175042bb2d42258e6175b4007961acb12' |
-| rml-core | RMLTC0031a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nee22d40982d14787b21d8f3349a876b1b2' |
-| rml-core | RMLTC0031b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n49345c6eea234152a8ddaa1fce3233adb2' |
-| rml-core | RMLTC0031c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne6f03c0506d14ec4b7c6ce9ba76fc4a4b2' |
-| rml-io | RMLSTC0001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne1f187c236314f87a6d08bcbf300fed2b2' |
-| rml-io | RMLSTC0001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6adddab0ca7e44e88e7a05e320fed726b2' |
-| rml-io | RMLSTC0002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ncf02faece8d14d79b6b8540155cb3ac3b2' |
-| rml-io | RMLSTC0002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n922822feec094d40883d9a56a37839dbb2' |
-| rml-io | RMLSTC0002c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7f795dd3ea2f47b1a4b5886eb320d357b2' |
-| rml-io | RMLSTC0002d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9bfde75dcff04deeb2015c944d4d1efcb2' |
-| rml-io | RMLSTC0002e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nea1e5ce4801f421da962558ad863c82eb2' |
+| rml-core | RMLTC0027c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n47773325967044978e851de3565d8c09b2' |
+| rml-core | RMLTC0028a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n40298eff9b184253bde6d53b25144ed8b2' |
+| rml-core | RMLTC0028b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3800c8da63534c6c84bd6a0300fd67cab2' |
+| rml-core | RMLTC0028c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf32a568b6b8e49abbe23f6d6344f792fb2' |
+| rml-core | RMLTC0029a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n53cff30101a949f89c5f55491a861d67b2' |
+| rml-core | RMLTC0030a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5fc6cb5fdac1426ebd7ab903be3a5baab2' |
+| rml-core | RMLTC0030b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n347d10282b4f43729fe975d156492e93b12' |
+| rml-core | RMLTC0030c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3324225144774907bf41def2c4f7c35ab12' |
+| rml-core | RMLTC0030d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n49a1d2c973e547b181cff25cc4a770a8b12' |
+| rml-core | RMLTC0030e-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0886140d605c4be49a05100d0688e35ab12' |
+| rml-core | RMLTC0030f-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne4f8af514b8e478a93139d8257d188cab12' |
+| rml-core | RMLTC0031a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8cec1218f8d54afc8279fa89363456d5b2' |
+| rml-core | RMLTC0031b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1ac6e4256b3a4ae299dd35b6806492a6b2' |
+| rml-core | RMLTC0031c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc6a77a96bf764e0789970c6fc4738166b2' |
+| rml-io | RMLSTC0001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc6bb7ed171e04643b09333f368bd3031b2' |
+| rml-io | RMLSTC0001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0345afae25924de28b0e9d05b81b85ceb2' |
+| rml-io | RMLSTC0002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb23106daee06485482b4ee81ee10556ab2' |
+| rml-io | RMLSTC0002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n37ed371815e54cfca32cfe2bbf5fd501b2' |
+| rml-io | RMLSTC0002c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5279008f0f074b3d9de9b7f3374b7166b2' |
+| rml-io | RMLSTC0002d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n212dc36d862f40f3a0b7f984727c8a1eb2' |
+| rml-io | RMLSTC0002e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n014baf94ba8e49ef9848528e699d6efdb2' |
 | rml-io | RMLSTC0003 | rml | UnboundLocalError: cannot access local variable 'data' where it is not associated with a value |
-| rml-io | RMLSTC0004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7045ddd09ff549e0badb642b7fdd54bdb2' |
-| rml-io | RMLSTC0004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n718e9a98ff124da89986f56e19084021b2' |
-| rml-io | RMLSTC0004c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7a131d66047b49408fb6ec6abaedb75cb2' |
-| rml-io | RMLSTC0006a | rml | UnboundLocalError: cannot access local variable 'data' where it is not associated with a value |
-| rml-io | RMLSTC0006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nde0880a6e57a4f8f9c265c06f91e4043b2' |
-| rml-io | RMLSTC0007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nca3e81780e8c41e4a635e3dcd159cdcbb2' |
-| rml-io | RMLSTC0007b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6682144326f74c9d98802419f11360b7b2' |
-| rml-io | RMLSTC0007c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8ecda37809a54149a6a28f234e5f92cdb2' |
+| rml-io | RMLSTC0004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndc83147b6e1f4ea4b653765d1683d587b2' |
+| rml-io | RMLSTC0004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne9baae4a1c8e46ccac9b09c50dd14bfcb2' |
+| rml-io | RMLSTC0004c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n84207b8c7583440c8795d00d19525a1fb2' |
+| rml-io | RMLSTC0006a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nba3bf1459b4b4892a49f0b5caca42c21b2' |
+| rml-io | RMLSTC0007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5338d456c6264858889cdf7c01d5ea39b2' |
+| rml-io | RMLSTC0007b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4f85ec9c88b0400584682e5d1e138cb9b2' |
+| rml-io | RMLSTC0007c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n08213e03c5c74d9e9c121a68c7c5cfb7b2' |
 | rml-io | RMLSTC0007d | rml | UnboundLocalError: cannot access local variable 'data' where it is not associated with a value |
-| rml-io | RMLSTC0008a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n961545e1df084afab5b183df55da5c2db2' |
-| rml-io | RMLSTC0008b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n397c949b7d5742d7be2f1fad34842efcb2' |
-| rml-io | RMLSTC0009a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3708356e0d3a45fbb7e0fc31c9c2e93bb2' |
-| rml-io | RMLSTC0011a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n54ff5fd5c53144a181a89e8d5abf3051b2' |
-| rml-io | RMLSTC0011b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nabc4a964301f475da8f6b2a32758a2b2b2' |
-| rml-io | RMLSTC0011c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n136e1c3d9ece425790e89866535c71bab2' |
-| rml-io | RMLSTC0011d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nef508e6e0b5a408d8861bba2a7a8fcc8b2' |
-| rml-io | RMLSTC0011e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'naf82f2154b0c4877aa8eff735b4ddbf2b2' |
-| rml-io | RMLSTC0012a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n82720585746346478209b947e39828edb2' |
-| rml-io | RMLSTC0012b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nbd67ab7027144cd4b8134e53a6094181b2' |
-| rml-io | RMLSTC0012c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc94312948c7c4eb498cadb6854c9ebcbb2' |
-| rml-io | RMLSTC0012d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n71a78fc3be7d4fb1bfbdeb089dc92f5bb2' |
-| rml-io | RMLSTC0012e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n13b5fd426c0e4313ba5e185c0d101376b2' |
-| rml-io | RMLTTC0000 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na6a56e380eb6499296ef3a536c160f36b2' |
-| rml-io | RMLTTC0001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n40ea47d727a94dc9ab33512e648ffaf4b2' |
-| rml-io | RMLTTC0001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0c6ad94f690b4d3899c787f465e4bce5b2' |
-| rml-io | RMLTTC0001c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7f6f835b16564e5784eb41904251a51cb2' |
-| rml-io | RMLTTC0001d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n24f215f1f7f64fd9bdde178a0bc98758b2' |
-| rml-io | RMLTTC0001e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n27849c58d99b494a9a60d0a279c64febb2' |
-| rml-io | RMLTTC0001f | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n56bd1b918d0e47239f61c38324924e21b2' |
-| rml-io | RMLTTC0002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb6674ae39c794a17a8dcc6ea9461e706b2' |
-| rml-io | RMLTTC0002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na24a66d654764d24805eed36f0117c90b2' |
-| rml-io | RMLTTC0002c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4a1663e24b6841bfb9f85eb9db938bb8b2' |
-| rml-io | RMLTTC0002d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb6df82a7dcdf41a1a4281cd817f5268db2' |
-| rml-io | RMLTTC0002e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n05163c9701a1490f9459a9153deb8ed7b2' |
-| rml-io | RMLTTC0002f | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nbacc739cd5f940a6ac14442629c0f70db2' |
-| rml-io | RMLTTC0002g | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4c7061271e95496db6355239bb130f30b2' |
-| rml-io | RMLTTC0002h | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na3ed435b719247748f429d027621cd11b2' |
-| rml-io | RMLTTC0002i | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ncc0370e9092c4aca96c8f3735139a27cb2' |
-| rml-io | RMLTTC0002j | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne72e8f66181d420fb05b53b162889e7fb2' |
-| rml-io | RMLTTC0002k | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne6fe3ad7d81d4e9c8cc8568310d9831ab2' |
-| rml-io | RMLTTC0002l | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4b3b93f4f3a14d6490046cb3a3d7ae66b2' |
-| rml-io | RMLTTC0002m | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nee9e6ad253944652b7f1237e4e676237b2' |
-| rml-io | RMLTTC0002n | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf597fc4f072e44bf84ba293a0e9ecc3fb2' |
-| rml-io | RMLTTC0002o | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3a340c6a89b84577a748847d0c24c3ffb2' |
-| rml-io | RMLTTC0002p | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n81a7ca911eeb4b75aa841471cfc6049bb2' |
-| rml-io | RMLTTC0002q | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n608437f9357d480484d4b2955718189cb2' |
-| rml-io | RMLTTC0002r | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n409a61a06c164a54a2c563f170a88917b2' |
-| rml-io | RMLTTC0003a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1ce2d8f2d0294ed8871762f79cbe5e03b2' |
-| rml-io | RMLTTC0004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nad30d2178d2c47c892394fcd18ef868ab2' |
-| rml-io | RMLTTC0004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6ea99e4a406e4f3db6704a73112ae2c1b2' |
-| rml-io | RMLTTC0004c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7b48cd66322440a6b0826fd3dc2e7648b2' |
-| rml-io | RMLTTC0004d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n363eb73ed2cd45d18ffebd0624630d8eb2' |
-| rml-io | RMLTTC0004e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n64100a5da5bb417ca9ebd459d56c1b5ab2' |
-| rml-io | RMLTTC0004f | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6397356eb1974e86a556504e6d381b37b2' |
-| rml-io | RMLTTC0004g | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb8b16b59deca42d3b259b1ae852fd47bb2' |
-| rml-io | RMLTTC0005a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n921e0da11ed448b89bf77f0e62071b0cb2' |
-| rml-io | RMLTTC0005b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'necf203e271b04faf98bd121210fe7868b2' |
-| rml-io | RMLTTC0006a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne98de1a2a2bc4bae9c8bc3f6df51a063b2' |
-| rml-io | RMLTTC0006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb82de4640b094bc4ae6317d62c420ae2b2' |
-| rml-io | RMLTTC0006c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb00eefdadb9b4bef9036c286f79c0647b2' |
-| rml-io | RMLTTC0006d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3ebfc36f7c7a481782611c6804f91b7db2' |
-| rml-io | RMLTTC0006e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8344b61587d44e9e8e173336d6e9060cb2' |
-| rml-io | RMLTTC0007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6d4bea4d2562435389736daf015e282cb2' |
-| rml-fnml | RMLFNMLTC0001-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndcfc1a86296a491eb78195d5276d2b9db2' |
-| rml-fnml | RMLFNMLTC0002-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd53c1e04d06843d28fa4aaaddb264e6db2' |
-| rml-fnml | RMLFNMLTC0003-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n398de324b1bf481698debba6045725c8b2' |
-| rml-fnml | RMLFNMLTC0004-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n04753e8bda60414a8c0bb7f13a653ae6b2' |
-| rml-fnml | RMLFNMLTC0005-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n82c0bfeb3c414210884f65a0861316f1b2' |
-| rml-fnml | RMLFNMLTC0007-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7b984aa13b4e4e7f886453740f1ad279b2' |
-| rml-fnml | RMLFNMLTC0008-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8c6fb33d1f86421b9d716c716ec7db2bb2' |
-| rml-fnml | RMLFNMLTC0011-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n682c63e8276b441081d69c3eb75378ffb2' |
-| rml-fnml | RMLFNMLTC0021-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2104b5cc472a44d686ed75cf8d563f42b2' |
-| rml-fnml | RMLFNMLTC0031-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ncaf60611ae6c48e381a3ffa67782705db2' |
-| rml-fnml | RMLFNMLTC0032-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na3c2ca12120045fbb733748516928315b2' |
-| rml-fnml | RMLFNMLTC0041-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd28e1c296fc24b62a3398e0331f6b0cdb2' |
-| rml-fnml | RMLFNMLTC0051-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n943dcd89289f4fc596d68b7f1c0027cbb2' |
-| rml-fnml | RMLFNMLTC0061-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5b50865fc8fa4140b3d3e9d29aa726cfb2' |
-| rml-fnml | RMLFNMLTC0071-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n37aac23871ab410c8173205ee42edffcb2' |
-| rml-fnml | RMLFNMLTC0081-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na3e77f3906054200a70eda5284075f93b2' |
+| rml-io | RMLSTC0008a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n76eb112e7ef44b6dacecafbfdc9d6bbcb2' |
+| rml-io | RMLSTC0008b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb7e002ea484b4e8da139ce4725f3682bb2' |
+| rml-io | RMLSTC0009a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0607ba618f394726a70f28b59678d42ab2' |
+| rml-io | RMLSTC0011a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0b6cb04448fe4615a19db230a78202d8b2' |
+| rml-io | RMLSTC0011b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n95cd2d7e366141c694bd8ffc9aee89f9b2' |
+| rml-io | RMLSTC0011c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0a842b444ba54f48984a3e5579aadbcab2' |
+| rml-io | RMLSTC0011d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf999f7d88a7e482b9d73084b46d9722ab2' |
+| rml-io | RMLSTC0011e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n478ca7e3607e4343898e09000fcfc653b2' |
+| rml-io | RMLSTC0012a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n073a490536c34991abe6762f7a05a7bbb2' |
+| rml-io | RMLSTC0012b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7bcb43d841274ba8a4444a03354bd52ab2' |
+| rml-io | RMLSTC0012c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6c50500fa5a240759250b506d3bff77ab2' |
+| rml-io | RMLSTC0012d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nab43b059ad424e609a3a83e5ca90d254b2' |
+| rml-io | RMLSTC0012e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6d39c4b62e2f4bcab269635933e380b6b2' |
+| rml-io | RMLTTC0000 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'necaa177abf8942e78770ebc73de67d5ab2' |
+| rml-io | RMLTTC0001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1811e85a27e94550a9c10252aea19b4ab2' |
+| rml-io | RMLTTC0001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd401991af5204fe28d39c702d2823bfab2' |
+| rml-io | RMLTTC0001c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n98c1e574b9434ca2ade35a96c774223bb2' |
+| rml-io | RMLTTC0001d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3b17b1f67e594c0ca9e5c01200f5f5bfb2' |
+| rml-io | RMLTTC0001e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc187ed7332ce4764aef621bf4334a54ab2' |
+| rml-io | RMLTTC0001f | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7c5d918fe0634be7b4d11f5678a1b065b2' |
+| rml-io | RMLTTC0002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n86170b3d530340e59807831d05af66e9b2' |
+| rml-io | RMLTTC0002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n80a7c62b1f53422486f54ae67f2e40f5b2' |
+| rml-io | RMLTTC0002c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne8579f3f192945eb9c1c82d32af28487b2' |
+| rml-io | RMLTTC0002d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n156110ff72c0472790ed8fbb6a41cb03b2' |
+| rml-io | RMLTTC0002e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7c755aa2a91d4be7a339029a7abba7f5b2' |
+| rml-io | RMLTTC0002f | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n581fe227f99e46a7a0dbe84ab048efb6b2' |
+| rml-io | RMLTTC0002g | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd7e3f19942c14c91aac3dd293b33b6e3b2' |
+| rml-io | RMLTTC0002h | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndef8ea983633461cad1b3ffba0207cd8b2' |
+| rml-io | RMLTTC0002i | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n752f117773784f8498ab6acbfdda4f63b2' |
+| rml-io | RMLTTC0002j | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2f4bfee7388145b385cd16cea284b9f8b2' |
+| rml-io | RMLTTC0002k | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1bdcd010c01543439bc6de67bcf4b02cb2' |
+| rml-io | RMLTTC0002l | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n58cbd3cdb6f946b78fc9396f1fe6e3edb2' |
+| rml-io | RMLTTC0002m | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd79d4a358bb24e37b513e253dbb2737fb2' |
+| rml-io | RMLTTC0002n | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n45db38ecba604ab6af307ec1756fed9eb2' |
+| rml-io | RMLTTC0002o | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n20f2af62282f4d6c9bb214aad04f9b16b2' |
+| rml-io | RMLTTC0002p | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n14c7f578e7a147cf822db6c7c873e314b2' |
+| rml-io | RMLTTC0002q | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n323501bbc70c47dd8dd19c50aa97860cb2' |
+| rml-io | RMLTTC0002r | rml | FileNotFoundError: [Errno 2] No such file or directory: 'naf31db0db0d34d93993ca374ea79d8f5b2' |
+| rml-io | RMLTTC0003a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ncc4c894d92c346c68cc09ba4a7e1c426b2' |
+| rml-io | RMLTTC0004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc8502682959e4725b16713082364e9cab2' |
+| rml-io | RMLTTC0004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8c1feafcff8945fca6bcde7792310fe0b2' |
+| rml-io | RMLTTC0004c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na5b0f8aedad040d68b5b6a8d0c83b8b8b2' |
+| rml-io | RMLTTC0004d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb7e6e667b7414085a476f5c4d7e97a96b2' |
+| rml-io | RMLTTC0004e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n860047a01162494999766afaaa2086e4b2' |
+| rml-io | RMLTTC0004f | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3b3f6636fb0c4867ac3d99c03c8a5fe6b2' |
+| rml-io | RMLTTC0004g | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3f94ab56f5a742508b26c1133609217eb2' |
+| rml-io | RMLTTC0005a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne51f36a3b19d4b61bacbfc9e4124f7dbb2' |
+| rml-io | RMLTTC0005b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4110b489bb2a49da97cc5cc1223b4fa7b2' |
+| rml-io | RMLTTC0006a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0da48d6888e14e4dbd4c4972a454870db2' |
+| rml-io | RMLTTC0006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd6877c53591740cf9073c023a3f27ffdb2' |
+| rml-io | RMLTTC0006c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd48c4629842249cb9bea9d9fed711504b2' |
+| rml-io | RMLTTC0006d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n432efd0859fd41aa9d1e6dea0c8f4a2fb2' |
+| rml-io | RMLTTC0006e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc443d5cbb6294796b3d547c2e04d3770b2' |
+| rml-io | RMLTTC0007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n439c1f5f726a4e35b092cc7b87b1522eb2' |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n09d634911eda46c7b208f7594c84a882b2' |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n06d5c3e356164435871a2248a093bbaeb2' |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd6a0d8d761df4d38aedc77d5cb553187b2' |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nef6bda916cb4427c80049b72295554efb2' |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n288100f011c3432c9c481f2af5d22dc9b2' |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na7f8df5eb8e74b3c93682621a02ad603b2' |
+| rml-fnml | RMLFNMLTC0008-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n85d36ea17ebc4a39956fb1cef673fbbdb2' |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n184034501ed04bfb8f413b1a7f2f89e3b2' |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf10f894ae36c42af8c1fb570fb8e4c4ab2' |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ncade727c697045b6b3b56d990d2cf535b2' |
+| rml-fnml | RMLFNMLTC0032-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0be1bc502bdc4404b385bb13bf198ea6b2' |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ned6bbf625af8406a8b06b63cdd8072bfb2' |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n12672ef0b7cd4a7091732810de3c9405b2' |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne6fd479ce83c4d1984f8bbac9d9d779cb2' |
+| rml-fnml | RMLFNMLTC0071-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n762cac9a7e324243b25901c44491665eb2' |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n52f7291a3ebe4edfbcd9673dd04e8eb4b2' |
 | rml-fnml | RMLFNMLTC0200 | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0001-Alt | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0001-Bag | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0001-List | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0001-Seq | rml | KeyError: 'object_map' |
-| rml-cc | RMLTC-CC-0002-Bag | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n57d5f95c0f784b7eaca9e839f017c4afb2' |
-| rml-cc | RMLTC-CC-0002-List | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0068ab7764b34ce5812150f6663ae7b9b2' |
+| rml-cc | RMLTC-CC-0002-Bag | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2177d711ebc3454d833094611f682cf7b2' |
+| rml-cc | RMLTC-CC-0002-List | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n97418d9a3a164b07aaaf1fc28be04af3b2' |
 | rml-cc | RMLTC-CC-0003-EB | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0003-EL | rml | KeyError: 'object_map' |
-| rml-cc | RMLTC-CC-0003-EL-BN | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8c2974d4ccbc4041a73a1adcce7eae86b2' |
-| rml-cc | RMLTC-CC-0003-EL-Named | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc8e2d0d6ce024c12bf07d35a91336108b2' |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n267346391da7428eb3984e9783c006f8b2' |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n805938ba39e241a4abd67845f02a56c6b2' |
 | rml-cc | RMLTC-CC-0003-NEB | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0003-NEL | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0003-NELb | rml | KeyError: 'object_map' |
@@ -804,35 +998,34 @@ Per track:
 | rml-cc | RMLTC-CC-0005-Car1 | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0005-Car2 | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0006-IT0 | rml | KeyError: 'object_map' |
-| rml-cc | RMLTC-CC-0006-IT1 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4bba90800d524765aa1c4119b55f9ee3b2' |
-| rml-cc | RMLTC-CC-0006-IT2 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9caa8baf30d84a4a84699c5f7397e341b2' |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5c5971f3bad540dd86de0ce126b20d21b2' |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd95d10a0bc7c40448da784f6676f16dbb2' |
 | rml-cc | RMLTC-CC-0006-IT3 | rml | KeyError: 'object_map' |
-| rml-cc | RMLTC-CC-0006-IT4 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf8eb255477474ce68d3c83ebc1072753b2' |
-| rml-cc | RMLTC-CC-0006-IT5 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n27045219c59d439fbf108e017e8915cbb2' |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'neb2d3766f3db441b8d34ef4024ae04b9b2' |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2f53773c375f4bf3899c51f41b32d16eb2' |
 | rml-cc | RMLTC-CC-0007-NES | rml | KeyError: 'object_map' |
-| rml-cc | RMLTC-CC-0008-ROMa | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb74e364dea61415b8584f1ea6bab4f48b1' |
-| rml-cc | RMLTC-CC-0008-ROMb | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb6f88bd9f270495389fd569aca256684b1' |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nfc1d4fe5ad4d4a4dbb7166c733bf402db1' |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n2bf8906f1bca4a5cab5fcaf0bb3108e4b1' |
 | rml-cc | RMLTC-CC-0009-DUP-Bag | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0009-DUP-List | rml | KeyError: 'object_map' |
 | rml-cc | RMLTC-CC-0010-Lista | rml | KeyError: 'object_map' |
-| rml-cc | RMLTC-CC-0010-Listb | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb4ae67b7fa8749e59729db4fda1ed4cfb2' |
-| rml-star | RMLSTARTC001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n60e7ac50c09e4f01bc2e68c4b5f0d124b2' |
-| rml-star | RMLSTARTC001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndbca687cc3ae47d68f5cab6790e3cf12b2' |
-| rml-star | RMLSTARTC002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3f2293d667694db4a06f70b4e756ef69b2' |
-| rml-star | RMLSTARTC002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n90e84e9282d84f16aa70c8548cf0b47ab7' |
-| rml-star | RMLSTARTC003a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0235ec04ffdd4bbf9f731e51b3287124b2' |
-| rml-star | RMLSTARTC003b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf4d5c46e6ded45b982c1c28cee4251ddb12' |
-| rml-star | RMLSTARTC004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd2f809eb5b7041e8ad102773b37ef8cab2' |
-| rml-star | RMLSTARTC004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n302a28df18c34f19a8e20e47682eb8d0b2' |
-| rml-star | RMLSTARTC005a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na8cb49c4058448d09721471f1a330d05b7' |
-| rml-star | RMLSTARTC005b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd669a0b95b1a453a99b752ab8c62da19b7' |
-| rml-star | RMLSTARTC006a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na910425507a34387bd9b53ba5b6d4444b7' |
-| rml-star | RMLSTARTC006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n190e7671fdac4463821c82d1c589dcaab7' |
-| rml-star | RMLSTARTC007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc0764fcffe5a485ba75ddac475ab8aaeb7' |
-| rml-star | RMLSTARTC007b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndbd1a6bdd6d74479bcf49cfd89700d95b7' |
-| rml-star | RMLSTARTC008a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4aaa1e0959854b798d793dab1812cfaab17' |
-| rml-star | RMLSTARTC008b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nfcbcd3d4ac9b4c8cb10e528c0a450725b17' |
-| rml-star | RMLSTARTC010 | rml | no error raised (empty output) |
+| rml-cc | RMLTC-CC-0010-Listb | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7ae54c45b1fa4c08a3051e8a57cd582eb2' |
+| rml-star | RMLSTARTC001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc8e5ad69208940fcacdd806083d6331ab2' |
+| rml-star | RMLSTARTC001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n44dcf41425e84d05bada4d32b4b7b5f6b2' |
+| rml-star | RMLSTARTC002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na282b02ca54a4946b8c842fdbc544df1b2' |
+| rml-star | RMLSTARTC002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0af654108d784b2ea1b80be2c395c5e5b2' |
+| rml-star | RMLSTARTC003a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5d0d7b011c564c68b867cfd2e674c01ab2' |
+| rml-star | RMLSTARTC003b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf5ef64acc94e4e6cbfb5194987c85f86b12' |
+| rml-star | RMLSTARTC004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3c307200e54a4a738c7b750d11165984b2' |
+| rml-star | RMLSTARTC004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9c62150198184bfab872042f163d4145b2' |
+| rml-star | RMLSTARTC005a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n06fadfa62c784f42854bb04b9626faabb7' |
+| rml-star | RMLSTARTC005b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne9de79bb430d4e81bf39626c1e35bd47b7' |
+| rml-star | RMLSTARTC006a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nce529dd869ae4f7c987225403988dca4b7' |
+| rml-star | RMLSTARTC006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndaf0fb8a885e4e40a06c09fe4078f2a9b7' |
+| rml-star | RMLSTARTC007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na1f0fefea4ce40aea8133c1fe50a4ef5b7' |
+| rml-star | RMLSTARTC007b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3ef8710908a74c9e83135b944e2483acb7' |
+| rml-star | RMLSTARTC008a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4cf43aae5ea440fbac6fad0c497b1241b17' |
+| rml-star | RMLSTARTC008b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3b0c52bc4fda43698b18018206c417e7b17' |
 | rml-lv | RMLLVTC0000a | rml | Exception: No source type could be retrieved for some mapping rules. |
 | rml-lv | RMLLVTC0000b | rml | Exception: No source type could be retrieved for some mapping rules. |
 | rml-lv | RMLLVTC0000c | rml | Exception: No source type could be retrieved for some mapping rules. |
@@ -864,16 +1057,105 @@ Per track:
 | rml-lv | RMLLVTC0010c | rml | Exception: No source type could be retrieved for some mapping rules. |
 | rml-lv | RMLLVTC0010d | rml | Exception: No source type could be retrieved for some mapping rules. |
 | rml-lv | RMLLVTC0010e | rml | Exception: No source type could be retrieved for some mapping rules. |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"; missing: <http://example.com/10/Venu |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"; missing: <http://example.com/10/Venu |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"; missing: <http://example.com/10/Venu |
+| rml-test-cases-sql | RMLTC0002f-MySQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002f-SQLServer | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002i-MySQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0002i-SQLServer | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0002j-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0"; missing: <http://example.com/Bo |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0"; missing: <http://example.com/Bo |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | graph (default) differs (8 vs 8 triples); extra: _:cb0 <http://example.com/base/IOUs#amount> "30.0"; missing: _:cb0 <http://example.com/base/IOUs#amount> "3.0E1 |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | graph (default) differs (8 vs 8 triples); extra: _:cb0 <http://example.com/base/IOUs#amount> "30.0"; missing: _:cb0 <http://example.com/base/IOUs#amount> "3.0E1 |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must be http://w3id.org/rml/IRI. |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must be http://w3id.org/rml/IRI. |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must be http://w3id.org/rml/IRI. |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | IndexError: list index out of range |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | IndexError: list index out of range |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | IndexError: list index out of range |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/resource/student_Demi%20Moore> <http://example.com/numSport> "0"; missing: < |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/resource/student_Demi%20Moore> <http://example.com/numSport> "0"; missing: < |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/resource/student_Demi%20Moore> <http://example.com/numSport> "0"; missing: < |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | graph (default) differs (19 vs 19 triples, 6 and 6 apart); extra: <http://example.com/10/Venus;Williams> <http://example.com/id> "10"; missing: <http://example. |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | graph (default) differs (19 vs 19 triples, 6 and 6 apart); extra: <http://example.com/10/Venus;Williams> <http://example.com/id> "10"; missing: <http://example. |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"; missing: <http://example.com/spo |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"; missing: <http://example.com/spo |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"; missing: <http://example.com/spo |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/200 |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/200 |
+| rml-test-cases-sql | RMLTC0012d-MySQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0012d-SQLServer | rml | no error raised |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | graph (default) differs (16 vs 16 triples); extra: _:cb149a844af41e864f12d3fd7648b7ddb8065710f6015600538f4a7292d5f870e83 <http://example.com/base/IOUs#amount> " |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | graph (default) differs (16 vs 16 triples); extra: _:cb149a844af41e864f12d3fd7648b7ddb8065710f6015600538f4a7292d5f870e83 <http://example.com/base/IOUs#amount> " |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0015b-SQLServer | rml | no error raised |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | graph (default) differs (15 vs 15 triples, 3 and 3 apart); extra: <http://example.com/Patient/10> <http://example.com/id> "10"; missing: <http://example.com/Pat |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | graph (default) differs (15 vs 15 triples, 3 and 3 apart); extra: <http://example.com/Patient/10> <http://example.com/id> "10"; missing: <http://example.com/Pat |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example.com/height> "1.65"; missing: <http://example.com/ |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example.com/height> "1.65"; missing: <http://example.com/ |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example.com/birthdate> "1981-10-10"; missing: <http://exa |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example.com/birthdate> "1981-10-10"; missing: <http://exa |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/paid> "0"; missing: <http://example.com/Patie |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/paid> "False"; missing: <http://example.com/P |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,b%27%5Cx89PNG%5Cr% |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,b%2789504E470D0A1A |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/10> <http://example.com/id> "10"; missing: <http://example.com/10> <http://e |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://example.com/id> "10"; missing: <http://example.com/10> <http://e |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | output does not parse: Invalid line (Predicate must be uriref): '<Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"  .' |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | output does not parse: Invalid line (Predicate must be uriref): '<Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"  .' |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | output does not parse: Invalid line (Predicate must be uriref): '<Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"  .' |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | output does not parse: Invalid line (Predicate must be uriref): '<Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"  .' |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | output does not parse: Invalid line (Predicate must be uriref): '<Juan%20Daniel> <http://xmlns.com/foaf/0.1/name> "Juan Daniel"  .' |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | output does not parse: Invalid line (Unrecognised object type): '<path%2F..%2FDanny> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0. |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | output does not parse: Invalid line (Unrecognised object type): '<http%3A%2F%2Fexample.com%2Fcompany%2FAlice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | output does not parse: Invalid line (Unrecognised object type): '<Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person>  .' |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | (Background on this error at: https://sqlalche.me/e/20/f405) |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | output does not parse: Invalid line (Unrecognised object type): '<Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Pe |
 
 </details>
 
-<details><summary>Failures of RMLMapper 8.1.0 (<code>rmlmapper</code>): 196</summary>
+<details><summary>Failures of RMLMapper 8.1.0 (<code>rmlmapper</code>): 205</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-test-cases | RMLTC0002c-CSV | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-XML | rml | no error raised (empty output) |
 | rml-core | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"; missing: <http://example.com/10/Venu |
 | rml-core | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
 | rml-core | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
@@ -886,12 +1168,10 @@ Per track:
 | rml-core | RMLTC0010c-JSON | rml | ERROR be.ugent.rml.cli.Main               .run(442) - JSONPath '$.countries[0]['$['Country Code']']': Property must be separated by comma or Property must be te |
 | rml-core | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"; missing: <http://example.com/spo |
 | rml-core | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/200 |
-| rml-core | RMLTC0019b-JSON | rml | no error raised (empty output) |
 | rml-core | RMLTC0022b-JSON | rml | graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/2> <http://example.com/x> "2"; missing: <http://example.com/2> <http://examp |
 | rml-core | RMLTC0022c-JSON | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> "1"; missing: <http://example.com/1> <http://examp |
 | rml-core | RMLTC0022d-JSON | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> "1"; missing: <http://example.com/1> <http://examp |
 | rml-core | RMLTC0022e-JSON | rml | graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/2> <http://example.com/x> "2"; missing: <http://example.com/2> <http://examp |
-| rml-core | RMLTC0023c-JSON | rml | no error raised |
 | rml-core | RMLTC0024a-JSON | rml | no error raised |
 | rml-core | RMLTC0025a-JSON | rml | graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.com/Student/Bob/Smith> <http://example.com/amount> "30"; missing: <http://exampl |
 | rml-core | RMLTC0025b-JSON | rml | no error raised |
@@ -919,9 +1199,8 @@ Per track:
 | rml-io | RMLSTC0003 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Unrecognised content type: application/n-triples |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
 | rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
-| rml-io | RMLSTC0006a | rml | Exception in thread "main" java.lang.Error: The database source object http://example.com/rules/#D2RQSourceAccess does not include a driver. |
 | rml-io | RMLSTC0007a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
-| rml-io | RMLSTC0007d | rml | ERROR be.ugent.rml.records.RecordsFactory .getRecords(139) - Referenceformulation 0c24058ccfe943c997e27b73e9fd01393 is unsupported! |
+| rml-io | RMLSTC0007d | rml | ERROR be.ugent.rml.records.RecordsFactory .getRecords(139) - Referenceformulation e19e8f6b2a5e42bca93fdfe1bc8391453 is unsupported! |
 | rml-io | RMLSTC0008a | rml | graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0008b | rml | graph (default) differs (12 vs 12 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0010a | rml | no error raised |
@@ -987,12 +1266,12 @@ Per track:
 | rml-cc | RMLTC-CC-0001-Bag | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0001-List | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0001-Seq | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
-| rml-cc | RMLTC-CC-0002-Bag | rml | graph (default) differs (3 vs 15 triples, 3 and 15 apart); extra: <http://example.com/e/a> <http://example.com/ns#with> <http://example.com/c/a>; missing: <http |
-| rml-cc | RMLTC-CC-0002-List | rml | graph (default) differs (3 vs 21 triples); extra: <http://example.com/e/a> <http://example.com/ns#with> <http://example.com/c/a>; missing: _:cb0 <http://www.w3. |
+| rml-cc | RMLTC-CC-0002-Bag | rml | graph (default) differs (3 vs 15 triples, 0 and 12 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0002-List | rml | graph (default) differs (3 vs 21 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "9" |
 | rml-cc | RMLTC-CC-0003-EB | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0003-EL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
-| rml-cc | RMLTC-CC-0003-EL-BN | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/e/a> <http://example.com/ns#with> _:cbf01d5710ad27985d662c4b7c18292d999297da7accca66362ae4b |
-| rml-cc | RMLTC-CC-0003-EL-Named | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/e/a> <http://example.com/ns#with> <http://example.com/c/a>; missing: _:cb0 <http://www.w3.o |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/a> <http://example.com/ns#with> _:cb9bd2fdc0a6b090886200f00fc024934079dabd063af2f037 |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/b> <http://example.com/ns#with> <http://example.com/base/c/b>; missing: _:cb0 <http: |
 | rml-cc | RMLTC-CC-0003-NEB | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0003-NEL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0003-NELb | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
@@ -1006,18 +1285,18 @@ Per track:
 | rml-cc | RMLTC-CC-0005-Car1 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0005-Car2 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0006-IT0 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
-| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (2 vs 14 triples); extra: <http://example.com/e/a> <http://example.com/ns#with> <http://example.com/c/a>; missing: _:cb0 <http://www.w3. |
-| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (2 vs 24 triples); extra: <http://example.com/e/a> <http://example.com/ns#with> <http://example.com/c/a>; missing: _:cb0 <http://www.w3. |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (2 vs 14 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "6" |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (2 vs 24 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "e" |
 | rml-cc | RMLTC-CC-0006-IT3 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
-| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (2 vs 10 triples, 2 and 10 apart); extra: <http://example.com/e/a> <http://example.com/ns#with> <http://example.com/c/a>; missing: <http |
-| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (2 vs 15 triples, 2 and 15 apart); extra: <http://example.com/e/a> <http://example.com/ns#with> <http://example.com/c/a>; missing: <http |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (2 vs 10 triples, 0 and 8 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (2 vs 15 triples, 0 and 13 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
 | rml-cc | RMLTC-CC-0007-NES | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0008-ROMa | rml | ERROR be.ugent.rml.cli.Main               .run(478) - Index 0 out of bounds for length 0 |
 | rml-cc | RMLTC-CC-0008-ROMb | rml | ERROR be.ugent.rml.cli.Main               .run(478) - Index 0 out of bounds for length 0 |
 | rml-cc | RMLTC-CC-0009-DUP-Bag | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0009-DUP-List | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-cc | RMLTC-CC-0010-Lista | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
-| rml-cc | RMLTC-CC-0010-Listb | rml | different named graphs: got ['http://example.com/g/1', 'http://example.com/g/2'], expected ['http://example.com/base/g/1', 'http://example.com/base/g/2'] |
+| rml-cc | RMLTC-CC-0010-Listb | rml | graph http://example.com/base/g/1 differs (1 vs 5 triples); extra: <http://example.com/base/e/a> <http://example.com/ns#with> _:cb0; missing: _:cb0 <http://www. |
 | rml-star | RMLSTARTC001a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-star | RMLSTARTC001b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-star | RMLSTARTC002a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
@@ -1029,7 +1308,7 @@ Per track:
 | rml-star | RMLSTARTC005a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-star | RMLSTARTC005b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-star | RMLSTARTC006a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
-| rml-star | RMLSTARTC006b | rml | graph (default) differs (1 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC006b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-star | RMLSTARTC007a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-star | RMLSTARTC007b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
 | rml-star | RMLSTARTC008a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
@@ -1067,24 +1346,32 @@ Per track:
 | rml-lv | RMLLVTC0010c | rml | Exception in thread "main" java.lang.Error: The Logical Source does not have a source. |
 | rml-lv | RMLLVTC0010d | rml | Exception in thread "main" java.lang.Error: The Logical Source does not have a source. |
 | rml-lv | RMLLVTC0010e | rml | Exception in thread "main" java.lang.Error: The Logical Source does not have a source. |
+| rml-test-cases-sql | RMLTC0002f-MySQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002f-PostgreSQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002f-SQLServer | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: column "name" does not exist |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Unknown column 'NoColumnName' in 'field list' |
+| rml-test-cases-sql | RMLTC0002j-PostgreSQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: column "nocolumnname" does not exist |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Invalid column name 'NoColumnName'. |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_database does not include a driver. |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_database does not include a driver. |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_database does not include a driver. |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for t |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: relation "Country" does not exist |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,5C7838393530344534 |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,383935303445343730 |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://xmlns.com/foaf/0.1/name> "Venus"; missing: <http://example.com/1 |
 
 </details>
 
-<details><summary>Failures of SDM-RDFizer 4.7.5.15.4.1 (<code>sdm-rdfizer</code>): 114</summary>
+<details><summary>Failures of SDM-RDFizer 4.7.5.15.4.1 (<code>sdm-rdfizer</code>): 173</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-test-cases | RMLTC0000-XML | rml | TM: http://example.com/base/TriplesMap1 |
 | rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
 | rml-test-cases | RMLTC0002a-XML | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
-| rml-test-cases | RMLTC0002c-CSV | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0002c-XML | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0004b-CSV | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0004b-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0004b-XML | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0005a-JSON | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0"^^<http://www.w3.org/2001/XMLSche |
-| rml-test-cases | RMLTC0005a-XML | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0"^^<http://www.w3.org/2001/XMLSche |
+| rml-test-cases | RMLTC0005a-JSON | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0E0"^^<http://www.w3.org/2001/XMLSc |
+| rml-test-cases | RMLTC0005a-XML | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0E0"^^<http://www.w3.org/2001/XMLSc |
 | rml-test-cases | RMLTC0007a-CSV | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http:// |
 | rml-test-cases | RMLTC0007a-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http:// |
 | rml-test-cases | RMLTC0007a-XML | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http:// |
@@ -1115,13 +1402,6 @@ Per track:
 | rml-test-cases | RMLTC0011b-XML | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
 | rml-test-cases | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
 | rml-test-cases | RMLTC0012a-XML | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
-| rml-test-cases | RMLTC0012c-CSV | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0012c-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0012d-CSV | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0012d-JSON | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0012d-XML | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0015b-CSV | rml | no error raised (empty output) |
-| rml-test-cases | RMLTC0015b-JSON | rml | no error raised (empty output) |
 | rml-test-cases | RMLTC0019b-CSV | rml | graph (default) differs (3 vs 2 triples, 1 and 0 apart); extra: <http://example.com/base/Carlos> <http://xmlns.com/foaf/0.1/name> "Juan Daniel"; missing: - |
 | rml-test-cases | RMLTC0020a-CSV | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
 | rml-test-cases | RMLTC0020a-JSON | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
@@ -1130,19 +1410,10 @@ Per track:
 | rml-test-cases | RMLTC0020b-JSON | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
 | rml-test-cases | RMLTC0020b-XML | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
 | rml-core | RMLTC0002g-JSON | rml | no error raised |
-| rml-core | RMLTC0004b-JSON | rml | no error raised (empty output) |
-| rml-core | RMLTC0005a-JSON | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0"^^<http://www.w3.org/2001/XMLSche |
-| rml-core | RMLTC0007h-JSON | rml | no error raised (empty output) |
-| rml-core | RMLTC0012d-JSON | rml | no error raised (empty output) |
-| rml-core | RMLTC0015b-JSON | rml | no error raised (empty output) |
+| rml-core | RMLTC0005a-JSON | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/Bob;Smith> <http://example.com/owes> "30.0E0"^^<http://www.w3.org/2001/XMLSc |
 | rml-core | RMLTC0019a-JSON | rml | graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/base/Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"; missing: <http://exa |
-| rml-core | RMLTC0019b-JSON | rml | no error raised (empty output) |
 | rml-core | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.co |
 | rml-core | RMLTC0022c-JSON | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> "1"^^<http://example.com/base/datatype#string>; mi |
-| rml-core | RMLTC0023a-JSON | rml | no error raised (empty output) |
-| rml-core | RMLTC0023d-JSON | rml | no error raised (empty output) |
-| rml-core | RMLTC0024a-JSON | rml | no error raised (empty output) |
-| rml-core | RMLTC0025b-JSON | rml | no error raised (empty output) |
 | rml-core | RMLTC0026b-JSON | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/base/Jones> <http://example.com/amount> "20"^^<http://www.w3.org/2001/XMLSch |
 | rml-core | RMLTC0028a-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://example.org/ns/p> "true"; missing: <https://example.or |
 | rml-core | RMLTC0030b-JSON | rml | TypeError: unhashable type: 'dict' |
@@ -1153,7 +1424,6 @@ Per track:
 | rml-core | RMLTC0031b-JSON | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at @"en".): '<http://example.com/10> <http://www.w3.org/2000/01/rdf-schema#label> "apple |
 | rml-io | RMLSTC0003 | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
-| rml-io | RMLSTC0006a | rml | KeyError: 'dbType' |
 | rml-io | RMLSTC0007c | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLSTC0007d | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLTTC0002k | rml | target dump1.nq: different named graphs: got [], expected ['http://example.org/PeopleGraph'] |
@@ -1164,30 +1434,3039 @@ Per track:
 | rml-fnml | RMLFNMLTC0011-CSV | rml | KeyError: 'str' |
 | rml-fnml | RMLFNMLTC0031-CSV | rml | KeyError: 'str' |
 | rml-fnml | RMLFNMLTC0061-CSV | rml | KeyError: 'str' |
-| rml-fnml | RMLFNMLTC0101-CSV | rml | no error raised (empty output) |
-| rml-fnml | RMLFNMLTC0104-CSV | rml | no error raised (empty output) |
 | rml-fnml | RMLFNMLTC0200 | rml | different named graphs: got [], expected ['None'] |
-| rml-fnml | RMLFNMLTC0201 | rml | no error raised (empty output) |
 | rml-cc | RMLTC-CC-0010-Listb | rml | graph http://example.com/base/g/1 differs (6 vs 5 triples); extra: _:cb785c4127b199e48a1ea02452fda1d4edf0f2fadc42d4fc21be113d7a22555a66 <http://www.w3.org/1999/ |
-| rml-star | RMLSTARTC001b | rml | KeyError: 'c2-2' |
-| rml-star | RMLSTARTC002b | rml | KeyError: 'c2-2' |
-| rml-star | RMLSTARTC003b | rml | KeyError: 'c2-2' |
-| rml-star | RMLSTARTC004b | rml | KeyError: 'c2-2' |
-| rml-star | RMLSTARTC005b | rml | KeyError: 'c2-2' |
-| rml-star | RMLSTARTC006b | rml | The attribute c2-1 is missing. |
-| rml-star | RMLSTARTC007b | rml | KeyError: 'c2-3' |
-| rml-star | RMLSTARTC008b | rml | KeyError: 'c2-5' |
-| rml-star | RMLSTARTC009 | rml | no error raised (empty output) |
-| rml-star | RMLSTARTC010 | rml | no error raised (empty output) |
 | rml-lv | RMLLVTC0002b | rml | KeyError: 'value' |
 | rml-lv | RMLLVTC0002c | rml | KeyError: 'value' |
-| rml-lv | RMLLVTC0005a | rml | no error raised (empty output) |
-| rml-lv | RMLLVTC0005b | rml | no error raised (empty output) |
-| rml-lv | RMLLVTC0005c | rml | no error raised (empty output) |
-| rml-lv | RMLLVTC0008d | rml | no error raised (empty output) |
-| rml-lv | RMLLVTC0009a | rml | no error raised (empty output) |
-| rml-lv | RMLLVTC0009b | rml | no error raised (empty output) |
-| rml-lv | RMLLVTC0009c | rml | no error raised (empty output) |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0002f-MySQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'http://example.com/BadStudent' in 'field list' |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | LINE 1: SELECT "Bad Student" FROM student; |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http:// |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | graph http://example.com/PersonGraph differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syn |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | graph http://example.com/PersonGraph differs (1 vs 2 triples, 1 and 2 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syn |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | graph (default) differs (3 vs 4 triples, 1 and 2 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http:// |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | graph (default) differs (2 vs 4 triples, 1 and 3 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> "10"^^<h |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syn |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | graph http://example.com/PersonGraph differs (2 vs 3 triples, 1 and 2 apart); extra: <http://example.com/Student/10/Venus> <http://www.w3.org/1999/02/22-rdf-syn |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (5 vs 4 triples, 2 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (3 vs 4 triples, 1 and 2 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | graph (default) differs (7 vs 5 triples, 4 and 2 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://www.w3.org/1999/02/22-rdf-syntax-ns#typ |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | graph (default) differs (2 vs 5 triples, 1 and 4 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://www.w3.org/1999/02/22-rdf-syntax-ns#typ |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | TypeError: argument of type 'NoneType' is not iterable |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | TypeError: argument of type 'NoneType' is not iterable |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | TypeError: argument of type 'NoneType' is not iterable |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | TypeError: argument of type 'NoneType' is not iterable |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | mysql.connector.errors.ProgrammingError: 1054 (42S22): Unknown column 'city' in 'field list' |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | LINE 1: SELECT "fname", "lname", "amount", "city" FROM IOUs; |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | HINT:  Perhaps you meant to reference the column "person.dateofbirth". |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | graph (default) differs (15 vs 15 triples, 3 and 3 apart); extra: <http://example.com/Patient/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://exam |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | graph (default) differs (15 vs 15 triples, 3 and 3 apart); extra: <http://example.com/Patient/10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://exam |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | graph (default) differs (9 vs 9 triples, 9 and 9 apart); extra: <http://example.com/Patient10> <http://example.com/height> "1.65"^^<http://www.w3.org/2001/XMLSc |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | graph (default) differs (9 vs 9 triples, 9 and 9 apart); extra: <http://example.com/Patient10> <http://example.com/height> "1.65"^^<http://www.w3.org/2001/XMLSc |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | graph (default) differs (9 vs 9 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example.com/entrancedate> "2009-10-10 T12:12:22"^^<http:/ |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | graph (default) differs (6 vs 6 triples, 6 and 6 apart); extra: <http://example.com/Patient10> <http://example.com/paid> "0"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | harness: Exception: "%20data:image/png;hex,x89PNGrnx1anx00x00x00rIHDRx00x00x00x05x00x00x00x05x08x06x00x00x00x8do&xe5x00x00x00x1cIDATx08xd7cxf9xffxfexbfxc3x7fx06 |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | graph (default) differs (9 vs 6 triples, 9 and 6 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,%3Cmemory%20at%200 |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://xmlns.com/foaf/0.1/name> "Venus"; missing: <http://example.com/1 |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://xmlns.com/foaf/0.1/name> "Venus"; missing: <http://example.com/1 |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | urllib.error.HTTPError: HTTP Error 404: Not Found |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | TypeError: argument of type 'NoneType' is not iterable |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <Bob>.): '<http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#ty |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | pyodbc.ProgrammingError: ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Incorrect syntax near '`'. (102) (SQLExecDirectW)") |
+
+</details>
+
+<details><summary>Failures of burp BURP 0.1.3 (<code>burp</code>): 258</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0001a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0001a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0001a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0001b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0001b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0001b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0002a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0002a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0002a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0002b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0002b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0002b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0003c-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0003c-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0003c-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0004a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0004a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0004a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0005a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0005a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0005a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0006a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0006a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0006a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007c-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007c-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007c-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007d-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007d-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007d-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007e-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007e-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007e-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007f-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007f-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007f-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007g-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007g-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0007g-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008c-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008c-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0008c-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0009a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0009a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0009a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0009b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0009b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0009b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010c-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010c-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0010c-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0011b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0011b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0011b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0012a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0012a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0012a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0012b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0012b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0012b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0013a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0015a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0015a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0015a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0019a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0019a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0019a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0019b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0019b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0019b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0020a-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0020a-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0020a-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-io | RMLTTC0005b | rml | target dump1.nq: written in UTF-8, expected UTF-16 |
+| rml-io | RMLTTC0006b | rml | target dump1.nq.gz does not parse: Not a gzipped file (b'<h') |
+| rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
+| rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz does not parse: file could not be opened successfully: - method gz: ReadError('not a gzip file') - method bz2: ReadError('not a bzip2 fil |
+| rml-io | RMLTTC0006e | rml | target dump1.nq.tar.gz does not parse: file could not be opened successfully: - method gz: ReadError('not a gzip file') - method bz2: ReadError('not a bzip2 fil |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-star | RMLSTARTC001a | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f45553c98bec2afbdcff <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC001b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f45553c98bec2afbdcff <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC002a | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC002b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC003a | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
+| rml-star | RMLSTARTC003b | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
+| rml-star | RMLSTARTC004a | rml | graph (default) differs (3 vs 9 triples); extra: _:cb0 <http://example/r> <http://example/z>; missing: _:cb1cc973480b20c58994c579c93f80da95cf659f23aaba8ad277cd2 |
+| rml-star | RMLSTARTC004b | rml | graph (default) differs (3 vs 9 triples); extra: _:cb0 <http://example/r> <http://example/z>; missing: _:cb1cc973480b20c58994c579c93f80da95cf659f23aaba8ad277cd2 |
+| rml-star | RMLSTARTC005a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC005b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC006a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC006b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC007a | rml | graph (default) differs (3 vs 7 triples); extra: _:cb18b567dea650602e73792e8afe00807046a1dd7674ff5a0745005746041aa2 <http://example/q> _:cbea8374841298de49eaed1 |
+| rml-star | RMLSTARTC007b | rml | graph (default) differs (3 vs 7 triples); extra: _:cb18b567dea650602e73792e8afe00807046a1dd7674ff5a0745005746041aa2 <http://example/q> _:cbea8374841298de49eaed1 |
+| rml-star | RMLSTARTC008a | rml | graph (default) differs (7 vs 19 triples); extra: _:cb24863e3c586b0dd77da9c9ccf734da6a963837767e9d259342056dc916bb73ff <http://example/q1> _:cb6b1efb0f7d626d2c7 |
+| rml-star | RMLSTARTC008b | rml | graph (default) differs (7 vs 19 triples); extra: _:cb24863e3c586b0dd77da9c9ccf734da6a963837767e9d259342056dc916bb73ff <http://example/q1> _:cb6b1efb0f7d626d2c7 |
+| rml-star | RMLSTARTC010 | rml | no error raised |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+
+</details>
+
+<details><summary>Failures of carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e (<code>carml</code>): 173</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
+| rml-test-cases | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007h-CSV | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-XML | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
+| rml-test-cases | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
+| rml-test-cases | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
+| rml-test-cases | RMLTC0015b-CSV | rml | no error raised |
+| rml-test-cases | RMLTC0015b-JSON | rml | no error raised |
+| rml-test-cases | RMLTC0015b-XML | rml | no error raised |
+| rml-core | RMLTC0015b-JSON | rml | no error raised |
+| rml-io | RMLSTC0001b | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0001b/Friends-UTF16.json' as val |
+| rml-io | RMLSTC0002b | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002b/Friends.json.gz' as valid  |
+| rml-io | RMLSTC0002c | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002c/Friends.json.zip' as valid |
+| rml-io | RMLSTC0002d | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002d/Friends.json.tar.xz' as va |
+| rml-io | RMLSTC0002e | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002e/Friends.json.tar.gz' as va |
+| rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-io | RMLTTC0002i | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002j | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002k | rml | target dump2.nq not written |
+| rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
+| rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
+| rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz: different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0006e | rml | target dump1.nq.tar.gz: different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0071-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "5"; missing: <h |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (15 vs 15 triples, 4 and 4 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "5"; missing: <h |
+| rml-star | RMLSTARTC001a | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f45553c98bec2afbdcff <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC001b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f45553c98bec2afbdcff <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC002a | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC002b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC003a | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
+| rml-star | RMLSTARTC003b | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
+| rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:4a62ea948f5349ebab8960d9d129710a10 in: |
+| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:7994bfcd298a430995f92e8028c2e52910 in: |
+| rml-star | RMLSTARTC005a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC005b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:fa1d9654a32e4034b5f356f60bea259910 in: |
+| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:cacd89518b1b42d19239ce8f4112800b10 in: |
+| rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0dc52cbbe6f84eea85baa6e91879667010 in: |
+| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:1709881bc8ca4fdcb08322996c1dda0c11 in: |
+| rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:464d6ad5fa0949eea62ab1d0359368d330 in: |
+| rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:705f0e6adc804c5e83a10fcec7a9658710 in: |
+| rml-star | RMLSTARTC009 | rml | no error raised |
+| rml-star | RMLSTARTC010 | rml | no error raised |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002f-PostgreSQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0015b-PostgreSQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/birthdate> "4300"^^<http://www.w3.org/2001/XM |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,%5BB%402002f168>;  |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://xmlns.com/foaf/0.1/name> "Venus"; missing: <http://example.com/1 |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+
+</details>
+
+<details><summary>Failures of carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e (<code>carml-reactive</code>): 211</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
+| rml-test-cases | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007h-CSV | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-XML | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
+| rml-test-cases | RMLTC0010a-JSON | rml | Caused by: com.jayway.jsonpath.InvalidPathException: Use bracket notion ['my prop'] if your property contains blank characters. position: 2 |
+| rml-test-cases | RMLTC0010b-JSON | rml | Caused by: com.jayway.jsonpath.InvalidPathException: Use bracket notion ['my prop'] if your property contains blank characters. position: 2 |
+| rml-test-cases | RMLTC0010c-JSON | rml | Caused by: com.jayway.jsonpath.InvalidPathException: Use bracket notion ['my prop'] if your property contains blank characters. position: 2 |
+| rml-test-cases | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
+| rml-test-cases | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
+| rml-test-cases | RMLTC0015b-CSV | rml | no error raised |
+| rml-test-cases | RMLTC0015b-JSON | rml | no error raised |
+| rml-test-cases | RMLTC0015b-XML | rml | no error raised |
+| rml-core | RMLTC0015b-JSON | rml | no error raised |
+| rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-io | RMLSTC0006a | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-io | RMLTTC0002i | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002j | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002k | rml | target dump2.nq not written |
+| rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
+| rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
+| rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz: different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0006e | rml | target dump1.nq.tar.gz: different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0071-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "5"; missing: <h |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (15 vs 15 triples, 4 and 4 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "5"; missing: <h |
+| rml-star | RMLSTARTC001a | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f45553c98bec2afbdcff <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC001b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cb42f95ae976eca478d671a8164b88854c38baceb22047f45553c98bec2afbdcff <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC002a | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC002b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
+| rml-star | RMLSTARTC003a | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
+| rml-star | RMLSTARTC003b | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
+| rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:86a10a74d62f40fa8813de57f5f6e6c310 in: |
+| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:efc6791fb72a4ebd8b0fd51588a4836d10 in: |
+| rml-star | RMLSTARTC005a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC005b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
+| rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:10fc681a26144a7fa52a1497c55fd59910 in: |
+| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:7f05f2f3d7484c5084cda533258790a810 in: |
+| rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:bda02c3069ee4eb88237d81435a333fa10 in: |
+| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:12fe9a22c1ed4535ab8d36e4bca2373111 in: |
+| rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:c015bd2e69434da584f8c15bff1c2f1330 in: |
+| rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:7a8557b8b2d54f2b8de893796710602510 in: |
+| rml-star | RMLSTARTC009 | rml | no error raised |
+| rml-star | RMLSTARTC010 | rml | no error raised |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+
+</details>
+
+<details><summary>Failures of flexrml FlexRML 3.1.0 (<code>flexrml</code>): 334</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0002a-CSV | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
+| rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
+| rml-test-cases | RMLTC0002a-XML | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
+| rml-test-cases | RMLTC0007c-CSV | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007c-XML | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007d-CSV | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007d-XML | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007e-CSV | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007e-XML | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007f-CSV | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007f-XML | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0008a-CSV | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases | RMLTC0008a-XML | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases | RMLTC0008b-CSV | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
+| rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
+| rml-test-cases | RMLTC0008b-XML | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
+| rml-test-cases | RMLTC0011b-CSV | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
+| rml-test-cases | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
+| rml-test-cases | RMLTC0011b-XML | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
+| rml-test-cases | RMLTC0012a-CSV | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
+| rml-test-cases | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
+| rml-test-cases | RMLTC0012a-XML | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
+| rml-test-cases | RMLTC0019b-CSV | rml | error (exit code 1):  |
+| rml-test-cases | RMLTC0019b-JSON | rml | error (exit code 1):  |
+| rml-test-cases | RMLTC0019b-XML | rml | error (exit code 1):  |
+| rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1):  |
+| rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1):  |
+| rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1):  |
+| rml-io | RMLSTC0001b | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
+| rml-io | RMLSTC0002b | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
+| rml-io | RMLSTC0002c | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
+| rml-io | RMLSTC0002d | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
+| rml-io | RMLSTC0002e | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
+| rml-io | RMLSTC0003 | rml | error (exit code 1): ence formulation for source '<work>/flexrml/rml/rml-io/RMLSTC0003/Friends.nt': http://www.w3.org/ns/formats/SPARQL_Results_CSV |
+| rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 5 and 7 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0004b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0004c | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0006a | rml | error (exit code 1): Error: No logical source path found. |
+| rml-io | RMLSTC0006b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0007b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0007c | rml | error (exit code 139):  |
+| rml-io | RMLSTC0007d | rml | error (exit code 1): Error: Unsupported reference formulation for source '<work>/flexrml/rml/rml-io/RMLSTC0007d/Friends.xml': b3 |
+| rml-io | RMLSTC0008b | rml | graph (default) differs (12 vs 12 triples, 1 and 1 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "37"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0009a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0010a | rml | no error raised |
+| rml-io | RMLSTC0010b | rml | no error raised |
+| rml-io | RMLSTC0012b | rml | error (exit code 1): Error: Attribute not found: '../@id' |
+| rml-io | RMLSTC0012c | rml | error (exit code 1): Error: Attribute not found: '../../../@id' |
+| rml-io | RMLSTC0012d | rml | error (exit code 1): Error: Attribute not found: '../../@id' |
+| rml-io | RMLSTC0012e | rml | error (exit code 1): Error: Attribute not found: 'skills/skill' |
+| rml-io | RMLTTC0001a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0001b | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
+| rml-io | RMLTTC0001c | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
+| rml-io | RMLTTC0001d | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-io | RMLTTC0002a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002f | rml | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002g | rml | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002h | rml | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002i | rml | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002j | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002k | rml | different named graphs: got ['None', 'http://example.org/PeopleGraph'], expected ['None'] |
+| rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002m | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002n | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002o | rml | different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected [] |
+| rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0007a | rml | different named graphs: got ['None'], expected [] |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
+| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): Error: No logical source found for TriplesMap. |
+| rml-cc | RMLTC-CC-0001-Alt | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0001-Bag | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0001-List | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0001-Seq | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0002-Bag | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0002-List | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0003-EB | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0003-EL | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0003-NEB | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0003-NEL | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0003-NELb | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0004-SM1 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0004-SM2 | rml | error (exit code 1): Error: Function resolution failed. |
+| rml-cc | RMLTC-CC-0004-SM3 | rml | error (exit code 1): Error: Function resolution failed. |
+| rml-cc | RMLTC-CC-0004-SM4 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0004-SM5 | rml | error (exit code 1): Error: Function resolution failed. |
+| rml-cc | RMLTC-CC-0005-App1 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0005-App2 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0005-Car1 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0005-Car2 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0006-IT0 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0006-IT3 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0007-NES | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | error (exit code 139):  |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | error (exit code 139):  |
+| rml-cc | RMLTC-CC-0009-DUP-Bag | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0009-DUP-List | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0010-Lista | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-cc | RMLTC-CC-0010-Listb | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
+| rml-star | RMLSTARTC001a | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC001b | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC002a | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC002b | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC003a | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC003b | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC004a | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC004b | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC005a | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC005b | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC006a | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC006b | rml | error (exit code 139):  |
+| rml-star | RMLSTARTC007a | rml | error (exit code 1):  |
+| rml-star | RMLSTARTC007b | rml | error (exit code 1):  |
+| rml-star | RMLSTARTC008a | rml | error (exit code 1):  |
+| rml-star | RMLSTARTC008b | rml | error (exit code 1):  |
+| rml-star | RMLSTARTC009 | rml | no error raised |
+| rml-star | RMLSTARTC010 | rml | no error raised |
+| rml-lv | RMLLVTC0000a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0000b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0000c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0001a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0001b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0001c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0001d | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0002a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0002b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0002c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0003a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0003b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0003c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0004a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0004b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0004c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0004d | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0006a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0006b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0006c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0006d | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0006e | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0006f | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0007a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0007b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0007c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0010a | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0010b | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0010c | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0010d | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-lv | RMLLVTC0010e | rml | error (exit code 1): Error: No source found for logical source. |
+| rml-test-cases-sql | RMLTC0000-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0000-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0000-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002i-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002i-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002j-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | error (exit code 1): Error: No logical source path found. |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | error (exit code 1): Error: No logical source path found. |
+
+</details>
+
+<details><summary>Failures of mappingweaver MappingWeaver-java 0.3.0 (<code>mappingweaver</code>): 306</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0001b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0001b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0001b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
+| rml-test-cases | RMLTC0002b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0002b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0002b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0003c-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0003c-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0003c-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007g-CSV | rml | different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None'] |
+| rml-test-cases | RMLTC0007g-JSON | rml | different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None'] |
+| rml-test-cases | RMLTC0007g-XML | rml | different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None'] |
+| rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
+| rml-test-cases | RMLTC0009a-CSV | rml | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <ht |
+| rml-test-cases | RMLTC0009a-JSON | rml | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <ht |
+| rml-test-cases | RMLTC0009a-XML | rml | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <ht |
+| rml-test-cases | RMLTC0009b-CSV | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0009b-JSON | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0009b-XML | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0010c-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0010c-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0010c-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0011b-JSON | rml | error (exit code 239): SLF4J: No SLF4J providers were found. SLF4J: Defaulting to no-operation (NOP) logger implementation SLF4J: See https://www.slf4j.org/code |
+| rml-test-cases | RMLTC0012a-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012a-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012a-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0020a-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020a-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020a-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-core | RMLTC0027b-JSON | rml | graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-n |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0030c-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030d-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030e-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030f-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-io | RMLSTC0002b | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0002c | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0002d | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0002e | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0003 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
+| rml-io | RMLSTC0006a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-io | RMLSTC0010a | rml | no error raised |
+| rml-io | RMLSTC0010b | rml | no error raised |
+| rml-io | RMLSTC0012b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012d | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0001a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0001b | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
+| rml-io | RMLTTC0001c | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
+| rml-io | RMLTTC0001d | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-io | RMLTTC0002a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002f | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002g | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002h | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002i | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002j | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002k | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected ['None'] |
+| rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002m | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002n | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002o | rml | different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected [] |
+| rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
+| rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0007a | rml | different named graphs: got ['None'], expected [] |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-fnml | RMLFNMLTC0032-CSV | rml | graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/Serena> <http://xmlns.com/foaf/0.1/name> "Serena"; missing: - |
+| rml-fnml | RMLFNMLTC0200 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-Alt | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-Bag | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-List | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-Seq | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0002-Bag | rml | graph (default) differs (3 vs 15 triples, 0 and 12 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0002-List | rml | graph (default) differs (3 vs 21 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "9" |
+| rml-cc | RMLTC-CC-0003-EB | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-EL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a .): '<http://example.com/base/e/a> <http://example.com/ns#with> _:c/a .' |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/b> <http://example.com/ns#with> <http://example.com/base/c/b>; missing: _:cb0 <http: |
+| rml-cc | RMLTC-CC-0003-NEB | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-NEL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-NELb | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM1 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM2 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM3 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM4 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM5 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-App1 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-App2 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-Car1 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-Car2 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0006-IT0 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (2 vs 14 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "6" |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (2 vs 24 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "e" |
+| rml-cc | RMLTC-CC-0006-IT3 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (2 vs 10 triples, 0 and 8 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (2 vs 15 triples, 0 and 13 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0007-NES | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | graph (default) differs (3 vs 13 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da3 |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | graph (default) differs (3 vs 9 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da32 |
+| rml-cc | RMLTC-CC-0009-DUP-Bag | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0009-DUP-List | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0010-Lista | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0010-Listb | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a <http://example.com/base/g/1> .): '<http://example.com/base/e/a> <http://example.c |
+| rml-star | RMLSTARTC001a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC001b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC002a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC002b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC003a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC003b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC004a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC004b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC005a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC005b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC006a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC006b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC007a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC007b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC008a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC008b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-lv | RMLLVTC0006a | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0006b | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0006c | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0006d | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0006e | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0006f | rml | graph (default) differs (3 vs 5 triples, 1 and 3 apart); extra: <http://example.org/person/1> <http://example.org/hasBirthYear> "2005"^^<http://www.w3.org/2001/ |
+| rml-lv | RMLLVTC0007a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0007b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0007c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0009b | rml | no error raised |
+| rml-lv | RMLLVTC0010a | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0010b | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0010c | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0010d | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-lv | RMLLVTC0010e | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+
+</details>
+
+<details><summary>Failures of mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 (<code>mappingweaver-rmlviewer</code>): 291</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0001b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0001b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0001b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
+| rml-test-cases | RMLTC0002b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0002b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0002b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0003c-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0003c-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0003c-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
+| rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
+| rml-test-cases | RMLTC0007g-CSV | rml | different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None'] |
+| rml-test-cases | RMLTC0007g-JSON | rml | different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None'] |
+| rml-test-cases | RMLTC0007g-XML | rml | different named graphs: got ['http://www.w3.org/ns/r2rml#defaultGraph'], expected ['None'] |
+| rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
+| rml-test-cases | RMLTC0009a-CSV | rml | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <ht |
+| rml-test-cases | RMLTC0009a-JSON | rml | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <ht |
+| rml-test-cases | RMLTC0009a-XML | rml | graph (default) differs (3 vs 4 triples, 0 and 1 apart); extra: -; missing: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <ht |
+| rml-test-cases | RMLTC0009b-CSV | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0009b-JSON | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0009b-XML | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0010c-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0010c-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0010c-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#Literal")), iri_class: Iri(IriRe |
+| rml-test-cases | RMLTC0011b-JSON | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-test-cases | RMLTC0012a-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012a-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012a-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0012b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#BlankNode")), iri_class: Iri(Iri |
+| rml-test-cases | RMLTC0020a-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020a-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020a-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-test-cases | RMLTC0020b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
+| rml-core | RMLTC0027b-JSON | rml | graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-n |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0030c-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030d-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030e-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030f-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-io | RMLSTC0002b | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0002c | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0002d | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0002e | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-io | RMLSTC0003 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
+| rml-io | RMLSTC0006a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-io | RMLSTC0010a | rml | no error raised |
+| rml-io | RMLSTC0010b | rml | no error raised |
+| rml-io | RMLSTC0012b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012d | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0001a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0001b | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
+| rml-io | RMLTTC0001c | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"; missing: - |
+| rml-io | RMLTTC0001d | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-io | RMLTTC0002a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002f | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002g | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002h | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002i | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0002j | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002k | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected ['None'] |
+| rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002m | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002n | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002o | rml | different named graphs: got ['http://example.org/PeopleGraph1', 'http://example.org/PeopleGraph2'], expected [] |
+| rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
+| rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
+| rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0007a | rml | different named graphs: got ['None'], expected [] |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
+| rml-fnml | RMLFNMLTC0032-CSV | rml | graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/Serena> <http://xmlns.com/foaf/0.1/name> "Serena"; missing: - |
+| rml-fnml | RMLFNMLTC0200 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-Alt | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-Bag | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-List | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0001-Seq | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0002-Bag | rml | graph (default) differs (3 vs 15 triples, 0 and 12 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0002-List | rml | graph (default) differs (3 vs 21 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "9" |
+| rml-cc | RMLTC-CC-0003-EB | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-EL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a .): '<http://example.com/base/e/a> <http://example.com/ns#with> _:c/a .' |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/b> <http://example.com/ns#with> <http://example.com/base/c/b>; missing: _:cb0 <http: |
+| rml-cc | RMLTC-CC-0003-NEB | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-NEL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0003-NELb | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM1 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM2 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM3 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM4 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0004-SM5 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-App1 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-App2 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-Car1 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0005-Car2 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0006-IT0 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (2 vs 14 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "6" |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (2 vs 24 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "e" |
+| rml-cc | RMLTC-CC-0006-IT3 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (2 vs 10 triples, 0 and 8 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (2 vs 15 triples, 0 and 13 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0007-NES | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | graph (default) differs (3 vs 13 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da3 |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | graph (default) differs (3 vs 9 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da32 |
+| rml-cc | RMLTC-CC-0009-DUP-Bag | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0009-DUP-List | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0010-Lista | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-cc | RMLTC-CC-0010-Listb | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at /a <http://example.com/base/g/1> .): '<http://example.com/base/e/a> <http://example.c |
+| rml-star | RMLSTARTC001a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC001b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC002a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC002b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC003a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC003b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC004a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC004b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC005a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC005b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC006a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC006b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC007a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC007b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC008a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-star | RMLSTARTC008b | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | Exception in thread "main" java.lang.RuntimeException: org.json.JSONException: JSONObject["tableName"] not found. |
+
+</details>
+
+<details><summary>Failures of rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 (<code>rmlmapper-rmlviewer</code>): 194</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-core | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"; missing: <http://example.com/10/Venu |
+| rml-core | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-core | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-core | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-core | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-core | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-core | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"; missing: <http:// |
+| rml-core | RMLTC0010a-JSON | rml | ERROR be.ugent.rml.cli.Main               .run(442) - JSONPath '$.countries[0]['$['Country Code']']': Property must be separated by comma or Property must be te |
+| rml-core | RMLTC0010b-JSON | rml | ERROR be.ugent.rml.cli.Main               .run(442) - JSONPath '$.countries[0]['$['Country Code']']': Property must be separated by comma or Property must be te |
+| rml-core | RMLTC0010c-JSON | rml | ERROR be.ugent.rml.cli.Main               .run(442) - JSONPath '$.countries[0]['$['Country Code']']': Property must be separated by comma or Property must be te |
+| rml-core | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"; missing: <http://example.com/spo |
+| rml-core | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/200 |
+| rml-core | RMLTC0022b-JSON | rml | graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/2> <http://example.com/x> "2"; missing: <http://example.com/2> <http://examp |
+| rml-core | RMLTC0022c-JSON | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> "1"; missing: <http://example.com/1> <http://examp |
+| rml-core | RMLTC0022d-JSON | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> "1"; missing: <http://example.com/1> <http://examp |
+| rml-core | RMLTC0022e-JSON | rml | graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/2> <http://example.com/x> "2"; missing: <http://example.com/2> <http://examp |
+| rml-core | RMLTC0024a-JSON | rml | no error raised |
+| rml-core | RMLTC0025a-JSON | rml | graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.com/Student/Bob/Smith> <http://example.com/amount> "30"; missing: <http://exampl |
+| rml-core | RMLTC0025b-JSON | rml | no error raised |
+| rml-core | RMLTC0025c-JSON | rml | graph (default) differs (6 vs 6 triples, 6 and 6 apart); extra: <http://example.com/Student/Bob> <http://example.com/amount> "30"; missing: <http://example.com/ |
+| rml-core | RMLTC0026a-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Bob> <http://example.com/amount> "30"; missing: <http://example.com/Bob> <ht |
+| rml-core | RMLTC0026b-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Jones> <http://example.com/amount> "20"; missing: <http://example.com/Jones> |
+| rml-core | RMLTC0026c-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Bob> <http://example.com/amount> "30"; missing: <http://example.com/Bob> <ht |
+| rml-core | RMLTC0026d-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example2.com/Bob> <http://example.com/amount> "30"; missing: <http://example2.com/Bob> < |
+| rml-core | RMLTC0027b-JSON | rml | graph (default) differs (3 vs 3 triples, 2 and 2 apart); extra: <http://example.com/Person/Bob%2FCharles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <htt |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0029a-JSON | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
+| rml-core | RMLTC0030a-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-core | RMLTC0030b-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-core | RMLTC0030c-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-core | RMLTC0030d-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-core | RMLTC0030e-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-core | RMLTC0030f-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-io | RMLSTC0001a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0001b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0002a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0002b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped |
+| rml-io | RMLSTC0002c | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped |
+| rml-io | RMLSTC0002d | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped |
+| rml-io | RMLSTC0002e | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Parser is stopped |
+| rml-io | RMLSTC0003 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Unrecognised content type: application/n-triples |
+| rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
+| rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
+| rml-io | RMLSTC0007a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0007d | rml | ERROR be.ugent.rml.records.RecordsFactory .getRecords(139) - Referenceformulation 8372f3157b3044ba84930ad10348cbea3 is unsupported! |
+| rml-io | RMLSTC0008a | rml | graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0008b | rml | graph (default) differs (12 vs 12 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0010a | rml | no error raised |
+| rml-io | RMLSTC0010b | rml | no error raised |
+| rml-io | RMLTTC0000 | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLTTC0001a | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0001b | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> <ht |
+| rml-io | RMLTTC0001c | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> <ht |
+| rml-io | RMLTTC0001d | rml | target dump1.nq: graph http://example.org/PeopleGraph differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> " |
+| rml-io | RMLTTC0001e | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> <ht |
+| rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: - |
+| rml-io | RMLTTC0002a | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0002b | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0002c | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0002d | rml | target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002e | rml | target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002f | rml | target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002g | rml | target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002h | rml | target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002i | rml | target dump1.nq: graph http://example.org/PeopleGraph differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33 |
+| rml-io | RMLTTC0002j | rml | target dump1.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002k | rml | target dump1.nq: graph http://example.org/PeopleGraph differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33 |
+| rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002m | rml | target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002n | rml | target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0002o | rml | target dump1.nq: graph http://example.org/PeopleGraph1 differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age>  |
+| rml-io | RMLTTC0002p | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> <ht |
+| rml-io | RMLTTC0002q | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: - |
+| rml-io | RMLTTC0002r | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0003a | rml | target dump2.nq: graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://e |
+| rml-io | RMLTTC0004a | rml | target dump1.jsonld: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <ht |
+| rml-io | RMLTTC0004b | rml | ERROR be.ugent.rml.cli.Main               .run(478) - Serialization format http://www.w3.org/ns/formats/N3 not implemented! |
+| rml-io | RMLTTC0004c | rml | target dump1.nt: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0004d | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0004e | rml | ERROR be.ugent.rml.cli.Main               .run(478) - Serialization format http://www.w3.org/ns/formats/RDF_JSON not implemented! |
+| rml-io | RMLTTC0004f | rml | ERROR be.ugent.rml.cli.Main               .run(478) - Serialization format http://www.w3.org/ns/formats/RDF_XML not implemented! |
+| rml-io | RMLTTC0004g | rml | target dump1.ttl: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http: |
+| rml-io | RMLTTC0005a | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0005b | rml | target dump1.nq: written in UTF-8, expected UTF-16 |
+| rml-io | RMLTTC0006a | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-io | RMLTTC0006b | rml | target dump1.nq.gz does not parse: Not a gzipped file (b'<h') |
+| rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
+| rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz does not parse: file could not be opened successfully: - method gz: ReadError('not a gzip file') - method bz2: ReadError('not a bzip2 fil |
+| rml-io | RMLTTC0006e | rml | target dump1.nq.tar.gz does not parse: file could not be opened successfully: - method gz: ReadError('not a gzip file') - method bz2: ReadError('not a bzip2 fil |
+| rml-io | RMLTTC0007a | rml | target dump1.nq: graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http:/ |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0008-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0032-CSV | rml | graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/Serena> <http://xmlns.com/foaf/0.1/name> "Serena"; missing: - |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | ERROR be.ugent.rml.Executor               .lambda$generatePredicateObjectsForSubjects$0(456) - Could not generate graph term for record be.ugent.idlab.knows.dat |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Venus> <http://xmlns.com/foaf/0.1/name> "Venus"; missing: <http://example.co |
+| rml-fnml | RMLFNMLTC0200 | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
+| rml-cc | RMLTC-CC-0001-Alt | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0001-Bag | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0001-List | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0001-Seq | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0002-Bag | rml | graph (default) differs (3 vs 15 triples, 0 and 12 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0002-List | rml | graph (default) differs (3 vs 21 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "9" |
+| rml-cc | RMLTC-CC-0003-EB | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0003-EL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/a> <http://example.com/ns#with> _:cb9bd2fdc0a6b090886200f00fc024934079dabd063af2f037 |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e/b> <http://example.com/ns#with> <http://example.com/base/c/b>; missing: _:cb0 <http: |
+| rml-cc | RMLTC-CC-0003-NEB | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0003-NEL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0003-NELb | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0004-SM1 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0004-SM2 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0004-SM3 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0004-SM4 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0004-SM5 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0005-App1 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0005-App2 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0005-Car1 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0005-Car2 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0006-IT0 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (2 vs 14 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "6" |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (2 vs 24 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "e" |
+| rml-cc | RMLTC-CC-0006-IT3 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (2 vs 10 triples, 0 and 8 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (2 vs 15 triples, 0 and 13 apart); extra: -; missing: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" |
+| rml-cc | RMLTC-CC-0007-NES | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | ERROR be.ugent.rml.cli.Main               .run(478) - Index 0 out of bounds for length 0 |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | ERROR be.ugent.rml.cli.Main               .run(478) - Index 0 out of bounds for length 0 |
+| rml-cc | RMLTC-CC-0009-DUP-Bag | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0009-DUP-List | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0010-Lista | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-cc | RMLTC-CC-0010-Listb | rml | graph http://example.com/base/g/2 differs (1 vs 3 triples); extra: -; missing: _:cb0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "2" |
+| rml-star | RMLSTARTC001a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC001b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC002a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC002b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC003a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC003b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC004a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC004b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC005a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC005b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC006a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC006b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC007a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC007b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC008a | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC008b | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Cannot invoke "be.ugent.rml.functions.SingleRecordFunctionExecutor.execute(be.ugent.idlab.knows.dataio.rec |
+| rml-star | RMLSTARTC009 | rml | no error raised |
+| rml-star | RMLSTARTC010 | rml | no error raised |
+| rml-lv | RMLLVTC0002b | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> <http://example.org/hasWeight> "2500"; missing: <h |
+| rml-lv | RMLLVTC0002c | rml | graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> <http://example.org/hasWeight> "2500"; missing: <h |
+| rml-lv | RMLLVTC0003a | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://example.org/hasSequenceNumber> "0"; missing: <http://e |
+| rml-lv | RMLLVTC0004a | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://example.org/hasSequenceNumber> "0"; missing: <http://e |
+| rml-lv | RMLLVTC0004b | rml | graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> <http://example.org/hasSequenceNumber> "1"; missin |
+| rml-lv | RMLLVTC0004c | rml | graph (default) differs (3 vs 3 triples, 3 and 3 apart); extra: <http://example.org/person/alice/item/shield> <http://example.org/hasSequenceNumber> "1"; missin |
+| rml-lv | RMLLVTC0004d | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://example.org/hasBirthYear> "1995"; missing: <http://exa |
+| rml-lv | RMLLVTC0006a | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice> <http://example.org/hasBirthYear> "1995"; missing: <http://exa |
+| rml-lv | RMLLVTC0006b | rml | graph (default) differs (5 vs 5 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://example.org/hasBirthYear> "1995"; missing: <http://exa |
+| rml-lv | RMLLVTC0006c | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/123> <http://example.org/hasBirthYear> "1995"; missing: <http://examp |
+| rml-lv | RMLLVTC0006d | rml | graph (default) differs (5 vs 5 triples, 2 and 2 apart); extra: <http://example.org/person/123> <http://example.org/hasBirthYear> "1995"; missing: <http://examp |
+| rml-lv | RMLLVTC0006e | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.org/person/123> <http://example.org/hasBirthYear> "1995"; missing: <http://examp |
+| rml-lv | RMLLVTC0006f | rml | graph (default) differs (5 vs 5 triples, 2 and 2 apart); extra: <http://example.org/person/0> <http://example.org/hasBirthYear> "1995"; missing: <http://example |
+| rml-lv | RMLLVTC0007a | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/item_0_0> <http://example.org/hasWeight> "1500"; missing: <http://example.or |
+| rml-lv | RMLLVTC0007b | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/item_0_0> <http://example.org/hasWeight> "1500"; missing: <http://example.or |
+| rml-lv | RMLLVTC0007c | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/item_0_0> <http://example.org/hasWeight> "1500"; missing: <http://example.or |
+| rml-lv | RMLLVTC0010a | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice> <http://example.org/hasBirthYear> "1995"; missing: <http://exa |
+| rml-lv | RMLLVTC0010b | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.org/person/alice> <http://example.org/hasBirthYear> "1995"; missing: <http://exa |
+| rml-lv | RMLLVTC0010c | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.org/person/alice%20smith> <http://example.org/hasBirthYear> "1995"; missing: <ht |
+| rml-lv | RMLLVTC0010d | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.org/person/alice%20smith> <http://example.org/hasBirthYear> "1995"; missing: <ht |
+| rml-test-cases-sql | RMLTC0002f-MySQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002f-PostgreSQL | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002f-SQLServer | rml | no error raised |
+| rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: column "name" does not exist |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Unknown column 'NoColumnName' in 'field list' |
+| rml-test-cases-sql | RMLTC0002j-PostgreSQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: column "nocolumnname" does not exist |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Invalid column name 'NoColumnName'. |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_database does not include a driver. |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_database does not include a driver. |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | Exception in thread "main" java.lang.Error: The database source object http://example.com/base/TriplesMap2_database does not include a driver. |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for t |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | ERROR be.ugent.rml.cli.Main               .run(442) - ERROR: relation "Country" does not exist |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,5C7838393530344534 |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,383935303445343730 |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://xmlns.com/foaf/0.1/name> "Venus"; missing: <http://example.com/1 |
+
+</details>
+
+<details><summary>Failures of rmlstreamer RMLStreamer 2.5.0 (<code>rmlstreamer</code>): 380</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0009b-CSV | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0009b-JSON | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-test-cases | RMLTC0009b-XML | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-core | RMLTC0001a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0001b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0002a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0002b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0003c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0004a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0005a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0006a-JSON | rml | different named graphs: got [], expected ['http://example.com/graph/student'] |
+| rml-core | RMLTC0007a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0007b-JSON | rml | different named graphs: got [], expected ['http://example.com/PersonGraph'] |
+| rml-core | RMLTC0007c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0007d-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0007e-JSON | rml | different named graphs: got [], expected ['http://example.com/PersonGraph'] |
+| rml-core | RMLTC0007f-JSON | rml | different named graphs: got [], expected ['http://example.com/PersonGraph'] |
+| rml-core | RMLTC0007g-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0008a-JSON | rml | different named graphs: got [], expected ['http://example.com/graph/Student/10/Venus%20Williams'] |
+| rml-core | RMLTC0008b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0008c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0009a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0009b-JSON | rml | different named graphs: got [], expected ['http://example.com/graph/practise', 'http://example.com/graph/sports', 'http://example.com/graph/students'] |
+| rml-core | RMLTC0010a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0010b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0010c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0011b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0012a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0012b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0012e-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0013a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0015a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0019a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0020a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0021a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0022a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0022b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0022c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0022d-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0022e-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0023f-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0025a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0025c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0026a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0026b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0026c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0026d-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0027a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0027b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0027c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0028a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0028b-JSON | rml | different named graphs: got [], expected ['None', 'graph:1'] |
+| rml-core | RMLTC0028c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0029a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0030a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0030b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0030c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0030d-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0030e-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0030f-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0031a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0031b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0031c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0001a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0001b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0002a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0002b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0002c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0002d | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0002e | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0003 | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0004a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0004b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0004c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0006a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0006b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0007a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0007b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0007c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0007d | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0008a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0008b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0009a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0011a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0011b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0011c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0011d | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0011e | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012a | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012d | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0012e | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0000 | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0001a | rml | target dump1.nq not written |
+| rml-io | RMLTTC0001b | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0001c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0001d | rml | target dump1.nq not written |
+| rml-io | RMLTTC0001e | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0001f | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0002a | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002b | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002c | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002d | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002e | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002f | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002g | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002h | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002i | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002j | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002k | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0002l | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002m | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002n | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002o | rml | target dump1.nq not written |
+| rml-io | RMLTTC0002p | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0002q | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLTTC0002r | rml | target dump1.nq not written |
+| rml-io | RMLTTC0003a | rml | target dump1.nq not written |
+| rml-io | RMLTTC0004a | rml | target dump1.jsonld not written |
+| rml-io | RMLTTC0004b | rml | target dump1.n3 not written |
+| rml-io | RMLTTC0004c | rml | target dump1.nt not written |
+| rml-io | RMLTTC0004d | rml | target dump1.nq not written |
+| rml-io | RMLTTC0004e | rml | target dump1.rdfjson not written |
+| rml-io | RMLTTC0004f | rml | target dump1.rdfxml not written |
+| rml-io | RMLTTC0004g | rml | target dump1.ttl not written |
+| rml-io | RMLTTC0005a | rml | target dump1.nq not written |
+| rml-io | RMLTTC0005b | rml | target dump1.nq not written |
+| rml-io | RMLTTC0006a | rml | target dump1.nq not written |
+| rml-io | RMLTTC0006b | rml | target dump1.nq.gz not written |
+| rml-io | RMLTTC0006c | rml | target dump1.nq.zip not written |
+| rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz not written |
+| rml-io | RMLTTC0006e | rml | target dump1.nq.tar.gz not written |
+| rml-io | RMLTTC0007a | rml | target dump1.nq not written |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0032-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | different named graphs: got [], expected ['HTTP://EXAMPLE.COM/VENUS'] |
+| rml-fnml | RMLFNMLTC0071-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | different named graphs: got [], expected ['None'] |
+| rml-fnml | RMLFNMLTC0200 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-Alt | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-Bag | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-List | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-Seq | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0002-Bag | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0002-List | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-EB | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-EL | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-NEB | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-NEL | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-NELb | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM1 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM2 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM3 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM4 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM5 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-App1 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-App2 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-Car1 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-Car2 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT0 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT3 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0007-NES | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0009-DUP-Bag | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0009-DUP-List | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0010-Lista | rml | different named graphs: got [], expected ['http://example.com/base/g/1', 'http://example.com/base/g/2'] |
+| rml-cc | RMLTC-CC-0010-Listb | rml | different named graphs: got [], expected ['http://example.com/base/g/1', 'http://example.com/base/g/2'] |
+| rml-star | RMLSTARTC001a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC001b | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC002a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC002b | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC003a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC003b | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC004a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC004b | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC005a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC005b | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC006a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC006b | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC007a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC007b | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC008a | rml | different named graphs: got [], expected ['None'] |
+| rml-star | RMLSTARTC008b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0000a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0000b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0000c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0001a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0001b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0001c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0001d | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0002a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0002b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0002c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0003a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0003b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0003c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0004a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0004b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0004c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0004d | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0006a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0006b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0006c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0006d | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0006e | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0006f | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0007a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0007b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0007c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0010a | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0010b | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0010c | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0010d | rml | different named graphs: got [], expected ['None'] |
+| rml-lv | RMLLVTC0010e | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0000-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0000-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002i-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002i-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002j-PostgreSQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | different named graphs: got [], expected ['http://example.com/graph/student'] |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | different named graphs: got [], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | different named graphs: got [], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | different named graphs: got [], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | different named graphs: got [], expected ['http://example.com/graph/Student/10/Venus%20Williams'] |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | Exception in thread "main" java.util.NoSuchElementException: None.get |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | Exception in thread "main" java.util.NoSuchElementException: None.get |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | Exception in thread "main" java.util.NoSuchElementException: None.get |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | timeout (120s) |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | different named graphs: got [], expected ['None'] |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | timeout (120s) |
+
+</details>
+
+<details><summary>Failures of rocketrml RocketRML 3.0.0 (<code>rocketrml</code>): 405</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0004b-CSV | rml | no error raised |
+| rml-test-cases | RMLTC0004b-JSON | rml | no error raised |
+| rml-test-cases | RMLTC0004b-XML | rml | no error raised |
+| rml-test-cases | RMLTC0006a-CSV | rml | different named graphs: got ['None'], expected ['http://example.com/graph/student'] |
+| rml-test-cases | RMLTC0006a-JSON | rml | different named graphs: got ['None'], expected ['http://example.com/graph/student'] |
+| rml-test-cases | RMLTC0006a-XML | rml | different named graphs: got ['None'], expected ['http://example.com/graph/student'] |
+| rml-test-cases | RMLTC0007b-CSV | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007b-JSON | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007b-XML | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007c-CSV | rml | ERROR: TypeError: Cannot read properties of undefined (reading 'predicateObjectMap') |
+| rml-test-cases | RMLTC0007c-JSON | rml | ERROR: TypeError: Cannot read properties of undefined (reading 'predicateObjectMap') |
+| rml-test-cases | RMLTC0007c-XML | rml | ERROR: TypeError: Cannot read properties of undefined (reading 'predicateObjectMap') |
+| rml-test-cases | RMLTC0007e-CSV | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007e-JSON | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007e-XML | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007f-CSV | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007f-JSON | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0007f-XML | rml | different named graphs: got ['None'], expected ['http://example.com/PersonGraph'] |
+| rml-test-cases | RMLTC0008a-CSV | rml | different named graphs: got ['None'], expected ['http://example.com/graph/Student/10/Venus%20Williams'] |
+| rml-test-cases | RMLTC0008a-JSON | rml | different named graphs: got ['None'], expected ['http://example.com/graph/Student/10/Venus%20Williams'] |
+| rml-test-cases | RMLTC0008a-XML | rml | different named graphs: got ['None'], expected ['http://example.com/graph/Student/10/Venus%20Williams'] |
+| rml-test-cases | RMLTC0009b-CSV | rml | different named graphs: got ['None'], expected ['http://example.com/graph/practise', 'http://example.com/graph/sports', 'http://example.com/graph/students'] |
+| rml-test-cases | RMLTC0009b-JSON | rml | different named graphs: got ['None'], expected ['http://example.com/graph/practise', 'http://example.com/graph/sports', 'http://example.com/graph/students'] |
+| rml-test-cases | RMLTC0009b-XML | rml | different named graphs: got ['None'], expected ['http://example.com/graph/practise', 'http://example.com/graph/sports', 'http://example.com/graph/students'] |
+| rml-core | RMLTC0000-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0001a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0001b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0002a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0002b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0003c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0004a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0005a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0006a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0007a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0007b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0007c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0007d-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0007e-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0007f-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0007g-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0008a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0008b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0008c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0009a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0009b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0010a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0010b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0010c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0011b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0012a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0012b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0012e-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0013a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0015a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0019a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0020a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0021a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0022a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0022b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0022c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0022d-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0022e-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0023f-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0025a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0025c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0026a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0026b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0026c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0026d-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0027a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0027b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0027c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0028a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0028b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0028c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0029a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0030a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0030b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0030c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0030d-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0030e-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0030f-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0031a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0031b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0031c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0001a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0001b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0002a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0002b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0002c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0002d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0002e | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0003 | rml | ERROR: Error: Error during processing logicalsource: SPARQL_Results_CSV not supported! |
+| rml-io | RMLSTC0004a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0004b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0004c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0006a | rml | ERROR: Error: Error during processing logicalsource: SQL2008Table not supported! |
+| rml-io | RMLSTC0006b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0007a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0007b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0007c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0007d | rml | ERROR: replacePrefixIfExists(): Error during processing string: Prefix _ is not defined |
+| rml-io | RMLSTC0008a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0008b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0009a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0011a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0011b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0011c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0011d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0011e | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0012a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0012b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0012c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0012d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0012e | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0000 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0001a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0001b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0001c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0001d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0001e | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0001f | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002e | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002f | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002g | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002h | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002i | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002j | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002k | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002l | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002m | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002n | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002o | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002p | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002q | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0002r | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0003a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0004a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0004b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0004c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0004d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0004e | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0004f | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0004g | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0005a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0005b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0006a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0006b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0006c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0006d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0006e | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0007a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0008-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0032-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0071-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-fnml | RMLFNMLTC0200 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-Alt | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0001-Bag | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0001-List | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0001-Seq | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0002-Bag | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0002-List | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0003-EB | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0003-EL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0003-NEB | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0003-NEL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0003-NELb | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0004-SM1 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0004-SM2 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0004-SM3 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0004-SM4 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0004-SM5 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0005-App1 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0005-App2 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0005-Car1 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0005-Car2 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0006-IT0 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0006-IT3 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0007-NES | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0009-DUP-Bag | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0009-DUP-List | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0010-Lista | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-cc | RMLTC-CC-0010-Listb | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC001a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC001b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC002a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC002b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC003a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC003b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC004a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC004b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC005a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC005b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC006a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC006b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC007a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC007b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC008a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-star | RMLSTARTC008b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-lv | RMLLVTC0000a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0000b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0000c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0001a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0001b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0001c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0001d | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0002a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0002b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0002c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0003a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0003b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0003c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0004a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0004b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0004c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0004d | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0006a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0006b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0006c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0006d | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0006e | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0006f | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0007a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0007b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0007c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0010a | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0010b | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0010c | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0010d | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-lv | RMLLVTC0010e | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0000-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0000-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0000-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0002i-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002i-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002j-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0003c-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0004a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0005a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0005b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0006a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007c-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007d-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007e-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007f-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008c-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0009a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012e-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016d-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0020a-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | ERROR: TypeError: Cannot read properties of undefined (reading '@id') |
+
+</details>
+
+<details><summary>Failures of typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) (<code>typhon</code>): 304</summary>
+
+| suite | case | mode | reason |
+|---|---|---|---|
+| rml-test-cases | RMLTC0000-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0000-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0000-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0001a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0001a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0001a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0001b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0001b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0001b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0002a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0002a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0002a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0002b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0002b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0002b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0003c-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0003c-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0003c-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0004a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0004a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0004a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0005a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0005a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0005a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0006a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0006a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0006a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007c-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007c-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007c-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007d-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007d-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007d-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007e-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007e-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007e-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007f-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007f-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007f-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007g-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007g-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007g-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007h-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007h-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0007h-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008c-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008c-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0008c-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0009a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0009a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0009a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0009b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0009b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0009b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010c-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010c-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0010c-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0011b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0011b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0011b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0012a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0012a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0012a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0012b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0012b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0012b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0013a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0015a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0015a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0015a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0019a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0019a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0019a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0019b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0019b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0019b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0020a-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0020a-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0020a-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0020b-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0020b-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-test-cases | RMLTC0020b-XML | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-core | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"; missing: <http://example.com/10/Venu |
+| rml-core | RMLTC0002g-JSON | rml | no error raised |
+| rml-core | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-core | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing: <http://example.com |
+| rml-core | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-core | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"; missing |
+| rml-core | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
+| rml-core | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"; missing: <http:// |
+| rml-core | RMLTC0009b-JSON | rml | different named graphs: got ['http://example.com/graph/sports', 'http://example.com/graph/students'], expected ['http://example.com/graph/practise', 'http://exa |
+| rml-core | RMLTC0010a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0010b-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0010c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"; missing: <http://example.com/spo |
+| rml-core | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/200 |
+| rml-core | RMLTC0012e-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-core | RMLTC0019a-JSON | rml | graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/base/Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"; missing: <http://exa |
+| rml-core | RMLTC0019b-JSON | rml | no error raised |
+| rml-core | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.co |
+| rml-core | RMLTC0022c-JSON | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> "1"^^<http://example.com/base/datatype#string>; mi |
+| rml-core | RMLTC0023b-JSON | rml | no error raised |
+| rml-core | RMLTC0023f-JSON | rml | timeout (120s) |
+| rml-core | RMLTC0024a-JSON | rml | no error raised |
+| rml-core | RMLTC0025a-JSON | rml | graph (default) differs (1 vs 3 triples, 1 and 3 apart); extra: <http://example.com/Student/Bob/Smith> <http://example.com/amount> "[30,40,50]"; missing: <http: |
+| rml-core | RMLTC0025b-JSON | rml | no error raised |
+| rml-core | RMLTC0025c-JSON | rml | graph (default) differs (1 vs 6 triples, 1 and 6 apart); extra: <http://example.com/Student/%5B%22Bob%22%2C%22Smith%22%5D> <http://example.com/amount> "[30,40,5 |
+| rml-core | RMLTC0026a-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Jones> <http://example.com/amount> "20"; missing: <http://example.com/Bob> < |
+| rml-core | RMLTC0026b-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.com/amount> "30"; missing: <http://example.com/Jon |
+| rml-core | RMLTC0026c-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.com/amount> "30"; missing: <http://example.com/Bob |
+| rml-core | RMLTC0026d-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.com/amount> "30"; missing: <http://example2.com/Bo |
+| rml-core | RMLTC0027a-JSON | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
+| rml-core | RMLTC0027b-JSON | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0028a-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://example.org/ns/p> "true"; missing: <https://example.or |
+| rml-core | RMLTC0028b-JSON | rml | different named graphs: got ['graph:1'], expected ['None', 'graph:1'] |
+| rml-core | RMLTC0028c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://example.org/ns/p> "train"; missing: <https://example.o |
+| rml-core | RMLTC0029a-JSON | rml | timeout (120s) |
+| rml-core | RMLTC0030a-JSON | rml | graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://exampl |
+| rml-core | RMLTC0030b-JSON | rml | graph (default) differs (12 vs 9 triples, 3 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://exampl |
+| rml-core | RMLTC0030c-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030d-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030e-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0030f-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-io | RMLSTC0001a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0001b | rml | timeout (120s) |
+| rml-io | RMLSTC0002a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0002b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0002c | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0002d | rml | Exception in thread "main" org.apache.velocity.exception.VelocityException: Reference $compressionMap[$source.compression] evaluated to null when attempting to  |
+| rml-io | RMLSTC0002e | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0003 | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
+| rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
+| rml-io | RMLSTC0006b | rml | Exception in thread "main" org.apache.velocity.exception.MethodInvocationException: Variable $dir has not been set at router.vm[line 107, column 21] |
+| rml-io | RMLSTC0007a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0007c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0007d | rml | Exception in thread "main" org.apache.velocity.exception.VelocityException: Reference $inputMap[$source.ref_form] evaluated to null when attempting to render at |
+| rml-io | RMLSTC0008a | rml | graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0008b | rml | graph (default) differs (12 vs 12 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0010b | rml | no error raised |
+| rml-io | RMLSTC0011b | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at Engineering","Marketing"]" .): '  <http://example.org/TechCorp> <http://example.com/d |
+| rml-io | RMLSTC0011c | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at Bob Smith","Eve Davis","Sarah Lee"]" .): '  <http://example.org/TechCorp> <http://exa |
+| rml-io | RMLSTC0011e | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at Python","JavaScript","AWS"]" .): '  <http://example.org/Bob%20Smith> <http://example. |
+| rml-io | RMLSTC0012b | rml | graph (default) differs (2 vs 4 triples, 2 and 4 apart); extra: <http://example.org/25> <http://example.com/department> "Engineering Marketing"; missing: <http: |
+| rml-io | RMLSTC0012c | rml | graph (default) differs (4 vs 6 triples, 2 and 4 apart); extra: <http://example.org/25> <http://example.com/employee> "Bob Smith Eve Davis"; missing: <http://ex |
+| rml-io | RMLSTC0012e | rml | graph (default) differs (6 vs 18 triples, 6 and 18 apart); extra: <http://example.org/Bob%20Smith> <http://example.com/skill> "Python JavaScript AWS"; missing:  |
+| rml-io | RMLTTC0000 | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLTTC0001a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0001b | rml | graph (default) differs (10 vs 5 triples, 10 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLTTC0001c | rml | graph (default) differs (10 vs 5 triples, 10 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLTTC0001d | rml | different named graphs: got ['http://example.org/PeopleGraph'], expected [] |
+| rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 10 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-io | RMLTTC0002a | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
+| rml-io | RMLTTC0002b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002f | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002h | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002i | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002j | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002k | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
+| rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002m | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002n | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0002o | rml | different named graphs: got ['http://example.org/PeopleGraph1'], expected [] |
+| rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 15 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
+| rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006b | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006c | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006d | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0006e | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0007a | rml | different named graphs: got ['None'], expected [] |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0008-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0032-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0071-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-fnml | RMLFNMLTC0200 | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
+| rml-cc | RMLTC-CC-0001-Alt | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-Bag | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-List | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0001-Seq | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0002-Bag | rml | graph (default) differs (3 vs 15 triples, 3 and 15 apart); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: <http://example.c |
+| rml-cc | RMLTC-CC-0002-List | rml | graph (default) differs (3 vs 21 triples); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: _:cb0 <http://www.w3.org/1999/02/ |
+| rml-cc | RMLTC-CC-0003-EB | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-EL | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: _:cb0 <http://www.w3.org/1999/02/2 |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | graph (default) differs (2 vs 8 triples); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: _:cb0 <http://www.w3.org/1999/02/2 |
+| rml-cc | RMLTC-CC-0003-NEB | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-NEL | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0003-NELb | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM1 | rml | timeout (120s) |
+| rml-cc | RMLTC-CC-0004-SM2 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM3 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0004-SM4 | rml | timeout (120s) |
+| rml-cc | RMLTC-CC-0004-SM5 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-App1 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-App2 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-Car1 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0005-Car2 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT0 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (2 vs 14 triples); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: _:cb0 <http://www.w3.org/1999/02/ |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (2 vs 24 triples); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: _:cb0 <http://www.w3.org/1999/02/ |
+| rml-cc | RMLTC-CC-0006-IT3 | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (2 vs 10 triples, 2 and 10 apart); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: <http://example.c |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | graph (default) differs (2 vs 15 triples, 2 and 15 apart); extra: <http://example.com/base/e%2Fa> <http://example.com/ns#with> "c/a"; missing: <http://example.c |
+| rml-cc | RMLTC-CC-0007-NES | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0008-ROMa | rml | graph (default) differs (3 vs 13 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> "10"; missing: _:cb1394c84de |
+| rml-cc | RMLTC-CC-0008-ROMb | rml | graph (default) differs (3 vs 9 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> "10"; missing: _:cb0 <http:// |
+| rml-cc | RMLTC-CC-0009-DUP-Bag | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0009-DUP-List | rml | different named graphs: got [], expected ['None'] |
+| rml-cc | RMLTC-CC-0010-Lista | rml | different named graphs: got [], expected ['http://example.com/base/g/1', 'http://example.com/base/g/2'] |
+| rml-cc | RMLTC-CC-0010-Listb | rml | different named graphs: got ['None'], expected ['http://example.com/base/g/1', 'http://example.com/base/g/2'] |
+| rml-star | RMLSTARTC001a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC001b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC002a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC002b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC003a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC003b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC004a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC004b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC005a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC005b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC006a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC006b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC007a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC007b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC008a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-star | RMLSTARTC008b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0000a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0000b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0000c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0001a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0001b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0001c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0001d | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0002a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0002b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0002c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0003a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0003b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0003c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0004a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0004b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0004c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0004d | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0006a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0006b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0006c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0006d | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0006e | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0006f | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0007a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0007b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0007c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0010a | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0010b | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0010c | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0010d | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-lv | RMLLVTC0010e | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
 
 </details>
 
@@ -1197,7 +4476,7 @@ Per track:
 
 **Provisional timings.** Measured on FAYOL-LEFRANCOI (Intel(R) Xeon(R) W-11955M CPU @ 2.60GHz, 16 CPUs, 62.0 GB RAM, Ubuntu 24.04.5 LTS; openjdk version "21.0.13.1" 2026-11-17; Python 3.12.3) on 2026-11-22T14:59:02, while other jobs were running (load average 2.66/2.72/2.58 before, 1.09/1.24/1.28 after): to be re-measured on a quiet machine.
 
-Cold processes, best of the runs (wall time, start-up included) and the peak resident memory of that run; distinct triples of the output. ✓: the output is the reference output (Morph-KGC) at the smallest scale; =: same number of distinct triples as the reference at a larger scale; ✗: it differs (see the notes). Java engines: same JDK, same maximum heap.
+Cold processes, best of the runs (wall time, start-up included) and the peak resident memory of that run; distinct triples of the output. ✓: the output is the reference output (Morph-KGC) at the smallest scale; =: same number of distinct triples as the reference at a larger scale; ✗: it differs (see the notes). Java engines: same JDK, same maximum heap. An engine that translates the mapping into a query first (SPARQL-Generate and pysparql-generate translated, RPT): run + translation = total, the translation outside the run's limits; engines are compared on the total.
 
 ### flat-csv
 
@@ -1205,7 +4484,7 @@ Cold processes, best of the runs (wall time, start-up included) and the peak res
 |---|---|---|---|
 | sg-java | release-2.2 ba2384ccd9 | 3.877s · 1273.4 MB · 800000 = | 24.669s · 1292.1 MB · 8000000 = |
 | sg-java-nostream | release-2.2 ba2384ccd9 | 3.889s · 1221.8 MB · 800000 = | 26.744s · 5964.3 MB · 8000000 = |
-| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate c5bdc39 | 9.429s · 2901.1 MB · 800000 ✓ | 80.891s · 15439.9 MB · 8000000 |
+| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate c5bdc39 | 9.429s + 1.30s = 10.73s · 2901.1 MB · 800000 ✓ | 80.891s + 1.17s = 82.06s · 15439.9 MB · 8000000 |
 | pysparql-generate | pysparql-generate 7da3b45 | 0.511s · 109.7 MB · 800000 = | 1.163s · 376.0 MB · 8000000 = |
 | morph-kgc | 2.10.0 | 2.421s · 174.3 MB · 800000 (ref.) | 12.957s · 891.4 MB · 8000000 |
 | rmlmapper | 8.1.0 | 6.28s · 2544.7 MB · 800000 ✓ | 46.734s · 10986.8 MB · 8000000 |
@@ -1218,14 +4497,20 @@ Cold processes, best of the runs (wall time, start-up included) and the peak res
 | engine | version | scale 1 | scale 10 | scale 100 | scale 1000 |
 |---|---|---|---|---|---|
 | sg-java | 2.4.1 (release) | 1.797s · 719.8 MB · 395953 ✓ | 8.521s · 3225.8 MB · 3959530 = | 90.888s · 12765.1 MB · 39595300 | error |
-| sg-java-translated | 2.4.1 (release) + rml2sparql-generate cdf292a | 2.803s · 748.6 MB · 395953 ✓ | 16.828s · 2081.8 MB · 3959530 = | 187.543s · 6743.7 MB · 39595300 = | not viable (> 10 min) |
+| sg-java-translated | 2.4.1 (release) + rml2sparql-generate cdf292a | 2.803s + 1.93s = 4.73s · 748.6 MB · 395953 ✓ | 16.828s + 1.89s = 18.72s · 2081.8 MB · 3959530 = | 187.543s + 1.91s = 189.45s · 6743.7 MB · 39595300 = | not viable (> 10 min) |
 | pysparql-generate | pysparql-generate 17c9eb2da7 | 0.657s · 181.4 MB · 395953 ✓ | 1.606s · 493.2 MB · 3959530 = | 11.788s · 2685.0 MB · 39595300 = | not viable (> 16 GB) |
-| pysparql-generate-translated | pysparql-generate 17c9eb2da7 + rml2sparql-generate cdf292a | 1.254s · 271.7 MB · 395953 ✓ | 4.438s · 942.5 MB · 3959530 = | 38.786s · 5622.3 MB · 39595300 = | not viable (> 16 GB) |
+| pysparql-generate-translated | pysparql-generate 17c9eb2da7 + rml2sparql-generate cdf292a | 1.254s + 1.90s = 3.15s · 271.7 MB · 395953 ✓ | 4.438s + 1.88s = 6.32s · 942.5 MB · 3959530 = | 38.786s + 1.87s = 40.66s · 5622.3 MB · 39595300 = | not viable (> 16 GB) |
 | morph-kgc | 2.10.0 | 3.743s · 172.1 MB · 395953 (ref.) | 8.718s · 688.0 MB · 3959530 | not viable (> 10 min) | not viable (> 10 min) |
 | rmlmapper | 8.1.0 | not viable (> 10 min) | not viable (> 10 min) | not viable (> 10 min) | not viable (> 10 min) |
 | sdm-rdfizer | 4.7.5.15.4.1 | wrong-output | 44.545s · 930.3 MB · 3959530 = | 453.103s · 8544.9 MB · 39595300 = | not viable (> 16 GB) |
 | rpt | 2.0.0-rc7 | 7.235s · 860.1 MB · 395953 ✓ | 42.452s · 1074.3 MB · 3959530 = | 395.116s · 3016.4 MB · 39595300 = | not viable (> 10 min) |
 | sparql-anything | 1.3.0 | 13.523s · 1892.8 MB · 395953 ✓ | not viable (> 10 min) | not viable (> 10 min) | not viable (> 10 min) |
+| carml | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 159.343s · 3824.1 MB · 395953 ✓ (by value) | not viable (> 16 GB) |  |  |
+| carml-reactive | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 161.19s · 2051.4 MB · 395953 ✓ (by value) | not viable (> 10 min) |  |  |
+| carml-dedup | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 4.964s · 2487.7 MB · 395953 ✓ (by value) | 23.127s · 7420.7 MB · 3959530 ✓ (by value) |  |  |
+| carml-reactive-dedup | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 160.227s · 3358.2 MB · 395953 ✓ (by value) | not viable (> 10 min) |  |  |
+| mappingweaver | 0.3.0 | not viable (> 10 min) | not viable (> 10 min) |  |  |
+| typhon | 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | wrong-output | wrong-output |  |  |
 
 - sg-java, scale 1000: 42:18,690 main ERROR fr.mines_stetienne.ci.sparql_generate.cli.SPARQLExtCli:183 - Out of memory: give the JVM more memory (-Xmx), or write the output as it is generated (--stream) and read large docum
 - sg-java-translated, scale 1000: translation 1.94s (untimed)
@@ -1240,12 +4525,17 @@ Cold processes, best of the runs (wall time, start-up included) and the peak res
 - rpt, scale 1000: 18:05:31 main [INFO] [o.a.s.c.m.SparqlIntegrateCmdImpls:1235] - Processing ./results/tmp/perf/gtfs/1000/rpt/queries.rq:1276:1
 - sparql-anything, scale 100: not run: DNF at a smaller scale
 - sparql-anything, scale 1000: not run: DNF at a smaller scale
+- carml, scale 10: killed at the memory cap (16G)
+- mappingweaver, scale 1: SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+- mappingweaver, scale 10: not run: DNF at a smaller scale
+- typhon, scale 1: ... 1 more fingerprint differs: 395953 triples, 395953 for morph-kgc
+- typhon, scale 10: fingerprint differs: 3959530 triples, 3959530 for morph-kgc
 
 ### kgcw-duplicates-50
 
 | engine | version | scale 1 |
 |---|---|---|
-| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate fdcf72c | 51.847s · 6046.9 MB · 1000020 = |
+| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate fdcf72c | 51.847s + 1.36s = 53.21s · 6046.9 MB · 1000020 = |
 | morph-kgc | 2.10.0 | 4.206s · 169.5 MB · 1000020 (ref.) |
 | sdm-rdfizer | 4.7.5.15.4.1 | 17.02s · 486.3 MB · 1000020 = |
 | rpt | 2.0.0-rc7 | 29.026s · 1813.2 MB · 1000020 = |
@@ -1254,7 +4544,7 @@ Cold processes, best of the runs (wall time, start-up included) and the peak res
 
 | engine | version | scale 1 |
 |---|---|---|
-| sg-java-translated | 2.2.3 (release) + rml2sparql-generate bf5ddcc | 175.198s · 10184.6 MB · 20000000 = |
+| sg-java-translated | 2.2.3 (release) + rml2sparql-generate bf5ddcc | 175.198s + 1.04s = 176.24s · 10184.6 MB · 20000000 = |
 | morph-kgc | 2.10.0 | 43.769s · 721.4 MB · 20000000 (ref.) |
 | sdm-rdfizer | 4.7.5.15.4.1 | 153.115s · 6669.6 MB · 20000000 = |
 | rpt | 2.0.0-rc7 | 139.314s · 1681.2 MB · 20000000 = |
@@ -1265,7 +4555,7 @@ Cold processes, best of the runs (wall time, start-up included) and the peak res
 |---|---|---|---|---|
 | sg-java | release-2.2 ba2384ccd9 | 0.927s · 237.9 MB · 13000 ✓ | 2.26s · 604.7 MB · 130000 = | 8.852s · 3454.3 MB · 1300000 = |
 | sg-java-nostream | release-2.2 ba2384ccd9 | 0.859s · 232.6 MB · 13000 ✓ | 2.124s · 625.4 MB · 130000 = | 8.77s · 3634.0 MB · 1300000 = |
-| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate c5bdc39 | 1.631s · 357.1 MB · 13000 ✓ | 4.304s · 1315.6 MB · 130000 ✓ | 31.053s · 5654.7 MB · 1300000 |
+| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate c5bdc39 | 1.631s + 1.62s = 3.25s · 357.1 MB · 13000 ✓ | 4.304s + 1.75s = 6.05s · 1315.6 MB · 130000 ✓ | 31.053s + 1.06s = 32.11s · 5654.7 MB · 1300000 |
 | pysparql-generate | pysparql-generate eb5aa94049 | 0.22s · 81.0 MB · 13000 = | 0.339s · 137.6 MB · 130000 = | 1.227s · 626.3 MB · 1300000 = |
 | morph-kgc | 2.10.0 | 1.201s · 169.5 MB · 13000 (ref.) | 1.528s · 169.5 MB · 130000 | 7.665s · 463.9 MB · 1300000 |
 | sparql-anything | 1.3.0 | 0.966s · 299.9 MB · 13000 ✓ | 2.913s · 664.3 MB · 130000 = | 9.478s · 4280.0 MB · 1300000 = |
@@ -1282,7 +4572,7 @@ Cold processes, best of the runs (wall time, start-up included) and the peak res
 |---|---|---|---|
 | sg-java | release-2.2 ba2384ccd9 | 8.615s · 3391.1 MB · 130000 ✓ | 56.581s · 7319.1 MB · 1300000 = |
 | sg-java-nostream | release-2.2 ba2384ccd9 | 8.607s · 3785.0 MB · 130000 ✓ | 55.384s · 8891.0 MB · 1300000 = |
-| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate c5bdc39 | 13.128s · 2428.5 MB · 130000 ✓ | 133.202s · 7932.5 MB · 1300000 |
+| sg-java-translated | release-2.2 ba2384ccd9 + rml2sparql-generate c5bdc39 | 13.128s + 2.24s = 15.37s · 2428.5 MB · 130000 ✓ | 133.202s + 1.08s = 134.28s · 7932.5 MB · 1300000 |
 | pysparql-generate | pysparql-generate 7da3b45 | 3.13s · 241.6 MB · 130000 ✓ | 26.46s · 887.3 MB · 1300000 = |
 | morph-kgc | 2.10.0 | 2.555s · 211.5 MB · 130000 (ref.) | 19.443s · 1276.3 MB · 1300000 |
 | rmlmapper | 8.1.0 | 3.367s · 1293.6 MB · 130000 ✓ | 14.012s · 7952.2 MB · 1300000 |
@@ -1291,6 +4581,22 @@ Cold processes, best of the runs (wall time, start-up included) and the peak res
 | sparql-anything | 1.3.0 | 3.804s · 2469.8 MB · 130000 ✓ | 26.177s · 11786.3 MB · 1300000 |
 
 - sdm-rdfizer, scale 10: vs morph-kgc: graph (default) differs (130000 vs 130000 triples); extra: <http://example.org/person/0> <http://example.org/ns#zip> "18289"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: <http://example.org/person/
+
+### gtfs-inverted
+
+| engine | version | scale 1 | scale 10 |
+|---|---|---|---|
+| carml | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 6.704s · 2483.4 MB · 395953 ✓ (by value) | 37.776s · 5933.7 MB · 3959530 ✓ (by value) |
+| carml-reactive | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 8.985s · 1451.3 MB · 395953 ✓ (by value) | 68.876s · 2316.9 MB · 3959530 ✓ (by value) |
+| carml-dedup | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 4.892s · 1983.3 MB · 395953 ✓ (by value) | 23.704s · 7390.6 MB · 3959530 ✓ (by value) |
+| carml-reactive-dedup | 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 6.803s · 2155.4 MB · 395953 ✓ (by value) | 45.816s · 4987.4 MB · 3959530 ✓ (by value) |
+| mappingweaver | 0.3.0 | not viable (> 10 min) | not viable (> 10 min) |
+| typhon | 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | wrong-output | wrong-output |
+
+- mappingweaver, scale 1: SLF4J: See https://www.slf4j.org/codes.html#noProviders for further details.
+- mappingweaver, scale 10: not run: DNF at a smaller scale
+- typhon, scale 1: fingerprint differs: 395953 triples, 395953 for morph-kgc
+- typhon, scale 10: fingerprint differs: 3959530 triples, 3959530 for morph-kgc
 
 ## Positioning — semantics drift under slicing
 

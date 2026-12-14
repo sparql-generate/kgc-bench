@@ -1,0 +1,18 @@
+# The unit tests of the harness (tests/): the judge, the canonical forms, the engine classes,
+# the campaign options, on every push and pull request. The conformance and performance
+# campaigns themselves need the engines, the suites and a systemd user session: they run
+# by hand (REPRODUCE.md), and their raw results are committed in results/.
+name: Test
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[test]"
+      - run: python -m pytest -q tests
