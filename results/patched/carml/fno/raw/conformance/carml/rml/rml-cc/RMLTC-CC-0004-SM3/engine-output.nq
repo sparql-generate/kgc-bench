@@ -1,0 +1,6 @@
+_:024f08113257a3c45b0a890ccd79faadc2d <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "1" .
+_:024f08113257a3c45b0a890ccd79faadc2d <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:124f08113257a3c45b0a890ccd79faadc2d0 .
+_:124f08113257a3c45b0a890ccd79faadc2d0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "2" .
+_:124f08113257a3c45b0a890ccd79faadc2d0 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:224f08113257a3c45b0a890ccd79faadc2d01 .
+_:224f08113257a3c45b0a890ccd79faadc2d01 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "3" .
+_:224f08113257a3c45b0a890ccd79faadc2d01 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .

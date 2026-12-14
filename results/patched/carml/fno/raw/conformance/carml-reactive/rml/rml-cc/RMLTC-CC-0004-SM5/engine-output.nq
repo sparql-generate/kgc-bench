@@ -1,0 +1,4 @@
+_:0246768cfb933b94014a866f5f060a1ecf4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag> .
+_:0246768cfb933b94014a866f5f060a1ecf4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" .
+_:0246768cfb933b94014a866f5f060a1ecf4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#_2> "2" .
+_:0246768cfb933b94014a866f5f060a1ecf4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#_3> "3" .

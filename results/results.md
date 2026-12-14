@@ -12,17 +12,17 @@ PASS / FAIL / N/A per suite (all tracks):
 |---|---|---|---|---|---|---|---|---|---|
 | SPARQL-Generate 2.6.4 (release) | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
 | SPARQL-Generate 2.6.4 (release) | translated | 117 / 0 / 0 | 76 / 0 / 0 | 72 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
-| pysparql-generate 53e856329b | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
-| pysparql-generate 53e856329b | translated | 117 / 0 / 0 | 76 / 0 / 0 | 72 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
+| pysparql-generate ab9731b8b9 | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
+| pysparql-generate ab9731b8b9 | translated | 117 / 0 / 0 | 76 / 0 / 0 | 72 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
 | sg-java-2.1.0 | hand | 71 / 28 / 18 | 61 / 0 / 15 |  |  |  |  |  |  |
 | sg-java-2.1.0 | translated | 62 / 37 / 18 | 60 / 9 / 7 |  |  |  |  |  |  |
-| RPT 2.0.0-rc7 | rml | 91 / 26 / 0 | 16 / 60 / 0 | 5 / 68 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| RPT 2.0.0-rc8 | rml | 91 / 26 / 0 | 16 / 60 / 0 | 5 / 68 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
 | Morph-KGC 2.10.0 | rml | 97 / 20 / 0 | 16 / 60 / 0 | 2 / 71 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 88 / 92 / 0 |
 | RMLMapper 8.1.0 | rml | 117 / 0 / 0 | 43 / 33 / 0 | 16 / 57 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 165 / 15 / 0 |
 | SDM-RDFizer 4.7.5.15.4.1 | rml | 76 / 41 / 0 | 63 / 13 / 0 | 65 / 8 / 0 | 17 / 5 / 0 | 34 / 1 / 0 | 18 / 0 / 0 | 39 / 2 / 0 | 77 / 103 / 0 |
 | burp BURP 0.1.3 | rml | 24 / 93 / 0 | 76 / 0 / 0 | 68 / 5 / 0 | 17 / 5 / 0 | 35 / 0 / 0 | 1 / 17 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
-| carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | rml | 102 / 15 / 0 | 75 / 1 / 0 | 55 / 18 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 78 / 102 / 0 |
-| carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | rml | 99 / 18 / 0 | 75 / 1 / 0 | 59 / 14 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 39 / 141 / 0 |
+| carml CARML 1.5.0 | rml | 96 / 21 / 0 | 76 / 0 / 0 | 60 / 13 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 71 / 109 / 0 |
+| carml-reactive CARML-reactive 1.5.0 | rml | 93 / 24 / 0 | 76 / 0 / 0 | 59 / 14 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 39 / 141 / 0 |
 | flexrml FlexRML 3.1.0 | rml | 84 / 33 / 0 | 76 / 0 / 0 | 11 / 62 / 0 | 17 / 5 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
 | mappingweaver MappingWeaver-java 0.3.0 | rml | 76 / 41 / 0 | 70 / 6 / 0 | 21 / 52 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 26 / 15 / 0 | 42 / 138 / 0 |
 | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | rml | 76 / 41 / 0 | 70 / 6 / 0 | 21 / 52 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
@@ -38,15 +38,15 @@ Per track:
 | rml-test-cases | CSV | hand | SPARQL-Generate 2.6.4 (release) | 33 | 0 | 6 | 0 |
 | rml-test-cases | JSON | hand | SPARQL-Generate 2.6.4 (release) | 34 | 0 | 6 | 0 |
 | rml-test-cases | XML | hand | SPARQL-Generate 2.6.4 (release) | 32 | 0 | 6 | 0 |
-| rml-test-cases | CSV | hand | pysparql-generate 53e856329b | 33 | 0 | 6 | 0 |
-| rml-test-cases | JSON | hand | pysparql-generate 53e856329b | 34 | 0 | 6 | 0 |
-| rml-test-cases | XML | hand | pysparql-generate 53e856329b | 32 | 0 | 6 | 0 |
+| rml-test-cases | CSV | hand | pysparql-generate ab9731b8b9 | 33 | 0 | 6 | 0 |
+| rml-test-cases | JSON | hand | pysparql-generate ab9731b8b9 | 34 | 0 | 6 | 0 |
+| rml-test-cases | XML | hand | pysparql-generate ab9731b8b9 | 32 | 0 | 6 | 0 |
 | rml-test-cases | CSV | hand | sg-java-2.1.0 | 33 | 0 | 6 | 0 |
 | rml-test-cases | JSON | hand | sg-java-2.1.0 | 34 | 0 | 6 | 0 |
 | rml-test-cases | XML | hand | sg-java-2.1.0 | 4 | 28 | 6 | 0 |
-| rml-test-cases | CSV | rml | RPT 2.0.0-rc7 | 33 | 6 | 0 | 0 |
-| rml-test-cases | JSON | rml | RPT 2.0.0-rc7 | 25 | 15 | 0 | 0 |
-| rml-test-cases | XML | rml | RPT 2.0.0-rc7 | 33 | 5 | 0 | 0 |
+| rml-test-cases | CSV | rml | RPT 2.0.0-rc8 | 33 | 6 | 0 | 0 |
+| rml-test-cases | JSON | rml | RPT 2.0.0-rc8 | 25 | 15 | 0 | 0 |
+| rml-test-cases | XML | rml | RPT 2.0.0-rc8 | 33 | 5 | 0 | 0 |
 | rml-test-cases | CSV | rml | Morph-KGC 2.10.0 | 32 | 7 | 0 | 0 |
 | rml-test-cases | JSON | rml | Morph-KGC 2.10.0 | 33 | 7 | 0 | 0 |
 | rml-test-cases | XML | rml | Morph-KGC 2.10.0 | 32 | 6 | 0 | 0 |
@@ -56,77 +56,77 @@ Per track:
 | rml-test-cases | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 28 | 11 | 0 | 0 |
 | rml-test-cases | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 26 | 14 | 0 | 0 |
 | rml-test-cases | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 22 | 16 | 0 | 0 |
-| rml-test-cases | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 38 | 1 | 0 | 0 |
-| rml-test-cases | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 2 | 0 | 0 |
-| rml-test-cases | CSV | rml | burp BURP 0.1.3 | 8 | 31 | 0 | 0 |
-| rml-test-cases | CSV | rml | rocketrml RocketRML 3.0.0 | 31 | 8 | 0 | 0 |
+| rml-test-cases | CSV | rml | flexrml FlexRML 3.1.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 39 | 0 | 0 | 0 |
 | rml-test-cases | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 28 | 11 | 0 | 0 |
 | rml-test-cases | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 33 | 0 | 0 |
-| rml-test-cases | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 39 | 0 | 0 | 0 |
-| rml-test-cases | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 2 | 0 | 0 |
+| rml-test-cases | CSV | rml | rocketrml RocketRML 3.0.0 | 31 | 8 | 0 | 0 |
 | rml-test-cases | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 28 | 11 | 0 | 0 |
-| rml-test-cases | CSV | rml | flexrml FlexRML 3.1.0 | 28 | 11 | 0 | 0 |
-| rml-test-cases | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 29 | 11 | 0 | 0 |
-| rml-test-cases | JSON | rml | burp BURP 0.1.3 | 8 | 32 | 0 | 0 |
+| rml-test-cases | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 38 | 1 | 0 | 0 |
+| rml-test-cases | CSV | rml | burp BURP 0.1.3 | 8 | 31 | 0 | 0 |
+| rml-test-cases | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 35 | 4 | 0 | 0 |
+| rml-test-cases | CSV | rml | carml CARML 1.5.0 | 35 | 4 | 0 | 0 |
+| rml-test-cases | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 39 | 1 | 0 | 0 |
 | rml-test-cases | JSON | rml | rocketrml RocketRML 3.0.0 | 32 | 8 | 0 | 0 |
+| rml-test-cases | JSON | rml | burp BURP 0.1.3 | 8 | 32 | 0 | 0 |
+| rml-test-cases | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 24 | 16 | 0 | 0 |
+| rml-test-cases | JSON | rml | carml CARML 1.5.0 | 27 | 13 | 0 | 0 |
+| rml-test-cases | JSON | rml | flexrml FlexRML 3.1.0 | 29 | 11 | 0 | 0 |
+| rml-test-cases | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 40 | 0 | 0 | 0 |
 | rml-test-cases | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 21 | 19 | 0 | 0 |
 | rml-test-cases | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 34 | 0 | 0 |
-| rml-test-cases | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 40 | 0 | 0 | 0 |
-| rml-test-cases | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 26 | 14 | 0 | 0 |
-| rml-test-cases | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 21 | 19 | 0 | 0 |
-| rml-test-cases | JSON | rml | flexrml FlexRML 3.1.0 | 29 | 11 | 0 | 0 |
-| rml-test-cases | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 39 | 1 | 0 | 0 |
 | rml-test-cases | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 38 | 0 | 0 | 0 |
-| rml-test-cases | XML | rml | rocketrml RocketRML 3.0.0 | 30 | 8 | 0 | 0 |
-| rml-test-cases | XML | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 36 | 2 | 0 | 0 |
-| rml-test-cases | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 27 | 11 | 0 | 0 |
-| rml-test-cases | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 32 | 0 | 0 |
-| rml-test-cases | XML | rml | flexrml FlexRML 3.1.0 | 27 | 11 | 0 | 0 |
-| rml-test-cases | XML | rml | burp BURP 0.1.3 | 8 | 30 | 0 | 0 |
-| rml-test-cases | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 37 | 1 | 0 | 0 |
 | rml-test-cases | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 27 | 11 | 0 | 0 |
-| rml-test-cases | XML | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 36 | 2 | 0 | 0 |
+| rml-test-cases | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 32 | 0 | 0 |
+| rml-test-cases | XML | rml | rocketrml RocketRML 3.0.0 | 30 | 8 | 0 | 0 |
+| rml-test-cases | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 37 | 1 | 0 | 0 |
+| rml-test-cases | XML | rml | burp BURP 0.1.3 | 8 | 30 | 0 | 0 |
+| rml-test-cases | XML | rml | carml-reactive CARML-reactive 1.5.0 | 34 | 4 | 0 | 0 |
+| rml-test-cases | XML | rml | carml CARML 1.5.0 | 34 | 4 | 0 | 0 |
+| rml-test-cases | XML | rml | flexrml FlexRML 3.1.0 | 27 | 11 | 0 | 0 |
 | rml-test-cases | CSV | translated | SPARQL-Generate 2.6.4 (release) | 39 | 0 | 0 | 0 |
 | rml-test-cases | JSON | translated | SPARQL-Generate 2.6.4 (release) | 40 | 0 | 0 | 0 |
 | rml-test-cases | XML | translated | SPARQL-Generate 2.6.4 (release) | 38 | 0 | 0 | 0 |
-| rml-test-cases | CSV | translated | pysparql-generate 53e856329b | 39 | 0 | 0 | 0 |
-| rml-test-cases | JSON | translated | pysparql-generate 53e856329b | 40 | 0 | 0 | 0 |
-| rml-test-cases | XML | translated | pysparql-generate 53e856329b | 38 | 0 | 0 | 0 |
+| rml-test-cases | CSV | translated | pysparql-generate ab9731b8b9 | 39 | 0 | 0 | 0 |
+| rml-test-cases | JSON | translated | pysparql-generate ab9731b8b9 | 40 | 0 | 0 | 0 |
+| rml-test-cases | XML | translated | pysparql-generate ab9731b8b9 | 38 | 0 | 0 | 0 |
 | rml-test-cases | CSV | translated | sg-java-2.1.0 | 27 | 6 | 6 | 0 |
 | rml-test-cases | JSON | translated | sg-java-2.1.0 | 28 | 6 | 6 | 0 |
 | rml-test-cases | XML | translated | sg-java-2.1.0 | 7 | 25 | 6 | 0 |
 | rml-core | JSON | hand | SPARQL-Generate 2.6.4 (release) | 61 | 0 | 15 | 0 |
-| rml-core | JSON | hand | pysparql-generate 53e856329b | 61 | 0 | 15 | 0 |
+| rml-core | JSON | hand | pysparql-generate ab9731b8b9 | 61 | 0 | 15 | 0 |
 | rml-core | JSON | hand | sg-java-2.1.0 | 61 | 0 | 15 | 0 |
-| rml-core | JSON | rml | RPT 2.0.0-rc7 | 16 | 60 | 0 | 0 |
+| rml-core | JSON | rml | RPT 2.0.0-rc8 | 16 | 60 | 0 | 0 |
 | rml-core | JSON | rml | Morph-KGC 2.10.0 | 16 | 60 | 0 | 0 |
 | rml-core | JSON | rml | RMLMapper 8.1.0 | 43 | 33 | 0 | 0 |
 | rml-core | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 63 | 13 | 0 | 0 |
-| rml-core | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 75 | 1 | 0 | 0 |
-| rml-core | JSON | rml | burp BURP 0.1.3 | 76 | 0 | 0 | 0 |
-| rml-core | JSON | rml | rocketrml RocketRML 3.0.0 | 15 | 61 | 0 | 0 |
 | rml-core | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 70 | 6 | 0 | 0 |
 | rml-core | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 34 | 42 | 0 | 0 |
-| rml-core | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 43 | 33 | 0 | 0 |
-| rml-core | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 75 | 1 | 0 | 0 |
+| rml-core | JSON | rml | rocketrml RocketRML 3.0.0 | 15 | 61 | 0 | 0 |
 | rml-core | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 70 | 6 | 0 | 0 |
-| rml-core | JSON | rml | flexrml FlexRML 3.1.0 | 76 | 0 | 0 | 0 |
 | rml-core | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 16 | 60 | 0 | 0 |
+| rml-core | JSON | rml | burp BURP 0.1.3 | 76 | 0 | 0 | 0 |
+| rml-core | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 76 | 0 | 0 | 0 |
+| rml-core | JSON | rml | carml CARML 1.5.0 | 76 | 0 | 0 | 0 |
+| rml-core | JSON | rml | flexrml FlexRML 3.1.0 | 76 | 0 | 0 | 0 |
+| rml-core | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 43 | 33 | 0 | 0 |
 | rml-core | JSON | translated | SPARQL-Generate 2.6.4 (release) | 76 | 0 | 0 | 0 |
-| rml-core | JSON | translated | pysparql-generate 53e856329b | 76 | 0 | 0 | 0 |
+| rml-core | JSON | translated | pysparql-generate ab9731b8b9 | 76 | 0 | 0 | 0 |
 | rml-core | JSON | translated | sg-java-2.1.0 | 60 | 9 | 7 | 0 |
 | rml-io | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 9 | 0 |
 | rml-io | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 61 | 0 |
 | rml-io | NT | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
 | rml-io | XML | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 2 | 0 |
-| rml-io | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 9 | 0 |
-| rml-io | JSON | hand | pysparql-generate 53e856329b | 0 | 0 | 61 | 0 |
-| rml-io | NT | hand | pysparql-generate 53e856329b | 0 | 0 | 1 | 0 |
-| rml-io | XML | hand | pysparql-generate 53e856329b | 0 | 0 | 2 | 0 |
-| rml-io | CSV | rml | RPT 2.0.0-rc7 | 5 | 4 | 0 | 0 |
-| rml-io | JSON | rml | RPT 2.0.0-rc7 | 0 | 61 | 0 | 0 |
-| rml-io | NT | rml | RPT 2.0.0-rc7 | 0 | 1 | 0 | 0 |
-| rml-io | XML | rml | RPT 2.0.0-rc7 | 0 | 2 | 0 | 0 |
+| rml-io | CSV | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 9 | 0 |
+| rml-io | JSON | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 61 | 0 |
+| rml-io | NT | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 1 | 0 |
+| rml-io | XML | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 2 | 0 |
+| rml-io | CSV | rml | RPT 2.0.0-rc8 | 5 | 4 | 0 | 0 |
+| rml-io | JSON | rml | RPT 2.0.0-rc8 | 0 | 61 | 0 | 0 |
+| rml-io | NT | rml | RPT 2.0.0-rc8 | 0 | 1 | 0 | 0 |
+| rml-io | XML | rml | RPT 2.0.0-rc8 | 0 | 2 | 0 | 0 |
 | rml-io | CSV | rml | Morph-KGC 2.10.0 | 2 | 7 | 0 | 0 |
 | rml-io | JSON | rml | Morph-KGC 2.10.0 | 0 | 61 | 0 | 0 |
 | rml-io | NT | rml | Morph-KGC 2.10.0 | 0 | 1 | 0 | 0 |
@@ -139,135 +139,135 @@ Per track:
 | rml-io | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 57 | 4 | 0 | 0 |
 | rml-io | NT | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 2 | 0 | 0 |
-| rml-io | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 5 | 4 | 0 | 0 |
+| rml-io | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 7 | 0 | 0 |
+| rml-io | CSV | rml | burp BURP 0.1.3 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | carml CARML 1.5.0 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 9 | 0 | 0 |
 | rml-io | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 5 | 4 | 0 | 0 |
 | rml-io | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
-| rml-io | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 8 | 1 | 0 | 0 |
 | rml-io | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
-| rml-io | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 9 | 0 | 0 |
-| rml-io | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 7 | 0 | 0 |
-| rml-io | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 9 | 0 | 0 | 0 |
-| rml-io | CSV | rml | burp BURP 0.1.3 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 5 | 4 | 0 | 0 |
 | rml-io | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 7 | 0 | 0 |
-| rml-io | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 10 | 51 | 0 | 0 |
-| rml-io | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 49 | 12 | 0 | 0 |
-| rml-io | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 47 | 0 | 0 |
-| rml-io | JSON | rml | flexrml FlexRML 3.1.0 | 11 | 50 | 0 | 0 |
-| rml-io | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 61 | 0 | 0 |
-| rml-io | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 44 | 17 | 0 | 0 |
-| rml-io | JSON | rml | burp BURP 0.1.3 | 56 | 5 | 0 | 0 |
-| rml-io | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 61 | 0 | 0 |
+| rml-io | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 8 | 1 | 0 | 0 |
 | rml-io | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 47 | 0 | 0 |
+| rml-io | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 61 | 0 | 0 |
+| rml-io | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 47 | 0 | 0 |
+| rml-io | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 61 | 0 | 0 |
+| rml-io | JSON | rml | burp BURP 0.1.3 | 56 | 5 | 0 | 0 |
+| rml-io | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 49 | 12 | 0 | 0 |
+| rml-io | JSON | rml | carml CARML 1.5.0 | 49 | 12 | 0 | 0 |
+| rml-io | JSON | rml | flexrml FlexRML 3.1.0 | 11 | 50 | 0 | 0 |
 | rml-io | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 57 | 0 | 0 |
-| rml-io | NT | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
-| rml-io | NT | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 10 | 51 | 0 | 0 |
 | rml-io | NT | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-io | NT | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 1 | 0 | 0 |
 | rml-io | NT | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 2 | 0 | 0 |
-| rml-io | XML | rml | flexrml FlexRML 3.1.0 | 0 | 2 | 0 | 0 |
-| rml-io | XML | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | burp BURP 0.1.3 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | rocketrml RocketRML 3.0.0 | 0 | 2 | 0 | 0 |
 | rml-io | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | rocketrml RocketRML 3.0.0 | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | carml-reactive CARML-reactive 1.5.0 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | burp BURP 0.1.3 | 2 | 0 | 0 | 0 |
 | rml-io | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
-| rml-io | XML | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | carml CARML 1.5.0 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | flexrml FlexRML 3.1.0 | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 2 | 0 | 0 |
 | rml-io | CSV | translated | SPARQL-Generate 2.6.4 (release) | 9 | 0 | 0 | 0 |
 | rml-io | JSON | translated | SPARQL-Generate 2.6.4 (release) | 61 | 0 | 0 | 0 |
 | rml-io | NT | translated | SPARQL-Generate 2.6.4 (release) | 0 | 1 | 0 | 0 |
 | rml-io | XML | translated | SPARQL-Generate 2.6.4 (release) | 2 | 0 | 0 | 0 |
-| rml-io | CSV | translated | pysparql-generate 53e856329b | 9 | 0 | 0 | 0 |
-| rml-io | JSON | translated | pysparql-generate 53e856329b | 61 | 0 | 0 | 0 |
-| rml-io | NT | translated | pysparql-generate 53e856329b | 0 | 1 | 0 | 0 |
-| rml-io | XML | translated | pysparql-generate 53e856329b | 2 | 0 | 0 | 0 |
+| rml-io | CSV | translated | pysparql-generate ab9731b8b9 | 9 | 0 | 0 | 0 |
+| rml-io | JSON | translated | pysparql-generate ab9731b8b9 | 61 | 0 | 0 | 0 |
+| rml-io | NT | translated | pysparql-generate ab9731b8b9 | 0 | 1 | 0 | 0 |
+| rml-io | XML | translated | pysparql-generate ab9731b8b9 | 2 | 0 | 0 | 0 |
 | rml-fnml | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 2 | 0 |
 | rml-fnml | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 20 | 0 |
-| rml-fnml | - | hand | pysparql-generate 53e856329b | 0 | 0 | 2 | 0 |
-| rml-fnml | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 20 | 0 |
-| rml-fnml | - | rml | RPT 2.0.0-rc7 | 1 | 1 | 0 | 0 |
-| rml-fnml | CSV | rml | RPT 2.0.0-rc7 | 4 | 16 | 0 | 0 |
+| rml-fnml | - | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 2 | 0 |
+| rml-fnml | CSV | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 20 | 0 |
+| rml-fnml | - | rml | RPT 2.0.0-rc8 | 1 | 1 | 0 | 0 |
+| rml-fnml | CSV | rml | RPT 2.0.0-rc8 | 4 | 16 | 0 | 0 |
 | rml-fnml | - | rml | Morph-KGC 2.10.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | Morph-KGC 2.10.0 | 4 | 16 | 0 | 0 |
 | rml-fnml | - | rml | RMLMapper 8.1.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | RMLMapper 8.1.0 | 5 | 15 | 0 | 0 |
 | rml-fnml | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 16 | 4 | 0 | 0 |
-| rml-fnml | - | rml | flexrml FlexRML 3.1.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | burp BURP 0.1.3 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | rocketrml RocketRML 3.0.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | carml CARML 1.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | flexrml FlexRML 3.1.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | rocketrml RocketRML 3.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 15 | 0 | 0 |
-| rml-fnml | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 6 | 14 | 0 | 0 |
-| rml-fnml | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 18 | 2 | 0 | 0 |
-| rml-fnml | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 16 | 0 | 0 |
-| rml-fnml | CSV | rml | flexrml FlexRML 3.1.0 | 16 | 4 | 0 | 0 |
-| rml-fnml | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 6 | 14 | 0 | 0 |
-| rml-fnml | CSV | rml | burp BURP 0.1.3 | 16 | 4 | 0 | 0 |
-| rml-fnml | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 5 | 15 | 0 | 0 |
-| rml-fnml | CSV | rml | rocketrml RocketRML 3.0.0 | 4 | 16 | 0 | 0 |
 | rml-fnml | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 18 | 2 | 0 | 0 |
+| rml-fnml | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 16 | 0 | 0 |
+| rml-fnml | CSV | rml | rocketrml RocketRML 3.0.0 | 4 | 16 | 0 | 0 |
+| rml-fnml | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 18 | 2 | 0 | 0 |
+| rml-fnml | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 5 | 15 | 0 | 0 |
+| rml-fnml | CSV | rml | burp BURP 0.1.3 | 16 | 4 | 0 | 0 |
+| rml-fnml | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 6 | 14 | 0 | 0 |
+| rml-fnml | CSV | rml | carml CARML 1.5.0 | 6 | 14 | 0 | 0 |
+| rml-fnml | CSV | rml | flexrml FlexRML 3.1.0 | 16 | 4 | 0 | 0 |
 | rml-fnml | - | translated | SPARQL-Generate 2.6.4 (release) | 2 | 0 | 0 | 0 |
 | rml-fnml | CSV | translated | SPARQL-Generate 2.6.4 (release) | 20 | 0 | 0 | 0 |
-| rml-fnml | - | translated | pysparql-generate 53e856329b | 2 | 0 | 0 | 0 |
-| rml-fnml | CSV | translated | pysparql-generate 53e856329b | 20 | 0 | 0 | 0 |
+| rml-fnml | - | translated | pysparql-generate ab9731b8b9 | 2 | 0 | 0 | 0 |
+| rml-fnml | CSV | translated | pysparql-generate ab9731b8b9 | 20 | 0 | 0 | 0 |
 | rml-cc | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 35 | 0 |
-| rml-cc | JSON | hand | pysparql-generate 53e856329b | 0 | 0 | 35 | 0 |
-| rml-cc | JSON | rml | RPT 2.0.0-rc7 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 35 | 0 |
+| rml-cc | JSON | rml | RPT 2.0.0-rc8 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | Morph-KGC 2.10.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | RMLMapper 8.1.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 34 | 1 | 0 | 0 |
-| rml-cc | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 31 | 4 | 0 | 0 |
-| rml-cc | JSON | rml | burp BURP 0.1.3 | 35 | 0 | 0 | 0 |
 | rml-cc | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | burp BURP 0.1.3 | 35 | 0 | 0 | 0 |
+| rml-cc | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | carml CARML 1.5.0 | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | flexrml FlexRML 3.1.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 31 | 4 | 0 | 0 |
 | rml-cc | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | flexrml FlexRML 3.1.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | translated | SPARQL-Generate 2.6.4 (release) | 35 | 0 | 0 | 0 |
-| rml-cc | JSON | translated | pysparql-generate 53e856329b | 35 | 0 | 0 | 0 |
+| rml-cc | JSON | translated | pysparql-generate ab9731b8b9 | 35 | 0 | 0 | 0 |
 | rml-star | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 18 | 0 |
-| rml-star | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 18 | 0 |
-| rml-star | CSV | rml | RPT 2.0.0-rc7 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 18 | 0 |
+| rml-star | CSV | rml | RPT 2.0.0-rc8 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | Morph-KGC 2.10.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | RMLMapper 8.1.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 18 | 0 | 0 | 0 |
-| rml-star | CSV | rml | burp BURP 0.1.3 | 1 | 17 | 0 | 0 |
+| rml-star | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 18 | 0 | 0 |
-| rml-star | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 18 | 0 | 0 |
-| rml-star | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 18 | 0 | 0 |
-| rml-star | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | burp BURP 0.1.3 | 1 | 17 | 0 | 0 |
+| rml-star | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | carml CARML 1.5.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | translated | SPARQL-Generate 2.6.4 (release) | 18 | 0 | 0 | 0 |
-| rml-star | CSV | translated | pysparql-generate 53e856329b | 18 | 0 | 0 | 0 |
+| rml-star | CSV | translated | pysparql-generate ab9731b8b9 | 18 | 0 | 0 | 0 |
 | rml-lv | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
 | rml-lv | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 3 | 0 |
 | rml-lv | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 37 | 0 |
-| rml-lv | - | hand | pysparql-generate 53e856329b | 0 | 0 | 1 | 0 |
-| rml-lv | CSV | hand | pysparql-generate 53e856329b | 0 | 0 | 3 | 0 |
-| rml-lv | JSON | hand | pysparql-generate 53e856329b | 0 | 0 | 37 | 0 |
-| rml-lv | - | rml | RPT 2.0.0-rc7 | 1 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | RPT 2.0.0-rc7 | 0 | 3 | 0 | 0 |
-| rml-lv | JSON | rml | RPT 2.0.0-rc7 | 9 | 28 | 0 | 0 |
+| rml-lv | - | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 1 | 0 |
+| rml-lv | CSV | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 3 | 0 |
+| rml-lv | JSON | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 37 | 0 |
+| rml-lv | - | rml | RPT 2.0.0-rc8 | 1 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | RPT 2.0.0-rc8 | 0 | 3 | 0 | 0 |
+| rml-lv | JSON | rml | RPT 2.0.0-rc8 | 9 | 28 | 0 | 0 |
 | rml-lv | - | rml | Morph-KGC 2.10.0 | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | Morph-KGC 2.10.0 | 0 | 3 | 0 | 0 |
 | rml-lv | JSON | rml | Morph-KGC 2.10.0 | 9 | 28 | 0 | 0 |
@@ -277,51 +277,51 @@ Per track:
 | rml-lv | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 3 | 0 | 0 | 0 |
 | rml-lv | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 35 | 2 | 0 | 0 |
-| rml-lv | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | carml CARML 1.5.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | flexrml FlexRML 3.1.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | rocketrml RocketRML 3.0.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 3 | 0 | 0 | 0 |
+| rml-lv | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | flexrml FlexRML 3.1.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | carml CARML 1.5.0 | 3 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 3 | 0 | 0 |
-| rml-lv | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 3 | 0 | 0 |
-| rml-lv | CSV | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 3 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | burp BURP 0.1.3 | 3 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | rocketrml RocketRML 3.0.0 | 0 | 3 | 0 | 0 |
-| rml-lv | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 2 | 0 | 0 |
 | rml-lv | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 2 | 0 | 0 |
+| rml-lv | CSV | rml | rocketrml RocketRML 3.0.0 | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | burp BURP 0.1.3 | 3 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 2 | 0 | 0 |
-| rml-lv | CSV | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 3 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | burp BURP 0.1.3 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | carml CARML 1.5.0 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | flexrml FlexRML 3.1.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 19 | 18 | 0 | 0 |
-| rml-lv | JSON | rml | rocketrml RocketRML 3.0.0 | 9 | 28 | 0 | 0 |
-| rml-lv | JSON | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 37 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 37 | 0 | 0 | 0 |
 | rml-lv | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 24 | 13 | 0 | 0 |
 | rml-lv | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 9 | 28 | 0 | 0 |
-| rml-lv | JSON | rml | flexrml FlexRML 3.1.0 | 9 | 28 | 0 | 0 |
-| rml-lv | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | rocketrml RocketRML 3.0.0 | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 37 | 0 | 0 | 0 |
 | rml-lv | - | translated | SPARQL-Generate 2.6.4 (release) | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | translated | SPARQL-Generate 2.6.4 (release) | 3 | 0 | 0 | 0 |
 | rml-lv | JSON | translated | SPARQL-Generate 2.6.4 (release) | 37 | 0 | 0 | 0 |
-| rml-lv | - | translated | pysparql-generate 53e856329b | 1 | 0 | 0 | 0 |
-| rml-lv | CSV | translated | pysparql-generate 53e856329b | 3 | 0 | 0 | 0 |
-| rml-lv | JSON | translated | pysparql-generate 53e856329b | 37 | 0 | 0 | 0 |
+| rml-lv | - | translated | pysparql-generate ab9731b8b9 | 1 | 0 | 0 | 0 |
+| rml-lv | CSV | translated | pysparql-generate ab9731b8b9 | 3 | 0 | 0 | 0 |
+| rml-lv | JSON | translated | pysparql-generate ab9731b8b9 | 37 | 0 | 0 | 0 |
 | rml-test-cases-sql | MySQL | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 60 | 0 |
 | rml-test-cases-sql | PostgreSQL | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 60 | 0 |
 | rml-test-cases-sql | SQLServer | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 60 | 0 |
-| rml-test-cases-sql | MySQL | hand | pysparql-generate 53e856329b | 0 | 0 | 60 | 0 |
-| rml-test-cases-sql | PostgreSQL | hand | pysparql-generate 53e856329b | 0 | 0 | 60 | 0 |
-| rml-test-cases-sql | SQLServer | hand | pysparql-generate 53e856329b | 0 | 0 | 60 | 0 |
-| rml-test-cases-sql | MySQL | rml | RPT 2.0.0-rc7 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | RPT 2.0.0-rc7 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | RPT 2.0.0-rc7 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | PostgreSQL | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | SQLServer | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 60 | 0 |
+| rml-test-cases-sql | MySQL | rml | RPT 2.0.0-rc8 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | RPT 2.0.0-rc8 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | RPT 2.0.0-rc8 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | Morph-KGC 2.10.0 | 29 | 31 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | Morph-KGC 2.10.0 | 30 | 30 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | Morph-KGC 2.10.0 | 29 | 31 | 0 | 0 |
@@ -331,39 +331,39 @@ Per track:
 | rml-test-cases-sql | MySQL | rml | SDM-RDFizer 4.7.5.15.4.1 | 32 | 28 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | SDM-RDFizer 4.7.5.15.4.1 | 30 | 30 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | SDM-RDFizer 4.7.5.15.4.1 | 15 | 45 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 55 | 5 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 55 | 5 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 52 | 8 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 54 | 6 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | carml CARML 1.5.0 | 51 | 9 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 54 | 6 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | rmlstreamer RMLStreamer 2.5.0 | 12 | 48 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 56 | 4 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 56 | 4 | 0 | 0 |
 | rml-test-cases-sql | MySQL | translated | SPARQL-Generate 2.6.4 (release) | 59 | 1 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | translated | SPARQL-Generate 2.6.4 (release) | 57 | 3 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | translated | SPARQL-Generate 2.6.4 (release) | 58 | 2 | 0 | 0 |
-| rml-test-cases-sql | MySQL | translated | pysparql-generate 53e856329b | 59 | 1 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | translated | pysparql-generate 53e856329b | 57 | 3 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | translated | pysparql-generate 53e856329b | 58 | 2 | 0 | 0 |
+| rml-test-cases-sql | MySQL | translated | pysparql-generate ab9731b8b9 | 59 | 1 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | translated | pysparql-generate ab9731b8b9 | 57 | 3 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | translated | pysparql-generate ab9731b8b9 | 58 | 2 | 0 | 0 |
 
 <details><summary>Failures of SPARQL-Generate 2.6.4 (release) (<code>sg-java</code>): 7</summary>
 
@@ -379,7 +379,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of pysparql-generate 53e856329b (<code>pysparql-generate</code>): 7</summary>
+<details><summary>Failures of pysparql-generate ab9731b8b9 (<code>pysparql-generate</code>): 7</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -393,7 +393,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of RPT 2.0.0-rc7 (<code>rpt</code>): 403</summary>
+<details><summary>Failures of RPT 2.0.0-rc8 (<code>rpt</code>): 403</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -411,146 +411,146 @@ Per track:
 | rml-test-cases | RMLTC0015b-CSV | rml | no error raised |
 | rml-test-cases | RMLTC0015b-JSON | rml | no error raised |
 | rml-test-cases | RMLTC0015b-XML | rml | no error raised |
-| rml-test-cases | RMLTC0019a-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$S8cAhUSY cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019a-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$tS0WulGa cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019a-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$TuNP8Mg7 cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$sJ3Hh9Ya cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$8QTujH14 cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0019b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$wYavvz6W cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0020a-CSV | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-CSV/Bob> <http://www.w3.org/1999/02/2; missing: |
-| rml-test-cases | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-JSON/Bob> <http://www.w3.org/1999/02/; missing: |
-| rml-test-cases | RMLTC0020a-XML | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-XML/Bob> <http://www.w3.org/1999/02/2; missing: |
-| rml-test-cases | RMLTC0020b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$gV3qeoeW cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0020b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$65FFIWOy cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases | RMLTC0020b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$HwqeLACw cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-core | RMLTC0001a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0001b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0002a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0002b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0003c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0004a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0005a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0006a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0007a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0007b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0007c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0007d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0007e-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0007f-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0007g-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0008a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0008b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0008c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0009a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0009b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0010a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0010b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0010c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0011b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0012a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0012b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-test-cases | RMLTC0019a-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$Y37HMdTt cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019a-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$z04vJkQU cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019a-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$gt5aMkJ4 cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$XIMxRkc7 cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$X2Zsk8tU cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0019b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$zJ7qQDkE cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0020a-CSV | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-CSV/Bob> <http://www.w3.org/1999/02/22-rdf; mis |
+| rml-test-cases | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-JSON/Bob> <http://www.w3.org/1999/02/22-rd; mis |
+| rml-test-cases | RMLTC0020a-XML | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <file://<work>/rpt/rml/rml-test-cases/RMLTC0020a-XML/Bob> <http://www.w3.org/1999/02/22-rdf; mis |
+| rml-test-cases | RMLTC0020b-CSV | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$X35Fzc0o cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0020b-JSON | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$qfnhAX0C cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases | RMLTC0020b-XML | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$Yvhb2PPn cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-core | RMLTC0001a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0001b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0002a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0002b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0003c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0004a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0005a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0006a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0007a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0007b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0007c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0007d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0007e-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0007f-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0007g-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0008a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0008b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0008c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0009a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0009b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0010a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0010b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0010c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0011b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0012a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0012b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0012e-JSON | rml | Exception in thread "main" java.lang.StackOverflowError |
-| rml-core | RMLTC0013a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0015a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0019a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0020a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0013a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0015a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0019a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0020a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0021a-JSON | rml | Caused by: java.lang.RuntimeException: Failed to process argument #1: queries.rq |
-| rml-core | RMLTC0022a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0022b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0022c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0022d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0022e-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0023f-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0025a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0025c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0026a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0026b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0026c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0026d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0027a-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:45951329642ff72895d32b8bd6f6d0cf (javaInterfaces: [interface |
-| rml-core | RMLTC0027b-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:94c4ac3343d1e4013aefe8f0b2c4c1f6 (javaInterfaces: [interface |
-| rml-core | RMLTC0027c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0028a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0028b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0028c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0029a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0022a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0022b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0022c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0022d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0022e-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0023f-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0025a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0025c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0026a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0026b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0026c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0026d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0027a-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:46a8763553b50f5ec70442bf57d896a6 (javaInterfaces: [interface |
+| rml-core | RMLTC0027b-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:10be5412a2f9654769708656df528f8e (javaInterfaces: [interface |
+| rml-core | RMLTC0027c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0028a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0028b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0028c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0029a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0030a-JSON | rml | Caused by: java.lang.NullPointerException |
 | rml-core | RMLTC0030b-JSON | rml | Caused by: java.lang.NullPointerException |
 | rml-core | RMLTC0030c-JSON | rml | Caused by: java.lang.NullPointerException |
 | rml-core | RMLTC0030d-JSON | rml | Caused by: java.lang.NullPointerException |
 | rml-core | RMLTC0030e-JSON | rml | Caused by: java.lang.NullPointerException |
 | rml-core | RMLTC0030f-JSON | rml | Caused by: java.lang.NullPointerException |
-| rml-core | RMLTC0031a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0031b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-core | RMLTC0031c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0001a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0001b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0002a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0002b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0002c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0002d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0002e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0031a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0031b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0031c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0001a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0001b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0002a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0002b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0002c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0002d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0002e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLSTC0003 | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for http://www.w3.org/ns/formats/SPARQL_Results_CSV |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
 | rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
-| rml-io | RMLSTC0006a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: No resource |
-| rml-io | RMLSTC0007a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0007c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0006a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: No resource |
+| rml-io | RMLSTC0007a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0007c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLSTC0007d | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
-| rml-io | RMLSTC0008a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0008b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0008a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0008b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLSTC0010b | rml | no error raised |
-| rml-io | RMLSTC0011a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0011b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0011c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0011d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0011e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0012a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0012b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0012c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0012d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLSTC0012e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0000 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0001a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0001b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0001c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0001d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0001e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0001f | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002f | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002g | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002h | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002i | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002j | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002k | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002l | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002m | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002n | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002o | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002p | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002q | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0002r | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0003a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0004a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0004b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0004c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0004d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0004e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0004f | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0004g | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0005a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0005b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0006a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0006b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0006c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0006d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0006e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-io | RMLTTC0007a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0011a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0011b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0011c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0011d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0011e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0012a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0012b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0012c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0012d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLSTC0012e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0000 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0001a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0001b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0001c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0001d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0001e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0001f | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002f | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002g | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002h | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002i | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002j | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002k | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002l | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002m | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002n | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002o | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002p | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002q | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0002r | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0003a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0004a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0004b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0004c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0004d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0004e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0004f | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0004g | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0005a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0005b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0006a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0006b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0006c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0006d | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0006e | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0007a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-fnml | RMLFNMLTC0001-CSV | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-fnml | RMLFNMLTC0002-CSV | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-fnml | RMLFNMLTC0003-CSV | rml | Exception in thread "main" java.lang.StackOverflowError |
@@ -572,12 +572,12 @@ Per track:
 | rml-cc | RMLTC-CC-0001-Bag | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0001-List | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0001-Seq | rml | Exception in thread "main" java.lang.StackOverflowError |
-| rml-cc | RMLTC-CC-0002-Bag | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-cc | RMLTC-CC-0002-List | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0002-Bag | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0002-List | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-cc | RMLTC-CC-0003-EB | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0003-EL | rml | Exception in thread "main" java.lang.StackOverflowError |
-| rml-cc | RMLTC-CC-0003-EL-BN | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-cc | RMLTC-CC-0003-EL-Named | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0003-EL-BN | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0003-EL-Named | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-cc | RMLTC-CC-0003-NEB | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0003-NEL | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0003-NELb | rml | Exception in thread "main" java.lang.StackOverflowError |
@@ -591,18 +591,18 @@ Per track:
 | rml-cc | RMLTC-CC-0005-Car1 | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0005-Car2 | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0006-IT0 | rml | Exception in thread "main" java.lang.StackOverflowError |
-| rml-cc | RMLTC-CC-0006-IT1 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-cc | RMLTC-CC-0006-IT2 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0006-IT1 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0006-IT2 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-cc | RMLTC-CC-0006-IT3 | rml | Exception in thread "main" java.lang.StackOverflowError |
-| rml-cc | RMLTC-CC-0006-IT4 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
-| rml-cc | RMLTC-CC-0006-IT5 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0006-IT4 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0006-IT5 | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-cc | RMLTC-CC-0007-NES | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0008-ROMa | rml | graph (default) differs (3 vs 13 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da3 |
 | rml-cc | RMLTC-CC-0008-ROMb | rml | graph (default) differs (3 vs 9 triples); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/sameSportAs> _:cbc44d64d45704dea6aeda2da32 |
 | rml-cc | RMLTC-CC-0009-DUP-Bag | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0009-DUP-List | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-cc | RMLTC-CC-0010-Lista | rml | Exception in thread "main" java.lang.StackOverflowError |
-| rml-cc | RMLTC-CC-0010-Listb | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-cc | RMLTC-CC-0010-Listb | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-star | RMLSTARTC001a | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-star | RMLSTARTC001b | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-star | RMLSTARTC002a | rml | Exception in thread "main" java.lang.StackOverflowError |
@@ -656,18 +656,18 @@ Per track:
 | rml-test-cases-sql | RMLTC0001a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0001a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0001a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
-| rml-test-cases-sql | RMLTC0001b-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0001b-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
 | rml-test-cases-sql | RMLTC0002a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0002a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0002a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0002b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0002b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0002b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
-| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$ATzemjEY cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$yfbGArPD cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$8jp3zyhM cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$8caeYP1k cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0002d-PostgreSQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$STWoWnqA cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$5jikuBPo cannot be cast to class org.aksw.rmltk.model.ba |
 | rml-test-cases-sql | RMLTC0002i-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0002i-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0002i-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
@@ -731,12 +731,12 @@ Per track:
 | rml-test-cases-sql | RMLTC0009b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0009b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0009b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
-| rml-test-cases-sql | RMLTC0009c-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0009d-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009c-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009d-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
 | rml-test-cases-sql | RMLTC0010a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0010a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0010a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
@@ -746,9 +746,9 @@ Per track:
 | rml-test-cases-sql | RMLTC0010c-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0010c-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0010c-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
-| rml-test-cases-sql | RMLTC0011a-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
 | rml-test-cases-sql | RMLTC0011b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0011b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0011b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
@@ -764,12 +764,12 @@ Per track:
 | rml-test-cases-sql | RMLTC0013a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0013a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0013a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
-| rml-test-cases-sql | RMLTC0014d-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0015a-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
-| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1027] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0014d-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0015a-PostgreSQL | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.NullPointerException: Could n |
 | rml-test-cases-sql | RMLTC0016a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0016a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0016a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
@@ -788,9 +788,9 @@ Per track:
 | rml-test-cases-sql | RMLTC0018a-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0018a-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
-| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$Am5WfExd cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$qMPXRz4J cannot be cast to class org.aksw.rmltk.model.ba |
-| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$0EMsJotV cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$MeVPie7l cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0019a-PostgreSQL | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$QMUbyDFs cannot be cast to class org.aksw.rmltk.model.ba |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | Caused by: java.lang.ClassCastException: class org.aksw.jenax.reprogen.core.ResourceProxyBase$ByteBuddy$KHUw3vD6 cannot be cast to class org.aksw.rmltk.model.ba |
 | rml-test-cases-sql | RMLTC0019b-MySQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
 | rml-test-cases-sql | RMLTC0019b-SQLServer | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for null |
@@ -1809,7 +1809,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of carml CARML 1.0.0-SNAPSHOT-rml-cg-7c6f56e (<code>carml</code>): 173</summary>
+<details><summary>Failures of carml CARML 1.5.0 (<code>carml</code>): 180</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -1818,9 +1818,9 @@ Per track:
 | rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
 | rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
 | rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007h-CSV | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases | RMLTC0007h-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases | RMLTC0007h-XML | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-CSV | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-XML | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
 | rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
 | rml-test-cases | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
@@ -1828,13 +1828,13 @@ Per track:
 | rml-test-cases | RMLTC0015b-CSV | rml | no error raised |
 | rml-test-cases | RMLTC0015b-JSON | rml | no error raised |
 | rml-test-cases | RMLTC0015b-XML | rml | no error raised |
-| rml-core | RMLTC0015b-JSON | rml | no error raised |
-| rml-io | RMLSTC0001b | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0001b/Friends-UTF16.json' as val |
-| rml-io | RMLSTC0002b | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002b/Friends.json.gz' as valid  |
-| rml-io | RMLSTC0002c | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002c/Friends.json.zip' as valid |
-| rml-io | RMLSTC0002d | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002d/Friends.json.tar.xz' as va |
-| rml-io | RMLSTC0002e | rml | Caused by: java.sql.SQLException: Invalid Input Error: read_text: could not read content of file '<work>/carml/rml/rml-io/RMLSTC0002e/Friends.json.tar.gz' as va |
-| rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0019b-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0019b-JSON | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0019b-XML | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
 | rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
 | rml-io | RMLTTC0002i | rml | different named graphs: got ['None'], expected [] |
@@ -1843,25 +1843,25 @@ Per track:
 | rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
-| rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
 | rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz: different named graphs: got [], expected ['None'] |
 | rml-io | RMLTTC0006e | rml | target dump1.nq.tar.gz: different named graphs: got [], expected ['None'] |
-| rml-fnml | RMLFNMLTC0001-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0002-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0003-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0004-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0005-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0007-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0011-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0021-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0031-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0041-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0051-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0071-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0081-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0001-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0002-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0003-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0004-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0005-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0007-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0011-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0021-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0031-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0041-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0051-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0071-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0081-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax |
 | rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax |
 | rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "5"; missing: <h |
@@ -1872,124 +1872,131 @@ Per track:
 | rml-star | RMLSTARTC002b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
 | rml-star | RMLSTARTC003a | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
 | rml-star | RMLSTARTC003b | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
-| rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:4a62ea948f5349ebab8960d9d129710a10 in: |
-| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:7994bfcd298a430995f92e8028c2e52910 in: |
+| rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01cd9a7e40b78b4a379c8b7d73d9c080a9 in: |
+| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0114f5185f3c0746f89b6406d08169c1e7 in: |
 | rml-star | RMLSTARTC005a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
 | rml-star | RMLSTARTC005b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
-| rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:fa1d9654a32e4034b5f356f60bea259910 in: |
-| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:cacd89518b1b42d19239ce8f4112800b10 in: |
-| rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0dc52cbbe6f84eea85baa6e91879667010 in: |
-| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:1709881bc8ca4fdcb08322996c1dda0c11 in: |
-| rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:464d6ad5fa0949eea62ab1d0359368d330 in: |
-| rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:705f0e6adc804c5e83a10fcec7a9658710 in: |
+| rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:011d50d56a85d1426e873b566fd9ce065d in: |
+| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01ced1b00099514ad9a48e24110fa27778 in: |
+| rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:018cb5586916194eeab05175e62ad8656d in: |
+| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:11a7e25ef480fd4e7fb71e5ec6bbe2891a0 in: |
+| rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:021a1b7c0d5697479994ab0f4902c73271 in: |
+| rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:12ce54d6e370014b10956eac8d68dbd0d80 in: |
 | rml-star | RMLSTARTC009 | rml | no error raised |
 | rml-star | RMLSTARTC010 | rml | no error raised |
-| rml-test-cases-sql | RMLTC0001a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0001b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0002a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0002b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0000-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0000-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0001a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0001a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0001b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0001b-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0002a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0002b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0002d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
 | rml-test-cases-sql | RMLTC0002f-PostgreSQL | rml | no error raised |
-| rml-test-cases-sql | RMLTC0003b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result |
-| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0003c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0004a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0005a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0005b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0006a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007f-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007g-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007h-MySQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0008a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0008b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0008c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0009a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0009b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0009c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0009d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0010a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0010b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0010c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0011a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result |
-| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Attempting to execute an unsuccessful or closed pending query result |
-| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0011b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0012a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0012b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0012e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0013a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0014d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0015a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002i-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0002i-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0002j-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0002j-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0003b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0003b-PostgreSQL | rml | Caused by: java.sql.SQLException: Binder Error: Values list "view_source" does not have a column named "name" |
+| rml-test-cases-sql | RMLTC0003b-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0003c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0003c-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0004a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0004a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0005a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0005a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0005b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0005b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0006a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0006a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0007a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0007b-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0007c-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0007d-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0007e-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007f-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0007f-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007g-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0007g-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0008a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0008a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0008b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0008b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0008c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0008c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0009a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0009b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0009c-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0009d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0009d-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0010a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0010a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0010b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0010b-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0010c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0010c-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0011a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0011a-PostgreSQL | rml | Caused by: java.sql.SQLException: Catalog Error: Table with name Sport does not exist! |
+| rml-test-cases-sql | RMLTC0011a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0011b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0011b-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0012a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0012a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0012b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0012b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0012e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0012e-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0013a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0013a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0014d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0014d-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0015a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0015a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-test-cases-sql | RMLTC0015b-PostgreSQL | rml | no error raised |
-| rml-test-cases-sql | RMLTC0016a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0016b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0016c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0016c-PostgreSQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/birthdate> "4300"^^<http://www.w3.org/2001/XM |
-| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0016d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0016e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,%5BB%402002f168>;  |
-| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0018a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
+| rml-test-cases-sql | RMLTC0016a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0016a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0016b-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016c-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0016c-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016d-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0016d-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0016e-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0016e-PostgreSQL | rml | graph (default) differs (6 vs 6 triples, 3 and 3 apart); extra: <http://example.com/Patient10> <http://example.com/photo> <data:image/png;hex,5C7838393530344534 |
+| rml-test-cases-sql | RMLTC0016e-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0018a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
 | rml-test-cases-sql | RMLTC0018a-PostgreSQL | rml | graph (default) differs (9 vs 9 triples, 3 and 3 apart); extra: <http://example.com/10> <http://xmlns.com/foaf/0.1/name> "Venus"; missing: <http://example.com/1 |
-| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0019b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0020a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0020b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket |
-| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0018a-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0019a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0019a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0019b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0019b-PostgreSQL | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0019b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0020a-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0020a-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0020b-MySQL | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
+| rml-test-cases-sql | RMLTC0020b-PostgreSQL | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0020b-SQLServer | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
 
 </details>
 
-<details><summary>Failures of carml-reactive CARML-reactive 1.0.0-SNAPSHOT-rml-cg-7c6f56e (<code>carml-reactive</code>): 211</summary>
+<details><summary>Failures of carml-reactive CARML-reactive 1.5.0 (<code>carml-reactive</code>): 216</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -1998,9 +2005,9 @@ Per track:
 | rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
 | rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
 | rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007h-CSV | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases | RMLTC0007h-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases | RMLTC0007h-XML | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-CSV | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0007h-XML | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
 | rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
 | rml-test-cases | RMLTC0010a-JSON | rml | Caused by: com.jayway.jsonpath.InvalidPathException: Use bracket notion ['my prop'] if your property contains blank characters. position: 2 |
@@ -2011,8 +2018,13 @@ Per track:
 | rml-test-cases | RMLTC0015b-CSV | rml | no error raised |
 | rml-test-cases | RMLTC0015b-JSON | rml | no error raised |
 | rml-test-cases | RMLTC0015b-XML | rml | no error raised |
-| rml-core | RMLTC0015b-JSON | rml | no error raised |
-| rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases | RMLTC0019b-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases | RMLTC0019b-JSON | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases | RMLTC0019b-XML | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLSTC0006a | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
 | rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
@@ -2022,7 +2034,7 @@ Per track:
 | rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
-| rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
 | rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz: different named graphs: got [], expected ['None'] |
 | rml-io | RMLTTC0006e | rml | target dump1.nq.tar.gz: different named graphs: got [], expected ['None'] |
@@ -2040,7 +2052,7 @@ Per track:
 | rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-fnml | RMLFNMLTC0071-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-fnml | RMLFNMLTC0081-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
-| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-cc | RMLTC-CC-0006-IT1 | rml | graph (default) differs (14 vs 14 triples); extra: _:cb1402214540a6a4172952879f53819326b4a89598a419c0862379d766ad589feb <http://www.w3.org/1999/02/22-rdf-syntax |
 | rml-cc | RMLTC-CC-0006-IT2 | rml | graph (default) differs (24 vs 24 triples); extra: _:cb371165701544cdac5dfb16e8edf20b10b97454d2c475974efab7c526654edc1a <http://www.w3.org/1999/02/22-rdf-syntax |
 | rml-cc | RMLTC-CC-0006-IT4 | rml | graph (default) differs (10 vs 10 triples, 2 and 2 apart); extra: <http://example.com/base/c/a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "5"; missing: <h |
@@ -2051,16 +2063,16 @@ Per track:
 | rml-star | RMLSTARTC002b | rml | graph (default) differs (2 vs 5 triples); extra: -; missing: _:cbe83a0020eeba3da4cd03f4eb6190f9609184b7ab05e49228d21baeadeeda5875 <https://w3id.org/kgc-bench/rd |
 | rml-star | RMLSTARTC003a | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
 | rml-star | RMLSTARTC003b | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
-| rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:86a10a74d62f40fa8813de57f5f6e6c310 in: |
-| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:efc6791fb72a4ebd8b0fd51588a4836d10 in: |
+| rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0148ae09df76dd4319b741f3b42a6dc642 in: |
+| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:019644512fac1c4c29a35a51dae56fe1d4 in: |
 | rml-star | RMLSTARTC005a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
 | rml-star | RMLSTARTC005b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
-| rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:10fc681a26144a7fa52a1497c55fd59910 in: |
-| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:7f05f2f3d7484c5084cda533258790a810 in: |
-| rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:bda02c3069ee4eb88237d81435a333fa10 in: |
-| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:12fe9a22c1ed4535ab8d36e4bca2373111 in: |
-| rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:c015bd2e69434da584f8c15bff1c2f1330 in: |
-| rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:7a8557b8b2d54f2b8de893796710602510 in: |
+| rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01fea55842b1ff4450be1239a9603c70f7 in: |
+| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0104eb02e62673407ba5a3b9819a95fd9f in: |
+| rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01092e002f21784deabfffbe114e7bb5aa in: |
+| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:11ba569c406f7f4de0afcbff918b27c29a0 in: |
+| rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0219076151febe4f6091f966cf4a9847e5 in: |
+| rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:012538ccfb767e4533aefe266deb137723 in: |
 | rml-star | RMLSTARTC009 | rml | no error raised |
 | rml-star | RMLSTARTC010 | rml | no error raised |
 | rml-test-cases-sql | RMLTC0001a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
@@ -2117,9 +2129,9 @@ Per track:
 | rml-test-cases-sql | RMLTC0007g-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-test-cases-sql | RMLTC0007g-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-test-cases-sql | RMLTC0007g-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
-| rml-test-cases-sql | RMLTC0007h-MySQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
-| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:32) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-MySQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-PostgreSQL | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-test-cases-sql | RMLTC0007h-SQLServer | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-test-cases-sql | RMLTC0008a-MySQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-test-cases-sql | RMLTC0008a-PostgreSQL | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-test-cases-sql | RMLTC0008a-SQLServer | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |

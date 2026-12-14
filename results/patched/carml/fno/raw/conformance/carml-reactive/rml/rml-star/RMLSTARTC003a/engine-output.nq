@@ -1,0 +1,3 @@
+_:444c292ceff3353418a87ba48b25e90c9890123 <http://example/q> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example/s> <http://example/p> <http://example/o> .
+_:054c292ceff3353418a87ba48b25e90c989 <http://example/r> <http://example/z> .

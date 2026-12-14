@@ -1,0 +1,4 @@
+_:6245e67d765e0f34681b71445b311ab2acd012345 <http://example.org/lastName> "Smith" .
+_:6245e67d765e0f34681b71445b311ab2acd012345 <http://example.org/firstName> "Alice" .
+_:7245e67d765e0f34681b71445b311ab2acd0123456 <http://example.org/lastName> "Jones" .
+_:7245e67d765e0f34681b71445b311ab2acd0123456 <http://example.org/firstName> "Bob" .

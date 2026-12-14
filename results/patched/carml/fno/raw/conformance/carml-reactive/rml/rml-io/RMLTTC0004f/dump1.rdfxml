@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+	xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:its="http://www.w3.org/2005/11/its">
+
+<rdf:Description rdf:about="http://example.org/0">
+	<name xmlns="http://xmlns.com/foaf/0.1/">Monica Geller</name>
+	<age xmlns="http://xmlns.com/foaf/0.1/" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">33</age>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://example.org/1">
+	<name xmlns="http://xmlns.com/foaf/0.1/">Rachel Green</name>
+	<age xmlns="http://xmlns.com/foaf/0.1/" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">34</age>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://example.org/2">
+	<name xmlns="http://xmlns.com/foaf/0.1/">Joey Tribbiani</name>
+	<age xmlns="http://xmlns.com/foaf/0.1/" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">35</age>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://example.org/3">
+	<name xmlns="http://xmlns.com/foaf/0.1/">Chandler Bing</name>
+	<age xmlns="http://xmlns.com/foaf/0.1/" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">36</age>
+</rdf:Description>
+
+<rdf:Description rdf:about="http://example.org/4">
+	<name xmlns="http://xmlns.com/foaf/0.1/">Ross Geller</name>
+	<age xmlns="http://xmlns.com/foaf/0.1/" rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">37</age>
+</rdf:Description>
+
+</rdf:RDF>

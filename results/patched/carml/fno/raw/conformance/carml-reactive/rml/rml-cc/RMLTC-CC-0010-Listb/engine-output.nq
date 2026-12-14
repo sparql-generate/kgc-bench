@@ -1,0 +1,8 @@
+_:7243cfffe4062734b5db448798691f62bd70123456 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "1" <http://example.com/base/g/1> .
+_:7243cfffe4062734b5db448798691f62bd70123456 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:8243cfffe4062734b5db448798691f62bd701234567 <http://example.com/base/g/1> .
+_:8243cfffe4062734b5db448798691f62bd701234567 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "3" <http://example.com/base/g/1> .
+_:8243cfffe4062734b5db448798691f62bd701234567 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> <http://example.com/base/g/1> .
+<http://example.com/base/e/a> <http://example.com/ns#with> _:7243cfffe4062734b5db448798691f62bd70123456 <http://example.com/base/g/1> .
+_:9243cfffe4062734b5db448798691f62bd7012345678 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "2" <http://example.com/base/g/2> .
+_:9243cfffe4062734b5db448798691f62bd7012345678 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> <http://example.com/base/g/2> .
+<http://example.com/base/e/a> <http://example.com/ns#with> _:9243cfffe4062734b5db448798691f62bd7012345678 <http://example.com/base/g/2> .

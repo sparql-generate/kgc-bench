@@ -1,0 +1,7 @@
+<http://example.com/base/e/a> <http://example.com/ns#with> _:424ebd7576d856d47dd8006b2920ace58590123 .
+_:424ebd7576d856d47dd8006b2920ace58590123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "1" .
+_:424ebd7576d856d47dd8006b2920ace58590123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:524ebd7576d856d47dd8006b2920ace585901234 .
+_:524ebd7576d856d47dd8006b2920ace585901234 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "2" .
+_:524ebd7576d856d47dd8006b2920ace585901234 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:624ebd7576d856d47dd8006b2920ace5859012345 .
+_:624ebd7576d856d47dd8006b2920ace5859012345 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "3" .
+_:624ebd7576d856d47dd8006b2920ace5859012345 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .

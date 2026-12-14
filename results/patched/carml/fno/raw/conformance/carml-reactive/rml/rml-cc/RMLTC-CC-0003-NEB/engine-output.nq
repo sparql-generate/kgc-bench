@@ -1,0 +1,5 @@
+<http://example.com/base/e/a> <http://example.com/ns#with> _:4245a18063d0aeb4ddf9a891132b23e6c450123 .
+_:4245a18063d0aeb4ddf9a891132b23e6c450123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Bag> .
+_:4245a18063d0aeb4ddf9a891132b23e6c450123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#_1> "1" .
+_:4245a18063d0aeb4ddf9a891132b23e6c450123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#_2> "2" .
+_:4245a18063d0aeb4ddf9a891132b23e6c450123 <http://www.w3.org/1999/02/22-rdf-syntax-ns#_3> "3" .

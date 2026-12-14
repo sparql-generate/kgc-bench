@@ -1,0 +1,2 @@
+_:634c4732337a9ba458fa0f3e94ad37a77ed012345 <http://example/q> "456"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example/s> <http://example/p> _:b1 .
