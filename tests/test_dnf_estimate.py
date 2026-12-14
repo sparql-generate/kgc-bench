@@ -161,3 +161,22 @@ class StoppedRun(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LinesInCLocale(unittest.TestCase):
+    def test_grep_runs_in_c_locale(self):
+        import tempfile
+        from unittest import mock
+        from harness import perf
+        with tempfile.NamedTemporaryFile("w", suffix=".ttl", delete=False) as f:
+            f.write("@prefix ex: <http://ex/> .\n\nex:a ex:b ex:c .\nex:a ex:b ex:d .\n")
+        real = perf.subprocess.run
+        seen = {}
+
+        def spy(*a, **k):
+            seen["env"] = k.get("env") or {}
+            return real(*a, **k)
+        with mock.patch.object(perf.subprocess, "run", side_effect=spy):
+            self.assertEqual(perf._lines(f.name), 2)
+        self.assertEqual(seen["env"].get("LC_ALL"), "C")
+        os.remove(f.name)

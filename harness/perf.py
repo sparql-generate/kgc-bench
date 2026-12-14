@@ -183,11 +183,13 @@ def busy_processes(cpu=20.0, rss_gb=1.0):
 
 
 def _lines(path):
-    """Lines of an output file that hold a triple (not @prefix / @base)."""
+    """Lines of an output file that hold a triple (not @prefix / @base). grep runs in the C
+    locale: in a UTF-8 locale its pattern matching is several times slower (about an hour
+    on the 82 GB of GTFS-Madrid-Bench scale 1000)."""
     if not os.path.exists(path):
         return 0
     r = subprocess.run("grep -vc '^@\\|^[[:space:]]*$' %s" % rdfcompare._q(path), shell=True,
-                       capture_output=True, text=True)
+                       capture_output=True, text=True, env=dict(os.environ, LC_ALL="C"))
     return int(r.stdout.strip() or 0)
 
 
