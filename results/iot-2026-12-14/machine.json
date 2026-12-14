@@ -1314,5 +1314,40 @@
   ],
   "mem_available_gb_after": 28.0,
   "campaign": "2026-12-14-releases"
+ },
+ {
+  "date": "2026-12-14T08:13:28",
+  "host": "FAYOL-IOT-SERVEUR",
+  "cpu": "Intel(R) Xeon(R) E-2146G CPU @ 3.50GHz",
+  "cpus": 12,
+  "ram_gb": 31.2,
+  "kernel": "6.12.118+deb13-amd64",
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "python": "3.13.5",
+  "loadavg": [
+   "36.57",
+   "33.67",
+   "23.93"
+  ],
+  "mem_available_gb": 27.4,
+  "mem_cap": "24G",
+  "busy": [],
+  "cpus_allowed": "2-11",
+  "limits": {
+   "memory": "24G",
+   "time_s": 600,
+   "time_s_at": [
+    "1000=3600"
+   ],
+   "xmx": "18432m"
+  },
+  "loadavg_after": [
+   "1.08",
+   "1.08",
+   "1.87"
+  ],
+  "mem_available_gb_after": 28.1,
+  "campaign": "2026-12-14-releases"
  }
 ]
