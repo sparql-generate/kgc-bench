@@ -5,7 +5,8 @@ the RML mapping, the SPARQL-Generate query, the SPARQL Anything query, the
 base IRI) and a fresh working directory; it returns the command to run and
 the file it writes. harness.perf times the command under /usr/bin/time -v.
 
-Java engines all run on the JDK of versions.env (JAVA_HOME_BENCH) with the
+Java engines all run on the JDK of versions.env (JAVA_HOME_BENCH; RMLStreamer
+on JAVA_HOME_RMLSTREAMER, CARML 1.5.0 on JAVA_HOME_CARML, compiled for Java 25) with the
 same maximum heap (--xmx, 16g by default), so that peak memory compares
 like with like. Every process (preparation included) runs in a
 memory-capped scope (harness.sandbox).

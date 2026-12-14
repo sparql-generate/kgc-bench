@@ -20,13 +20,14 @@ mvn_() { # dir args...
     d=$1; shift
     (cd "build/src/$d" && JAVA_HOME=$J21 $CAP mvn -q -B -Dmaven.repo.local="$M2" "$@")
 }
-# CARML: the library, then its command line (RDF4J application)
+# CARML: its command line (RDF4J application) at the release tag, on JDK 25, the library
+# (CARML_LIBRARY_VERSION) from Maven Central
+J25=${JAVA_HOME_CARML:-/usr/lib/jvm/java-25-openjdk-amd64}
 if [ ! -s "engines/carml-$CARML_VERSION.jar" ]; then
-    src carml "$CARML_REPO" "$CARML_COMMIT"
     src carml-jar "$CARML_JAR_REPO" "$CARML_JAR_COMMIT"
-    mvn_ carml -DskipTests install
-    mvn_ carml-jar -Pquick install
-    cp build/src/carml-jar/carml-app/carml-app-rdf4j/target/carml-jar-rdf4j-*-1.0.0-SNAPSHOT.jar \
+    (cd build/src/carml-jar && JAVA_HOME=$J25 $CAP mvn -q -B -Dmaven.repo.local="$M2" -Pquick -DskipTests \
+        -Dspotless.check.skip=true install)
+    cp build/src/carml-jar/carml-app/carml-app-rdf4j/target/carml-jar-rdf4j-$CARML_VERSION-*.jar \
         "engines/carml-$CARML_VERSION.jar"
 fi
 echo "engines/carml-$CARML_VERSION.jar $(sha256sum "engines/carml-$CARML_VERSION.jar" | cut -c1-16)"

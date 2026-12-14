@@ -172,7 +172,7 @@ def command(engine, mapping, output, base=None, heap=None, parallelism=None, sou
         # of the legacy RML (a path literal); output N-Quads, its default
         mapping, output = os.path.abspath(mapping), os.path.abspath(output)
         functions = os.environ.get(CARML_FUNCTIONS)
-        return [java(), "--add-opens=java.base/java.nio=ALL-UNNAMED"] + xmx + [
+        return [java("JAVA_HOME_CARML"), "--add-opens=java.base/java.nio=ALL-UNNAMED"] + xmx + [
             "-jar", path(engine), "map"] + (["-E", "reactive"] if "reactive" in engine else []) + (
             ["--dedup", "full"] if engine.endswith("-dedup") else []) + (
             ["-fd", functions] if functions else []) + [

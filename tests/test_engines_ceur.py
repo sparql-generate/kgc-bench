@@ -28,13 +28,13 @@ NO_VIEW = """@prefix rml: <http://w3id.org/rml/> .
 
 class Pins(unittest.TestCase):
     def test_pinned(self):
-        for key in ("CARML_COMMIT", "CARML_JAR_COMMIT", "CARML_VERSION", "MAPPINGWEAVER_VERSION",
+        for key in ("CARML_LIBRARY_VERSION", "CARML_JAR_COMMIT", "CARML_VERSION", "JAVA_HOME_CARML", "MAPPINGWEAVER_VERSION",
                     "MAPPINGWEAVER_COMMIT", "RMLVIEWER_VERSION", "RMLVIEWER_COMMIT",
                     "TYPHON_RML_VERSION", "TYPHON_RML_SHA256", "JBANG_VERSION", "JBANG_SHA256",
                     "CAMEL_JBANG_VERSION", "CHIMERA_VERSION"):
             self.assertTrue(VERSIONS.get(key), key)
         # the commits are full SHA-1s, not branch names
-        for key in ("CARML_COMMIT", "CARML_JAR_COMMIT", "MAPPINGWEAVER_COMMIT", "RMLVIEWER_COMMIT"):
+        for key in ("CARML_JAR_COMMIT", "MAPPINGWEAVER_COMMIT", "RMLVIEWER_COMMIT"):
             self.assertRegex(VERSIONS[key], r"^[0-9a-f]{40}$")
 
     def test_camel_jbang_pinned(self):

@@ -1,5 +1,5 @@
-From dbe07c52a262a0a63792d224f3c9769b5e1561c3 Mon Sep 17 00:00:00 2001
-From: kgc-bench <kgc-bench@invalid>
+From ea46fc788a3e0de71a61bed781af2f8ff7b458ec Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Maxime=20Lefran=C3=A7ois?= <maxime.lefrancois@emse.fr>
 Date: Sat, 28 Nov 2026 21:20:23 +0100
 Subject: [PATCH] Register FnO function implementations in the CLI
 
@@ -30,10 +30,10 @@ Test: a mapping calling grel:toUpperCase with its description.
  create mode 100644 carml-runner/src/test/resources/io/carml/jar/runner/carml-map-command-functions/people.csv
 
 diff --git a/carml-runner/pom.xml b/carml-runner/pom.xml
-index 68f8ada..6983092 100644
+index acb4092..a83630c 100644
 --- a/carml-runner/pom.xml
 +++ b/carml-runner/pom.xml
-@@ -28,6 +28,14 @@
+@@ -34,6 +34,14 @@
              <groupId>io.carml</groupId>
              <artifactId>carml-engine</artifactId>
          </dependency>
@@ -49,10 +49,10 @@ index 68f8ada..6983092 100644
              <groupId>io.carml</groupId>
              <artifactId>carml-logical-source-resolver-xpath</artifactId>
 diff --git a/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java b/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java
-index 8f3ca8f..94148ff 100644
+index f37e26d..4535e50 100644
 --- a/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java
 +++ b/carml-runner/src/main/java/io/carml/jar/runner/CarmlMapCommand.java
-@@ -43,6 +43,7 @@ import io.micrometer.prometheusmetrics.PrometheusConfig;
+@@ -48,6 +48,7 @@ import io.micrometer.prometheusmetrics.PrometheusConfig;
  import io.micrometer.prometheusmetrics.PrometheusMeterRegistry;
  import java.io.BufferedOutputStream;
  import java.io.IOException;
@@ -60,7 +60,7 @@ index 8f3ca8f..94148ff 100644
  import java.io.OutputStream;
  import java.nio.file.Files;
  import java.nio.file.Path;
-@@ -63,6 +64,7 @@ import org.eclipse.rdf4j.model.Model;
+@@ -73,6 +74,7 @@ import org.eclipse.rdf4j.model.Model;
  import org.eclipse.rdf4j.model.Statement;
  import org.eclipse.rdf4j.model.util.ModelCollector;
  import org.eclipse.rdf4j.rio.RDFFormat;
@@ -68,7 +68,7 @@ index 8f3ca8f..94148ff 100644
  import picocli.CommandLine.Command;
  import picocli.CommandLine.Mixin;
  import picocli.CommandLine.Option;
-@@ -121,6 +123,14 @@ public class CarmlMapCommand implements Callable<Integer> {
+@@ -131,6 +133,14 @@ public class CarmlMapCommand implements Callable<Integer> {
        "Raises an error if a reference expression never produces a value across all records of a logical source."})
    private boolean strict;
  
@@ -83,7 +83,7 @@ index 8f3ca8f..94148ff 100644
    @SuppressWarnings("unused")
    @Option(names = {"-E", "--evaluator"}, defaultValue = "auto", order = OptionOrder.EVALUATOR_ORDER,
        converter = EvaluatorMode.Converter.class,
-@@ -358,11 +368,45 @@ public class CarmlMapCommand implements Callable<Integer> {
+@@ -395,11 +405,45 @@ public class CarmlMapCommand implements Callable<Integer> {
        mapperBuilder.targetRouter(targetRouter);
      }
  
@@ -130,24 +130,24 @@ index 8f3ca8f..94148ff 100644
      List<Path> paths = mappingFileOptions.getGroup()
          .getMappingFiles();
 diff --git a/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java b/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java
-index 371c958..e462057 100644
+index 554df0d..c03e00b 100644
 --- a/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java
 +++ b/carml-runner/src/main/java/io/carml/jar/runner/option/OptionOrder.java
-@@ -38,6 +38,8 @@ public final class OptionOrder {
+@@ -10,6 +10,8 @@ public final class OptionOrder {
  
-   public static final int DEDUP_ORDER = 148;
+   public static final int REL_SRC_LOC_ORDER = 30;
  
-+  public static final int FUNCTION_DESCRIPTIONS_ORDER = 149;
++  public static final int FUNCTION_DESCRIPTIONS_ORDER = 35;
 +
-   public static final int METRICS_ORDER = 150;
+   public static final int OUT_FORMAT_ORDER = 40;
  
-   public static final int SOURCE_ROWS_ORDER = 200;
+   public static final int OUTPUT_ORDER = 50;
 diff --git a/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java b/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java
-index bb0d319..fb31b6f 100644
+index 6bcfb0b..e6b0b8b 100644
 --- a/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java
 +++ b/carml-runner/src/test/java/io/carml/jar/runner/CarmlMapCommandTest.java
-@@ -221,6 +221,43 @@ class CarmlMapCommandTest {
-     verify(outputHandler).outputStreamingBytes(bytesCaptor.capture(), isA(BufferedOutputStream.class));
+@@ -223,6 +223,43 @@ class CarmlMapCommandTest {
+     verify(outputHandler).outputStreamingBytes(bytesCaptor.capture(), isA(BufferedOutputStream.class), any());
    }
  
 +  @Test
@@ -159,7 +159,8 @@ index bb0d319..fb31b6f 100644
 +    var output = new StringBuilder();
 +    var collectingOutputHandler = new TestOutputHandler() {
 +      @Override
-+      public long outputStreamingBytes(@NonNull Flux<byte[]> byteFlux, @NonNull OutputStream outputStream) {
++      public long outputStreamingBytes(@NonNull Flux<byte[]> byteFlux, @NonNull OutputStream outputStream,
++          LongSupplier reportedLineCount) {
 +        byteFlux.map(bytes -> new String(bytes, StandardCharsets.UTF_8))
 +            .doOnNext(output::append)
 +            .blockLast();
@@ -182,9 +183,8 @@ index bb0d319..fb31b6f 100644
 +    int exitCode = localCommandLine.execute(args);
 +
 +    // Then
-+    assertThat(exitCode, is(0));
-+    assertThat(output.toString(),
-+        containsString("<http://example.com/venus> <http://xmlns.com/foaf/0.1/name> \"VENUS\""));
++    assertThat(exitCode).isZero();
++    assertThat(output.toString()).contains("<http://example.com/venus> <http://xmlns.com/foaf/0.1/name> \"VENUS\"");
 +  }
 +
    @Test
@@ -252,19 +252,19 @@ index 0000000..bf62e35
 +name
 +venus
 diff --git a/pom.xml b/pom.xml
-index c87deb8..853eebc 100644
+index aa2e515..4f24440 100644
 --- a/pom.xml
 +++ b/pom.xml
 @@ -58,6 +58,8 @@
-         <slf4j.version>2.0.16</slf4j.version>
-         <commons-lang3.version>3.20.0</commons-lang3.version>
-         <commons-io.version>2.18.0</commons-io.version>
+         <slf4j.version>2.0.20</slf4j.version>
+         <commons-lang3.version>3.22.0</commons-lang3.version>
+         <commons-io.version>2.22.0</commons-io.version>
 +        <grel-functions-java.version>v0.10.1</grel-functions-java.version>
 +        <idlab-functions-java.version>1.4.0</idlab-functions-java.version>
-         <system-lambda.version>1.2.1</system-lambda.version>
          <sonar.host.url>https://sonarcloud.io</sonar.host.url>
          <sonar.organization>carml</sonar.organization>
-@@ -127,6 +129,16 @@
+     </properties>
+@@ -139,6 +141,16 @@
                  <artifactId>carml-engine</artifactId>
                  <version>${carml.version}</version>
              </dependency>
@@ -281,7 +281,7 @@ index c87deb8..853eebc 100644
              <dependency>
                  <groupId>io.carml</groupId>
                  <artifactId>carml-logical-source-resolver-xpath</artifactId>
-@@ -230,6 +242,14 @@
+@@ -239,6 +251,14 @@
      </distributionManagement>
  
      <repositories>
