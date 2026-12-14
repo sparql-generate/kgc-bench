@@ -440,8 +440,10 @@ def rml_steps(engine, work, base, db=None, expects_error=False):
                           "-b", base] + (STRICT["rmlmapper"] if expects_error else []), None)], out
     if engine == "morph-kgc":
         with open(os.path.join(work, "config.ini"), "w", encoding="utf-8") as f:
-            f.write("[CONFIGURATION]\noutput_file=%s\noutput_format=N-QUADS\n\n"
-                    "[DataSource1]\nmappings=%s\n" % (out, os.path.join(work, "mapping.ttl")))
+            # base_iri: the base IRI of the case, read by Morph-KGC with the patch
+            # kgc-bench/base-iri (scripts/patches/); a release ignores the option
+            f.write("[CONFIGURATION]\noutput_file=%s\noutput_format=N-QUADS\nbase_iri=%s\n\n"
+                    "[DataSource1]\nmappings=%s\n" % (out, base, os.path.join(work, "mapping.ttl")))
             if db:
                 # Morph-KGC reads a database from its configuration, not from the mapping
                 f.write("db_url=%s\n" % db.url)
@@ -452,16 +454,19 @@ def rml_steps(engine, work, base, db=None, expects_error=False):
         # new_formulation: yes, for a mapping in the namespace of the W3C CG
         # (http://w3id.org/rml/), which it reads only so (an undocumented option
         # of its configuration file; without it, no triples map is found)
+        # base_iri: the base IRI of the case, read by SDM-RDFizer with the patch
+        # kgc-bench/base-iri (scripts/patches/); a release ignores the key and
+        # uses http://example.com/base/
         sdm = os.path.join(work, "sdm-output")
         os.makedirs(sdm, exist_ok=True)
         with open(os.path.join(work, "config.ini"), "w", encoding="utf-8") as f:
             f.write("[default]\nmain_directory: %s\n\n[datasets]\nnumber_of_datasets: 1\n"
                     "output_folder: %s\nall_in_one_file: no\nremove_duplicate: yes\n"
                     "enrichment: yes\nname: out\nordered: no\nlarge_file: false\n"
-                    "new_formulation: %s\n%s\n"
+                    "new_formulation: %s\nbase_iri: %s\n%s\n"
                     "[dataset1]\nname: out\nmapping: %s\n%s"
                     % (work, sdm, "yes" if new_rml(os.path.join(work, "mapping.ttl")) else "no",
-                       "dbType: %s\n" % db.kind if db else "",
+                       base, "dbType: %s\n" % db.kind if db else "",
                        os.path.join(work, "mapping.ttl"),
                        # a database: its configuration (SDM-RDFizer wiki, Install&Run)
                        "user: %s\npassword: %s\nhost: %s\nport: %d\ndb: %s\n" % (
@@ -575,9 +580,35 @@ def iri_sources(path):
     return len(labels)
 
 
+# Engines built with proposed patches (scripts/patched_engines.sh), never the
+# published results of a release:
+#   KGC_BENCH_PATCHES                 the names of the patches applied, recorded
+#                                     in the version column ("[patches: a, b]");
+#   KGC_BENCH_PYTHONPATH_<ENGINE>     for a Python engine (MORPH_KGC,
+#                                     SDM_RDFIZER), the directory of its patched
+#                                     installation, given to the engine's
+#                                     processes only (the harness keeps its own
+#                                     packages); a Java or binary engine is
+#                                     pointed at by KGC_BENCH_PIN_<KEY>.
+PATCHES = tuple(p.strip() for p in os.environ.get("KGC_BENCH_PATCHES", "").split(",") if p.strip())
+
+
+def engine_pythonpath(engine):
+    """The PYTHONPATH of a patched Python engine (KGC_BENCH_PYTHONPATH_<ENGINE>), or None."""
+    return os.environ.get("KGC_BENCH_PYTHONPATH_" + engine.upper().replace("-", "_")) or None
+
+
+def engine_env(engine):
+    """The environment of an RML engine's processes: the harness's, with the
+    PYTHONPATH of a patched Python engine; None (inherit) otherwise."""
+    pp = engine_pythonpath(engine)
+    return dict(os.environ, PYTHONPATH=pp) if pp else None
+
+
 def run_rml_engine(engine, case_dir, work, expects_error, base="http://example.com/", db=None):
     """An RML engine on the case's mapping, run in the directory of its sources (with
     db, the placeholders of its D2RQ source filled in)."""
+    """An RML engine on the case's mapping, run in the directory of its sources."""
     prepare_inputs(case_dir, work)
     shutil.copy(os.path.join(case_dir, "mapping.ttl"), work)
     if db:
@@ -588,14 +619,15 @@ def run_rml_engine(engine, case_dir, work, expects_error, base="http://example.c
     if "literal-sources" in DIAGNOSTIC:
         literal_sources(os.path.join(work, "mapping.ttl"))
     steps, out = rml_steps(engine, work, base, db, expects_error)
+    env = engine_env(engine)
     for cmd, stdout in steps:
         if stdout:
             with open(os.path.join(work, stdout), "w", encoding="utf-8") as f:
-                r = sandbox.run(cmd, TIMEOUT_S, cwd=work, stdout=f)
+                r = sandbox.run(cmd, TIMEOUT_S, cwd=work, env=env, stdout=f)
             if stdout == "queries.rq" and "rpt-iri-sources" in DIAGNOSTIC:
                 iri_sources(os.path.join(work, stdout))
         else:
-            r = sandbox.run(cmd, TIMEOUT_S, cwd=work)
+            r = sandbox.run(cmd, TIMEOUT_S, cwd=work, env=env)
         error = rml_error(r)
         if error:
             if expects_error:
@@ -655,12 +687,17 @@ def engine_version(engine):
             label += " [patches: %s]" % os.environ["KGC_BENCH_PATCHES"]
         return label
     if engine in ("morph-kgc", "sdm-rdfizer"):
-        # the version installed (and run), pinned in requirements.txt
+        # the version installed (and run), pinned in requirements.txt, or that
+        # of the patched installation the engine runs on
         from importlib import metadata
         pkg = {"morph-kgc": "morph-kgc", "sdm-rdfizer": "rdfizer"}[engine]
+        pp = engine_pythonpath(engine)
         try:
-            v = metadata.version(pkg)
-        except metadata.PackageNotFoundError:
+            if pp:
+                v = next(metadata.distributions(name=pkg, path=pp.split(os.pathsep))).version
+            else:
+                v = metadata.version(pkg)
+        except (metadata.PackageNotFoundError, StopIteration):
             v = "not installed"
         return {"morph-kgc": "Morph-KGC", "sdm-rdfizer": "SDM-RDFizer"}[engine] + " " + v
     return ""
@@ -710,6 +747,7 @@ def main(argv=None):
         from harness.engines import require_pysg_interpreter
         require_pysg_interpreter()
     versions = {e: engine_version(e) + ("".join(" [diagnostic: %s]" % d for d in DIAGNOSTIC)
+                                         + (" [patches: %s]" % ", ".join(PATCHES) if PATCHES else "")
                                          if e in RML_ENGINES else "") for e in args.engines}
 
     todo = []

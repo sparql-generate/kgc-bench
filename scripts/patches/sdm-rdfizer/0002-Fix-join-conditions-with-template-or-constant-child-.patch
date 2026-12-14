@@ -1,0 +1,131 @@
+From bd952a9079ba2cce8ef5e843dec43fbc82aa5c36 Mon Sep 17 00:00:00 2001
+From: Maxime <maxime.lefrancois@emse.fr>
+Date: Thu, 26 Nov 2026 21:25:38 +0100
+Subject: [PATCH 2/5] Fix join conditions with template or constant child and
+ parent maps
+
+Since 4.7.5.15, the join values of a referencing object map are made
+unique with dict.fromkeys, which fails when a child or parent map is a
+template or a constant, kept as a dict: "TypeError: unhashable type:
+'dict'" while parsing the mapping. The RML-Core test cases RMLTC0030b-f
+(kg-construct/rml-core) stop on it; 4.7.5.14 passed them.
+
+Make the values unique by equality instead.
+---
+ rdfizer/rdfizer/__init__.py          |  6 +--
+ rdfizer/rdfizer/functions.py         |  9 ++++
+ rdfizer/tests/test_join_term_maps.py | 65 ++++++++++++++++++++++++++++
+ 3 files changed, 77 insertions(+), 3 deletions(-)
+ create mode 100644 rdfizer/tests/test_join_term_maps.py
+
+diff --git a/rdfizer/rdfizer/__init__.py b/rdfizer/rdfizer/__init__.py
+index abcc14e..a08bd8f 100755
+--- a/rdfizer/rdfizer/__init__.py
++++ b/rdfizer/rdfizer/__init__.py
+@@ -3528,9 +3528,9 @@ def mapping_parser(mapping_file):
+                                 predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)][
+                                 "parents"].append(str(result_predicate_object_map.parent_value))
+                     join = False
+-                    if len(list(dict.fromkeys(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["parents"]))) == 1 and len(list(dict.fromkeys(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["childs"]))) == 1:
+-                        join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["childs"] = list(dict.fromkeys(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["childs"]))
+-                        join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["parents"] = list(dict.fromkeys(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["parents"]))
++                    if len(unique_join_values(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["parents"])) == 1 and len(unique_join_values(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["childs"])) == 1:
++                        join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["childs"] = unique_join_values(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["childs"])
++                        join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["parents"] = unique_join_values(join_predicate[predicate_map.value + " " + str(result_predicate_object_map.object_parent_triples_map)]["parents"])
+ 
+                 elif result_predicate_object_map.function is not None:
+                     #for var, val in zip(mapping_query_prepared_results.vars, result_predicate_object_map):
+diff --git a/rdfizer/rdfizer/functions.py b/rdfizer/rdfizer/functions.py
+index 7019909..7e918cb 100644
+--- a/rdfizer/rdfizer/functions.py
++++ b/rdfizer/rdfizer/functions.py
+@@ -577,6 +577,15 @@ def set_default_base(base_iri):
+ 
+ def get_default_base():
+ 	return _default_base[0]
++def unique_join_values(values):
++	"""The join values of a referencing object map without repetition, in order. A
++	child or parent map that is a template or a constant is a dict, which
++	dict.fromkeys cannot hash (RMLTC0030b-f, kg-construct/rml-core)."""
++	unique = []
++	for value in values:
++		if value not in unique:
++			unique.append(value)
++	return unique
+ 
+ def extract_base(file):
+ 	base = ""
+diff --git a/rdfizer/tests/test_join_term_maps.py b/rdfizer/tests/test_join_term_maps.py
+new file mode 100644
+index 0000000..fde7e08
+--- /dev/null
++++ b/rdfizer/tests/test_join_term_maps.py
+@@ -0,0 +1,65 @@
++"""A join condition whose child and parent maps are templates (rml:childMap,
++rml:parentMap of RML-Core; test cases RMLTC0030b-f, kg-construct/rml-core).
++
++    python -m unittest discover -s tests
++"""
++
++import os
++import tempfile
++import unittest
++
++from rdfizer import semantify
++
++MAPPING = """@prefix rml: <http://w3id.org/rml/> .
++@prefix ex: <http://example.com/ontology/> .
++
++<http://example.com/base/TriplesMap1> a rml:TriplesMap;
++  rml:logicalSource [ a rml:LogicalSource; rml:referenceFormulation rml:JSONPath; rml:iterator "$.students[*]";
++      rml:source [ a rml:RelativePathSource; rml:root rml:MappingDirectory; rml:path "student.json" ] ];
++  rml:subjectMap [ rml:template "http://example.com/student/{$.ID}" ];
++  rml:predicateObjectMap [ rml:predicate ex:practises;
++      rml:objectMap [ a rml:RefObjectMap;
++          rml:parentTriplesMap <http://example.com/base/TriplesMap2>;
++          rml:joinCondition [
++              rml:childMap [ rml:template "http://example.com/{$.Sport}" ];
++              rml:parentMap [ rml:template "http://example.com/{$.ID}" ] ] ] ] .
++
++<http://example.com/base/TriplesMap2> a rml:TriplesMap;
++  rml:logicalSource [ a rml:LogicalSource; rml:referenceFormulation rml:JSONPath; rml:iterator "$.sports[*]";
++      rml:source [ a rml:RelativePathSource; rml:root rml:MappingDirectory; rml:path "sport.json" ] ];
++  rml:subjectMap [ rml:template "http://example.com/sport/{$.ID}" ] .
++"""
++
++
++def run():
++    d = tempfile.mkdtemp()
++    with open(os.path.join(d, "student.json"), "w") as f:
++        f.write('{"students": [{"ID": 10, "Sport": 100}, {"ID": 20}]}')
++    with open(os.path.join(d, "sport.json"), "w") as f:
++        f.write('{"sports": [{"ID": 100, "Name": "Tennis"}]}')
++    with open(os.path.join(d, "mapping.ttl"), "w") as f:
++        f.write(MAPPING)
++    out = os.path.join(d, "out")
++    with open(os.path.join(d, "config.ini"), "w") as f:
++        f.write("[default]\nmain_directory: %s\n\n[datasets]\nnumber_of_datasets: 1\n"
++                "output_folder: %s\nall_in_one_file: no\nremove_duplicate: yes\nenrichment: yes\n"
++                "name: out\nordered: no\nlarge_file: false\nnew_formulation: yes\n\n"
++                "[dataset1]\nname: out\nmapping: %s\n" % (d, out, os.path.join(d, "mapping.ttl")))
++    cwd = os.getcwd()
++    os.chdir(d)
++    try:
++        semantify(os.path.join(d, "config.ini"))
++    finally:
++        os.chdir(cwd)
++    return open(os.path.join(out, "out.nt")).read()
++
++
++class JoinTermMaps(unittest.TestCase):
++    def test_template_child_and_parent_maps(self):
++        output = run()
++        self.assertIn("<http://example.com/student/10> <http://example.com/ontology/practises> "
++                      "<http://example.com/sport/100>", output)
++
++
++if __name__ == "__main__":
++    unittest.main()
+-- 
+2.43.0
+
