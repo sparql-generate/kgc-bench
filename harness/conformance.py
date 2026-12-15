@@ -159,7 +159,9 @@ def cases(suite, formats=None):
     else:
         meta = os.path.join(d, "metadata.csv")
         for r in csv.DictReader(open(meta, newline="", encoding="utf-8")):
-            fmt = r["ID"].rsplit("-", 1)[1]
+            # the format is the suffix of the case id; a case without a logical source
+            # (rml-core RMLTC0032a-d, 2026-12) has none: "-", as in the modules
+            fmt = r["ID"].rsplit("-", 1)[1] if "-" in r["ID"] else "-"
             if not formats or fmt in formats:
                 # rml-core before 2025-08 (suites of an earlier date) has no base_iri
                 # column: its expected outputs use http://example.com/base/

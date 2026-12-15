@@ -71,6 +71,22 @@ class OldRmlCore(unittest.TestCase):
             conformance.SUITES["rml-core"] = old
 
 
+    def test_case_without_logical_source(self):
+        # rml-core since 2026-12: RMLTC0032a-d have no source, and no format in their id
+        from harness import conformance
+        d = tempfile.mkdtemp()
+        os.makedirs(os.path.join(d, "RMLTC0032a"))
+        open(os.path.join(d, "metadata.csv"), "w").write(
+            "ID,title,base_iri,mapping,error\nRMLTC0032a,t,http://example.com/,mapping.ttl,false\n")
+        old = conformance.SUITES["rml-core"]
+        conformance.SUITES["rml-core"] = d
+        try:
+            self.assertEqual(conformance.cases("rml-core"),
+                             [("RMLTC0032a", "-", False, "http://example.com/")])
+        finally:
+            conformance.SUITES["rml-core"] = old
+
+
 class Diagnostics(unittest.TestCase):
     def setUp(self):
         from harness import conformance
