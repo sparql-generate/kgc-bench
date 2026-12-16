@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use kgc-bench or its results, please cite it as below."
+title: "kgc-bench"
+abstract: "A reproducible benchmark of knowledge graph construction engines (SPARQL-Generate, pysparql-generate, RML engines, SPARQL Anything, ShExML): conformance to the RML test suites under one judge, and time and peak memory on GTFS-Madrid-Bench, with every engine and suite pinned and the raw results of every run."
+type: software
+license: Apache-2.0
+version: "0.2.4"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.24449045"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24449045"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25286637"
+    description: "Version 0.2.4"
+repository-code: "https://github.com/sparql-generate/kgc-bench"
+authors:
+  - family-names: "Lefrançois"
+    given-names: "Maxime"
+    affiliation: "Mines Saint-Étienne"
+keywords:
+  - benchmark
+  - knowledge graph construction
+  - RML
+  - SPARQL-Generate
+  - GTFS-Madrid-Bench
+  - conformance
