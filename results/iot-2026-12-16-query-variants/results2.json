@@ -1,0 +1,98 @@
+[
+ {
+  "engine": "pysg",
+  "query": "translated",
+  "median_s": 4.96,
+  "runs_s": [
+   5.07,
+   4.96,
+   4.94,
+   5.03,
+   4.9
+  ]
+ },
+ {
+  "engine": "pysg",
+  "query": "no header checks",
+  "median_s": 4.87,
+  "runs_s": [
+   4.85,
+   4.87,
+   4.83,
+   5.14,
+   4.89
+  ]
+ },
+ {
+  "engine": "pysg",
+  "query": "one key graph",
+  "median_s": 4.84,
+  "runs_s": [
+   4.79,
+   4.88,
+   4.84,
+   4.84,
+   4.87
+  ]
+ },
+ {
+  "engine": "pysg",
+  "query": "all three",
+  "median_s": 4.21,
+  "runs_s": [
+   4.23,
+   4.24,
+   4.2,
+   4.21,
+   4.2
+  ]
+ },
+ {
+  "engine": "sg",
+  "query": "translated",
+  "median_s": 15.62,
+  "runs_s": [
+   15.42,
+   15.62,
+   15.3,
+   15.92,
+   15.78
+  ]
+ },
+ {
+  "engine": "sg",
+  "query": "no header checks",
+  "median_s": 16.41,
+  "runs_s": [
+   16.57,
+   16.14,
+   16.52,
+   16.41,
+   15.98
+  ]
+ },
+ {
+  "engine": "sg",
+  "query": "one key graph",
+  "median_s": 16.08,
+  "runs_s": [
+   15.43,
+   16.08,
+   16.39,
+   15.93,
+   16.15
+  ]
+ },
+ {
+  "engine": "sg",
+  "query": "all three",
+  "median_s": 13.97,
+  "runs_s": [
+   13.41,
+   13.97,
+   13.46,
+   14.0,
+   14.7
+  ]
+ }
+]

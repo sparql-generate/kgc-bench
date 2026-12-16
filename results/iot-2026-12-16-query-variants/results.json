@@ -1,0 +1,80 @@
+[
+ {
+  "engine": "pysg",
+  "query": "translated",
+  "median_s": 5.04,
+  "runs_s": [
+   4.99,
+   4.99,
+   5.04,
+   5.11,
+   5.11
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "pysg",
+  "query": "translated, ENCODE_FOR_URI only",
+  "median_s": 4.47,
+  "runs_s": [
+   4.47,
+   4.51,
+   4.48,
+   4.47,
+   4.45
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "sg",
+  "query": "translated",
+  "median_s": 15.55,
+  "runs_s": [
+   15.97,
+   15.55,
+   15.38,
+   15.47,
+   15.78
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "sg",
+  "query": "translated, ENCODE_FOR_URI only",
+  "median_s": 14.2,
+  "runs_s": [
+   14.2,
+   14.09,
+   14.05,
+   14.77,
+   14.61
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "pysg",
+  "query": "hand-written",
+  "median_s": 2.84,
+  "runs_s": [
+   2.75,
+   2.93,
+   2.84,
+   3.71,
+   2.73
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "sg",
+  "query": "hand-written",
+  "median_s": 8.94,
+  "runs_s": [
+   8.89,
+   8.85,
+   9.02,
+   8.94,
+   9.57
+  ],
+  "triples": 3959530
+ }
+]

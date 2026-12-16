@@ -1,0 +1,116 @@
+simplified 52 IRI-safe expressions
+pysg translated 0 ok 4.99 626.8 
+pysg translated 1 ok 4.991 638.3 
+pysg translated 2 ok 5.044 635.2 
+pysg translated 3 ok 5.105 631.2 
+pysg translated 4 ok 5.114 626.1 
+pysg translated, ENCODE_FOR_URI only 0 ok 4.469 647.9 
+pysg translated, ENCODE_FOR_URI only 1 ok 4.515 658.2 
+pysg translated, ENCODE_FOR_URI only 2 ok 4.482 636.3 
+pysg translated, ENCODE_FOR_URI only 3 ok 4.469 638.0 
+pysg translated, ENCODE_FOR_URI only 4 ok 4.449 668.1 
+simplified 52 IRI-safe expressions
+sg translated 0 ok 15.969 895.7 
+sg translated 1 ok 15.553 922.0 
+sg translated 2 ok 15.377 941.2 
+sg translated 3 ok 15.47 701.7 
+sg translated 4 ok 15.782 923.2 
+sg translated, ENCODE_FOR_URI only 0 ok 14.197 954.5 
+sg translated, ENCODE_FOR_URI only 1 ok 14.087 837.8 
+sg translated, ENCODE_FOR_URI only 2 ok 14.054 851.3 
+sg translated, ENCODE_FOR_URI only 3 ok 14.771 819.2 
+sg translated, ENCODE_FOR_URI only 4 ok 14.61 869.4 
+pysg hand-written 0 ok 2.751 532.8 
+pysg hand-written 1 ok 2.928 554.0 
+pysg hand-written 2 ok 2.836 538.3 
+pysg hand-written 3 ok 3.711 519.5 
+pysg hand-written 4 ok 2.734 527.5 
+sg hand-written 0 ok 8.887 1045.5 
+sg hand-written 1 ok 8.853 900.8 
+sg hand-written 2 ok 9.015 1013.2 
+sg hand-written 3 ok 8.944 962.1 
+sg hand-written 4 ok 9.567 1030.3 
+pysg same output: True only in translated: 0 only in simplified: 0
+sg same output: True only in translated: 0 only in simplified: 0
+[
+ {
+  "engine": "pysg",
+  "query": "translated",
+  "median_s": 5.04,
+  "runs_s": [
+   4.99,
+   4.99,
+   5.04,
+   5.11,
+   5.11
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "pysg",
+  "query": "translated, ENCODE_FOR_URI only",
+  "median_s": 4.47,
+  "runs_s": [
+   4.47,
+   4.51,
+   4.48,
+   4.47,
+   4.45
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "sg",
+  "query": "translated",
+  "median_s": 15.55,
+  "runs_s": [
+   15.97,
+   15.55,
+   15.38,
+   15.47,
+   15.78
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "sg",
+  "query": "translated, ENCODE_FOR_URI only",
+  "median_s": 14.2,
+  "runs_s": [
+   14.2,
+   14.09,
+   14.05,
+   14.77,
+   14.61
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "pysg",
+  "query": "hand-written",
+  "median_s": 2.84,
+  "runs_s": [
+   2.75,
+   2.93,
+   2.84,
+   3.71,
+   2.73
+  ],
+  "triples": 3959530
+ },
+ {
+  "engine": "sg",
+  "query": "hand-written",
+  "median_s": 8.94,
+  "runs_s": [
+   8.89,
+   8.85,
+   9.02,
+   8.94,
+   9.57
+  ],
+  "triples": 3959530
+ }
+]
+pysparql-generate-translated same=yes
+sg-java-translated same=yes

@@ -34,6 +34,7 @@ KG-Construct Community Group at their heads of 2026-12-16 (RML-Core 85 cases, RM
 | SDM-RDFizer and RocketRML with their patches (and FlexRML 3.1.0 with its two, before 3.2.0) | `results/iot-2026-11-29/patched/<engine>/iot-2026-11-27-v2/` | `2026-11-27-v2` (FlexRML and SDM-RDFizer at scales 1 and 10: the runs of 2026-11-27 12:00, the first of two series) |
 | RMLMapper with the fix of its issue #288 (no longer in the paper) | `results/iot-2026-11-29/patched/rmlmapper/iot-2026-11-28-v3/` | `2026-11-28-v3` |
 | Runs stopped at the time limit: triples written before the stop | `results/iot-2026-11-29/dnf-2026-11-30-dnf/` | `2026-11-30-dnf` |
+| Section 8, the complementary experiment: variants of the translated query at scale 10 (text, not the table) | `results/iot-2026-12-16-query-variants/` (its README) | `2026-12-16-iri-safe`, `2026-12-16-join-keys-headers`, `2026-12-16-terms-batches` |
 
 `perf.csv` has one row per cell: `wall_median_s` is the median of the five cold runs and
 `rss_mb` the peak memory of the fastest one; `translation_s` is the time of the translation of

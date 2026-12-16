@@ -1,0 +1,53 @@
+pysg no header checks changes: 13
+pysg one key graph changes: 9
+pysg all three changes: (52, 13, 9)
+pysg translated 0 ok 5.068 645.5 
+pysg translated 1 ok 4.962 625.4 
+pysg translated 2 ok 4.939 630.4 
+pysg translated 3 ok 5.027 654.8 
+pysg translated 4 ok 4.902 641.6 
+pysg no header checks 0 ok 4.85 621.2 
+pysg no header checks 1 ok 4.866 657.0 
+pysg no header checks 2 ok 4.827 625.8 
+pysg no header checks 3 ok 5.136 661.1 
+pysg no header checks 4 ok 4.887 660.8 
+pysg one key graph 0 ok 4.786 664.4 
+pysg one key graph 1 ok 4.883 639.3 
+pysg one key graph 2 ok 4.838 662.2 
+pysg one key graph 3 ok 4.839 630.3 
+pysg one key graph 4 ok 4.866 632.7 
+pysg all three 0 ok 4.232 655.6 
+pysg all three 1 ok 4.242 684.5 
+pysg all three 2 ok 4.202 652.0 
+pysg all three 3 ok 4.208 665.3 
+pysg all three 4 ok 4.2 669.8 
+sg no header checks changes: 13
+sg one key graph changes: 9
+sg all three changes: (52, 13, 9)
+sg translated 0 ok 15.421 901.3 
+sg translated 1 ok 15.615 834.1 
+sg translated 2 ok 15.299 1022.9 
+sg translated 3 ok 15.923 877.4 
+sg translated 4 ok 15.781 1035.7 
+sg no header checks 0 ok 16.566 931.2 
+sg no header checks 1 ok 16.135 916.9 
+sg no header checks 2 ok 16.522 943.7 
+sg no header checks 3 ok 16.406 1104.9 
+sg no header checks 4 ok 15.983 891.8 
+sg one key graph 0 ok 15.43 914.6 
+sg one key graph 1 ok 16.079 1061.4 
+sg one key graph 2 ok 16.387 928.5 
+sg one key graph 3 ok 15.926 963.0 
+sg one key graph 4 ok 16.148 908.6 
+sg all three 0 ok 13.414 1052.7 
+sg all three 1 ok 13.968 814.5 
+sg all three 2 ok 13.455 1008.6 
+sg all three 3 ok 14.003 989.6 
+sg all three 4 ok 14.7 859.4 
+[{"engine": "pysg", "query": "translated", "median_s": 4.96, "runs_s": [5.07, 4.96, 4.94, 5.03, 4.9]}, {"engine": "pysg", "query": "no header checks", "median_s": 4.87, "runs_s": [4.85, 4.87, 4.83, 5.14, 4.89]}, {"engine": "pysg", "query": "one key graph", "median_s": 4.84, "runs_s": [4.79, 4.88, 4.84, 4.84, 4.87]}, {"engine": "pysg", "query": "all three", "median_s": 4.21, "runs_s": [4.23, 4.24, 4.2, 4.21, 4.2]}, {"engine": "sg", "query": "translated", "median_s": 15.62, "runs_s": [15.42, 15.62, 15.3, 15.92, 15.78]}, {"engine": "sg", "query": "no header checks", "median_s": 16.41, "runs_s": [16.57, 16.14, 16.52, 16.41, 15.98]}, {"engine": "sg", "query": "one key graph", "median_s": 16.08, "runs_s": [15.43, 16.08, 16.39, 15.93, 16.15]}, {"engine": "sg", "query": "all three", "median_s": 13.97, "runs_s": [13.41, 13.97, 13.46, 14.0, 14.7]}]
+pysparql-generate-translated no-header-checks same=yes
+pysparql-generate-translated one-key-graph same=yes
+pysparql-generate-translated all-three same=yes
+sg-java-translated no-header-checks same=yes
+sg-java-translated one-key-graph same=yes
+sg-java-translated all-three same=yes
