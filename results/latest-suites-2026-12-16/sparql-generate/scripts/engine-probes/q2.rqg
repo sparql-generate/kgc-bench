@@ -1,0 +1,3 @@
+PREFIX fun: <http://w3id.org/sparql-generate/fn/>
+GENERATE { GRAPH ?g { <http://ex/s> <http://ex/p> "o" . } }
+WHERE { VALUES ?x { "graph1" "graph2" } BIND(fun:bnode(?x) AS ?g) }

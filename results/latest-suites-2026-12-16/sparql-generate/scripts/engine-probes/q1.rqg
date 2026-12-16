@@ -1,0 +1,3 @@
+PREFIX fun: <http://w3id.org/sparql-generate/fn/>
+GENERATE { <http://ex/s> <http://ex/ok> ?ok . <http://ex/s> <http://ex/iri> ?i . <http://ex/s> <http://ex/nonascii> ?n . <http://ex/s> <http://ex/ltgt> ?lt . }
+WHERE { BIND(IRI("http://example.com/Person/Emily Smith") AS ?i) BIND(BOUND(?i) AS ?ok) BIND(IRI("http://example.com/Person/Zoë") AS ?n) BIND(IRI("http://example.com/a<b") AS ?lt) }

@@ -1,0 +1,7 @@
+suite,case,format,error_expected,mode,engine,version,status,detail,status_strict,by_value
+rml-core,XB034d-CSV,CSV,False,translated,pysparql-generate,pysparql-generate ab9731b8b9,PASS,,PASS,
+rml-core,XB034d-CSV,CSV,False,translated,sg-java,2.6.4 (release),PASS,,PASS,
+rml-core,XB034e-CSV,CSV,False,translated,pysparql-generate,pysparql-generate ab9731b8b9,FAIL,"graph (default) differs (3 vs 8 triples); extra: _:cb13902edc11dfa19bda16197a3ee244622a85ad49ab5b361799219f16a149c9407 <http://example.com/name> ""x""; missing: _:cb170ab2d41151ab1499c167b320ad84cb2079cdfe452de89888a03bb4a924fa974 <http://example.com/name> ""x""",FAIL,
+rml-core,XB034e-CSV,CSV,False,translated,sg-java,2.6.4 (release),FAIL,"graph (default) differs (3 vs 8 triples); extra: _:cb13902edc11dfa19bda16197a3ee244622a85ad49ab5b361799219f16a149c9407 <http://example.com/name> ""x""; missing: _:cb170ab2d41151ab1499c167b320ad84cb2079cdfe452de89888a03bb4a924fa974 <http://example.com/name> ""x""",FAIL,
+rml-core,XB034f-XML,XML,False,translated,pysparql-generate,pysparql-generate ab9731b8b9,PASS,,PASS,
+rml-core,XB034f-XML,XML,False,translated,sg-java,2.6.4 (release),PASS,,PASS,

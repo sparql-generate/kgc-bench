@@ -1,10 +1,12 @@
 # Pull requests of the patches
 
 The patches in this directory fix defects of the RML engines found while running the conformance
-suites and GTFS-Madrid-Bench. Each comes with tests in the engine's own test suite. 33 of the 34
-patches were proposed upstream as pull requests from 2026-11-27. The other one, the join fix of
-SDM-RDFizer, was already in SDM-RDFizer. State on 2026-12-14: none of these changes is in a release
-of its engine yet.
+suites and GTFS-Madrid-Bench. Each comes with tests in the engine's own test suite. 35 of the 37
+patches were proposed upstream as pull requests from 2026-11-27. Of the other two, the join fix of
+SDM-RDFizer was already in SDM-RDFizer, and the self-join fix of RMLMapper (patch 0005) is
+reported in issue [#288](https://github.com/RMLio/rmlmapper-java/issues/288). State on 2026-12-16:
+FlexRML 3.2.0 (2026-12-14) includes its two pull requests; the other changes are not in a release
+of their engine yet.
 
 | Engine | Repository | Pull requests | State |
 |---|---|---|---|
@@ -18,6 +20,6 @@ of its engine yet.
 | RPT | Scaseco/R2-RML-Toolkit | [#14](https://github.com/Scaseco/R2-RML-Toolkit/pull/14) to [#17](https://github.com/Scaseco/R2-RML-Toolkit/pull/17) | open |
 | CARML | carml/carml-jar | [#451](https://github.com/carml/carml-jar/pull/451) | open |
 
-Three later fixes are also merged: Morph-KGC [#416](https://github.com/morph-kgc/morph-kgc/pull/416),
-SDM-RDFizer [#134](https://github.com/SDM-TIB/SDM-RDFizer/pull/134) and
+Three later fixes are also merged: Morph-KGC [#416](https://github.com/morph-kgc/morph-kgc/pull/416)
+(patch 0009), SDM-RDFizer [#134](https://github.com/SDM-TIB/SDM-RDFizer/pull/134) (patch 0007) and
 [#136](https://github.com/SDM-TIB/SDM-RDFizer/pull/136).

@@ -21,7 +21,8 @@ class Offline(unittest.TestCase):
         self.assertIsNone(database.case_kind("rml-test-cases", "RMLTC0001a-CSV", d))
         io = os.path.join(SUITES["rml-io"], "RMLSTC0006a")
         if os.path.isdir(io):
-            self.assertEqual(database.case_kind("rml-io", "RMLSTC0006a", io), "postgres")
+            # since rml-io ba6bf34 (pinned 2026-12-16), RMLSTC0006a names the MySQL JDBC driver
+            self.assertEqual(database.case_kind("rml-io", "RMLSTC0006a", io), "mysql")
             self.assertIsNone(database.case_kind("rml-io", "RMLSTC0001a",
                                                  os.path.join(SUITES["rml-io"], "RMLSTC0001a")))
 

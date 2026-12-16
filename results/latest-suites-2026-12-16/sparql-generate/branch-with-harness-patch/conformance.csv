@@ -1,0 +1,5 @@
+suite,case,format,error_expected,mode,engine,version,status,detail,status_strict,by_value
+rml-core,RMLTC0035a-JSON,JSON,False,translated,pysparql-generate,pysparql-generate ab9731b8b9,PASS,,PASS,
+rml-core,RMLTC0035a-JSON,JSON,False,translated,sg-java,2.6.4 (release),PASS,,PASS,
+rml-io,RMLSTC0006a,application/sql,False,translated,pysparql-generate,pysparql-generate ab9731b8b9,PASS,,PASS,
+rml-io,RMLSTC0006a,application/sql,False,translated,sg-java,2.6.4 (release),PASS,,PASS,
