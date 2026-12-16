@@ -41,5 +41,5 @@ the mapping, timed apart and added to the time of the translated rows in the pap
 `perf-runs.csv` has every run, with its peak memory and the one-minute load average before it
 (`load1`). The paper reports the median peak memory of the five runs, computed from
 `perf-runs.csv`. Over the 36 cells of the table that have five runs, the range of the five times
-(maximum minus minimum) is at most 10% of their median in 29 cells, and at most 27% in all
+(maximum minus minimum) is at most 10% of their median in 29 cells, and at most 26% in all
 (FlexRML 3.2.0 at scale 1: 0.134 to 0.173 s).
