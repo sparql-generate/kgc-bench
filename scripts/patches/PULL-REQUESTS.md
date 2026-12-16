@@ -5,8 +5,9 @@ suites and GTFS-Madrid-Bench. Each comes with tests in the engine's own test sui
 patches were proposed upstream as pull requests from 2026-11-27. Of the other two, the join fix of
 SDM-RDFizer was already in SDM-RDFizer, and the self-join fix of RMLMapper (patch 0005) is
 reported in issue [#288](https://github.com/RMLio/rmlmapper-java/issues/288). State on 2026-12-16:
-FlexRML 3.2.0 (2026-12-14) includes its two pull requests; the other changes are not in a release
-of their engine yet.
+FlexRML 3.2.0 (2026-12-14) includes its two pull requests. The tag v0.1.4 of BURP (2026-12-15)
+includes its two, but v0.1.4 is not published yet (no GitHub release, not on Maven Central). The
+other changes are not in a release of their engine yet.
 
 | Engine | Repository | Pull requests | State |
 |---|---|---|---|
@@ -18,7 +19,7 @@ of their engine yet.
 | RMLStreamer | RMLio/RMLStreamer | [#64](https://github.com/RMLio/RMLStreamer/pull/64) | open |
 | RocketRML | semantifyit/RocketRML | [#49](https://github.com/semantifyit/RocketRML/pull/49) to [#54](https://github.com/semantifyit/RocketRML/pull/54) | open |
 | RPT | Scaseco/R2-RML-Toolkit | [#14](https://github.com/Scaseco/R2-RML-Toolkit/pull/14) to [#17](https://github.com/Scaseco/R2-RML-Toolkit/pull/17) | open |
-| CARML | carml/carml-jar | [#451](https://github.com/carml/carml-jar/pull/451) | open |
+| CARML | carml/carml-jar | [#451](https://github.com/carml/carml-jar/pull/451) | merged (2026-12-14) |
 
 Three later fixes are also merged: Morph-KGC [#416](https://github.com/morph-kgc/morph-kgc/pull/416)
 (patch 0009), SDM-RDFizer [#134](https://github.com/SDM-TIB/SDM-RDFizer/pull/134) (patch 0007) and
