@@ -23,7 +23,7 @@ PASS / FAIL / N/A per suite (all tracks):
 | burp BURP 0.1.3 | rml | 24 / 93 / 0 | 80 / 5 / 0 | 69 / 7 / 0 | 17 / 5 / 0 | 35 / 0 / 0 | 1 / 17 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
 | carml CARML 1.5.0 | rml | 96 / 21 / 0 | 82 / 3 / 0 | 61 / 15 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 71 / 109 / 0 |
 | carml-reactive CARML-reactive 1.5.0 | rml | 93 / 24 / 0 | 82 / 3 / 0 | 61 / 15 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 39 / 141 / 0 |
-| flexrml FlexRML 3.1.0 | rml | 84 / 33 / 0 | 80 / 5 / 0 | 11 / 65 / 0 | 17 / 5 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| flexrml FlexRML 3.2.0 | rml | 111 / 6 / 0 | 80 / 5 / 0 | 17 / 59 / 0 | 21 / 1 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
 | mappingweaver MappingWeaver-java 0.3.0 | rml | 76 / 41 / 0 | 75 / 10 / 0 | 21 / 55 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 26 / 15 / 0 | 42 / 138 / 0 |
 | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | rml | 76 / 41 / 0 | 75 / 10 / 0 | 21 / 55 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
 | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | rml | 117 / 0 / 0 | 50 / 35 / 0 | 18 / 58 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 21 / 20 / 0 | 165 / 15 / 0 |
@@ -56,36 +56,36 @@ Per track:
 | rml-test-cases | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 28 | 11 | 0 | 0 |
 | rml-test-cases | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 26 | 14 | 0 | 0 |
 | rml-test-cases | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 22 | 16 | 0 | 0 |
-| rml-test-cases | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 28 | 11 | 0 | 0 |
-| rml-test-cases | CSV | rml | burp BURP 0.1.3 | 8 | 31 | 0 | 0 |
-| rml-test-cases | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 28 | 11 | 0 | 0 |
 | rml-test-cases | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 39 | 0 | 0 | 0 |
 | rml-test-cases | CSV | rml | rocketrml RocketRML 3.0.0 | 31 | 8 | 0 | 0 |
-| rml-test-cases | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 35 | 4 | 0 | 0 |
-| rml-test-cases | CSV | rml | flexrml FlexRML 3.1.0 | 28 | 11 | 0 | 0 |
-| rml-test-cases | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 38 | 1 | 0 | 0 |
+| rml-test-cases | CSV | rml | burp BURP 0.1.3 | 8 | 31 | 0 | 0 |
+| rml-test-cases | CSV | rml | flexrml FlexRML 3.2.0 | 37 | 2 | 0 | 0 |
 | rml-test-cases | CSV | rml | carml CARML 1.5.0 | 35 | 4 | 0 | 0 |
+| rml-test-cases | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 35 | 4 | 0 | 0 |
 | rml-test-cases | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 33 | 0 | 0 |
-| rml-test-cases | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 34 | 0 | 0 |
-| rml-test-cases | JSON | rml | burp BURP 0.1.3 | 8 | 32 | 0 | 0 |
-| rml-test-cases | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 21 | 19 | 0 | 0 |
-| rml-test-cases | JSON | rml | rocketrml RocketRML 3.0.0 | 32 | 8 | 0 | 0 |
+| rml-test-cases | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 38 | 1 | 0 | 0 |
 | rml-test-cases | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 24 | 16 | 0 | 0 |
-| rml-test-cases | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 39 | 1 | 0 | 0 |
-| rml-test-cases | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | burp BURP 0.1.3 | 8 | 32 | 0 | 0 |
 | rml-test-cases | JSON | rml | carml CARML 1.5.0 | 27 | 13 | 0 | 0 |
+| rml-test-cases | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 34 | 0 | 0 |
+| rml-test-cases | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 39 | 1 | 0 | 0 |
+| rml-test-cases | JSON | rml | flexrml FlexRML 3.2.0 | 38 | 2 | 0 | 0 |
 | rml-test-cases | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 40 | 0 | 0 | 0 |
-| rml-test-cases | JSON | rml | flexrml FlexRML 3.1.0 | 29 | 11 | 0 | 0 |
-| rml-test-cases | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 27 | 11 | 0 | 0 |
-| rml-test-cases | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 37 | 1 | 0 | 0 |
-| rml-test-cases | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | JSON | rml | rocketrml RocketRML 3.0.0 | 32 | 8 | 0 | 0 |
 | rml-test-cases | XML | rml | carml CARML 1.5.0 | 34 | 4 | 0 | 0 |
+| rml-test-cases | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 32 | 0 | 0 |
+| rml-test-cases | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 37 | 1 | 0 | 0 |
+| rml-test-cases | XML | rml | burp BURP 0.1.3 | 8 | 30 | 0 | 0 |
+| rml-test-cases | XML | rml | flexrml FlexRML 3.2.0 | 36 | 2 | 0 | 0 |
 | rml-test-cases | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 38 | 0 | 0 | 0 |
 | rml-test-cases | XML | rml | rocketrml RocketRML 3.0.0 | 30 | 8 | 0 | 0 |
 | rml-test-cases | XML | rml | carml-reactive CARML-reactive 1.5.0 | 34 | 4 | 0 | 0 |
-| rml-test-cases | XML | rml | flexrml FlexRML 3.1.0 | 27 | 11 | 0 | 0 |
-| rml-test-cases | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 32 | 0 | 0 |
-| rml-test-cases | XML | rml | burp BURP 0.1.3 | 8 | 30 | 0 | 0 |
 | rml-test-cases | CSV | translated | SPARQL-Generate 2.6.4 (release) | 39 | 0 | 0 | 0 |
 | rml-test-cases | JSON | translated | SPARQL-Generate 2.6.4 (release) | 40 | 0 | 0 | 0 |
 | rml-test-cases | XML | translated | SPARQL-Generate 2.6.4 (release) | 38 | 0 | 0 | 0 |
@@ -109,26 +109,26 @@ Per track:
 | rml-core | JSON | rml | RMLMapper 8.1.0 | 48 | 33 | 0 | 0 |
 | rml-core | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 2 | 2 | 0 | 0 |
 | rml-core | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 63 | 18 | 0 | 0 |
-| rml-core | - | rml | burp BURP 0.1.3 | 2 | 2 | 0 | 0 |
-| rml-core | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 2 | 0 | 0 |
-| rml-core | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 2 | 0 | 0 |
-| rml-core | - | rml | rocketrml RocketRML 3.0.0 | 2 | 2 | 0 | 0 |
 | rml-core | - | rml | carml-reactive CARML-reactive 1.5.0 | 4 | 0 | 0 | 0 |
-| rml-core | - | rml | flexrml FlexRML 3.1.0 | 2 | 2 | 0 | 0 |
 | rml-core | - | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 2 | 0 | 0 |
 | rml-core | - | rml | carml CARML 1.5.0 | 4 | 0 | 0 | 0 |
-| rml-core | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 2 | 0 | 0 |
 | rml-core | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | burp BURP 0.1.3 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | flexrml FlexRML 3.2.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | rocketrml RocketRML 3.0.0 | 2 | 2 | 0 | 0 |
 | rml-core | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 36 | 45 | 0 | 0 |
+| rml-core | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 17 | 64 | 0 | 0 |
 | rml-core | JSON | rml | burp BURP 0.1.3 | 78 | 3 | 0 | 0 |
-| rml-core | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 73 | 8 | 0 | 0 |
-| rml-core | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 73 | 8 | 0 | 0 |
+| rml-core | JSON | rml | flexrml FlexRML 3.2.0 | 78 | 3 | 0 | 0 |
+| rml-core | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 48 | 33 | 0 | 0 |
 | rml-core | JSON | rml | rocketrml RocketRML 3.0.0 | 16 | 65 | 0 | 0 |
 | rml-core | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 78 | 3 | 0 | 0 |
-| rml-core | JSON | rml | flexrml FlexRML 3.1.0 | 78 | 3 | 0 | 0 |
-| rml-core | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 17 | 64 | 0 | 0 |
 | rml-core | JSON | rml | carml CARML 1.5.0 | 78 | 3 | 0 | 0 |
-| rml-core | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 48 | 33 | 0 | 0 |
+| rml-core | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 73 | 8 | 0 | 0 |
+| rml-core | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 73 | 8 | 0 | 0 |
 | rml-core | - | translated | SPARQL-Generate 2.6.4 (release) | 4 | 0 | 0 | 0 |
 | rml-core | JSON | translated | SPARQL-Generate 2.6.4 (release) | 81 | 0 | 0 | 0 |
 | rml-core | - | translated | pysparql-generate ab9731b8b9 | 4 | 0 | 0 | 0 |
@@ -165,56 +165,56 @@ Per track:
 | rml-io | NT | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 2 | 0 | 0 |
 | rml-io | application/sql | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 0 | 0 | 0 |
-| rml-io | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 7 | 0 | 0 |
-| rml-io | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
-| rml-io | CSV | rml | carml CARML 1.5.0 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 5 | 0 | 0 |
+| rml-io | CSV | rml | burp BURP 0.1.3 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | flexrml FlexRML 3.2.0 | 5 | 4 | 0 | 0 |
 | rml-io | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 4 | 5 | 0 | 0 |
 | rml-io | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 7 | 0 | 0 |
 | rml-io | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 9 | 0 | 0 | 0 |
-| rml-io | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 9 | 0 | 0 |
-| rml-io | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 5 | 0 | 0 |
-| rml-io | CSV | rml | burp BURP 0.1.3 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 7 | 0 | 0 |
+| rml-io | CSV | rml | carml CARML 1.5.0 | 9 | 0 | 0 | 0 |
 | rml-io | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 5 | 4 | 0 | 0 |
-| rml-io | JSON | rml | flexrml FlexRML 3.1.0 | 11 | 52 | 0 | 0 |
-| rml-io | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 59 | 0 | 0 |
-| rml-io | JSON | rml | burp BURP 0.1.3 | 57 | 6 | 0 | 0 |
-| rml-io | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 49 | 0 | 0 |
-| rml-io | JSON | rml | rocketrml RocketRML 3.0.0 | 1 | 62 | 0 | 0 |
-| rml-io | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 62 | 0 | 0 |
-| rml-io | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 49 | 0 | 0 |
-| rml-io | JSON | rml | carml CARML 1.5.0 | 50 | 13 | 0 | 0 |
-| rml-io | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 12 | 51 | 0 | 0 |
+| rml-io | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
 | rml-io | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 50 | 13 | 0 | 0 |
-| rml-io | NT | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | burp BURP 0.1.3 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | JSON | rml | carml CARML 1.5.0 | 50 | 13 | 0 | 0 |
+| rml-io | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 49 | 0 | 0 |
+| rml-io | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 49 | 0 | 0 |
+| rml-io | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 59 | 0 | 0 |
+| rml-io | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 62 | 0 | 0 |
+| rml-io | JSON | rml | burp BURP 0.1.3 | 57 | 6 | 0 | 0 |
+| rml-io | JSON | rml | flexrml FlexRML 3.2.0 | 12 | 51 | 0 | 0 |
+| rml-io | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 12 | 51 | 0 | 0 |
+| rml-io | JSON | rml | rocketrml RocketRML 3.0.0 | 1 | 62 | 0 | 0 |
 | rml-io | NT | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
-| rml-io | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 2 | 0 | 0 |
-| rml-io | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 0 | 0 | 0 |
+| rml-io | NT | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | burp BURP 0.1.3 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | flexrml FlexRML 3.2.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | XML | rml | burp BURP 0.1.3 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | flexrml FlexRML 3.2.0 | 0 | 2 | 0 | 0 |
 | rml-io | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
 | rml-io | XML | rml | rocketrml RocketRML 3.0.0 | 0 | 2 | 0 | 0 |
 | rml-io | XML | rml | carml-reactive CARML-reactive 1.5.0 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | flexrml FlexRML 3.1.0 | 0 | 2 | 0 | 0 |
 | rml-io | XML | rml | carml CARML 1.5.0 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 2 | 0 | 0 |
-| rml-io | XML | rml | burp BURP 0.1.3 | 2 | 0 | 0 | 0 |
 | rml-io | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 0 | 0 | 0 |
-| rml-io | application/sql | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
-| rml-io | application/sql | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
-| rml-io | application/sql | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
-| rml-io | application/sql | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
-| rml-io | application/sql | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | application/sql | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | application/sql | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | application/sql | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | application/sql | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 2 | 0 | 0 |
 | rml-io | application/sql | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-io | application/sql | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-io | application/sql | rml | flexrml FlexRML 3.2.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
+| rml-io | application/sql | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
 | rml-io | CSV | translated | SPARQL-Generate 2.6.4 (release) | 9 | 0 | 0 | 0 |
 | rml-io | JSON | translated | SPARQL-Generate 2.6.4 (release) | 63 | 0 | 0 | 0 |
 | rml-io | NT | translated | SPARQL-Generate 2.6.4 (release) | 0 | 1 | 0 | 0 |
@@ -237,26 +237,26 @@ Per track:
 | rml-fnml | CSV | rml | RMLMapper 8.1.0 | 5 | 15 | 0 | 0 |
 | rml-fnml | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 16 | 4 | 0 | 0 |
+| rml-fnml | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | carml CARML 1.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | burp BURP 0.1.3 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | rocketrml RocketRML 3.0.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | carml CARML 1.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | flexrml FlexRML 3.2.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | flexrml FlexRML 3.1.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | CSV | rml | rocketrml RocketRML 3.0.0 | 4 | 16 | 0 | 0 |
-| rml-fnml | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 6 | 14 | 0 | 0 |
-| rml-fnml | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 5 | 15 | 0 | 0 |
-| rml-fnml | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 18 | 2 | 0 | 0 |
-| rml-fnml | CSV | rml | carml CARML 1.5.0 | 6 | 14 | 0 | 0 |
+| rml-fnml | - | rml | rocketrml RocketRML 3.0.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 15 | 0 | 0 |
-| rml-fnml | CSV | rml | flexrml FlexRML 3.1.0 | 16 | 4 | 0 | 0 |
-| rml-fnml | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 16 | 0 | 0 |
+| rml-fnml | CSV | rml | rocketrml RocketRML 3.0.0 | 4 | 16 | 0 | 0 |
 | rml-fnml | CSV | rml | burp BURP 0.1.3 | 16 | 4 | 0 | 0 |
+| rml-fnml | CSV | rml | flexrml FlexRML 3.2.0 | 20 | 0 | 0 | 0 |
+| rml-fnml | CSV | rml | carml CARML 1.5.0 | 6 | 14 | 0 | 0 |
 | rml-fnml | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 18 | 2 | 0 | 0 |
+| rml-fnml | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 18 | 2 | 0 | 0 |
+| rml-fnml | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 6 | 14 | 0 | 0 |
+| rml-fnml | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 16 | 0 | 0 |
+| rml-fnml | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 5 | 15 | 0 | 0 |
 | rml-fnml | - | translated | SPARQL-Generate 2.6.4 (release) | 2 | 0 | 0 | 0 |
 | rml-fnml | CSV | translated | SPARQL-Generate 2.6.4 (release) | 20 | 0 | 0 | 0 |
 | rml-fnml | - | translated | pysparql-generate ab9731b8b9 | 2 | 0 | 0 | 0 |
@@ -267,16 +267,16 @@ Per track:
 | rml-cc | JSON | rml | Morph-KGC 2.10.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | RMLMapper 8.1.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 34 | 1 | 0 | 0 |
+| rml-cc | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | carml CARML 1.5.0 | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | burp BURP 0.1.3 | 35 | 0 | 0 | 0 |
-| rml-cc | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | carml CARML 1.5.0 | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | flexrml FlexRML 3.2.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 31 | 4 | 0 | 0 |
-| rml-cc | JSON | rml | flexrml FlexRML 3.1.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | translated | SPARQL-Generate 2.6.4 (release) | 35 | 0 | 0 | 0 |
 | rml-cc | JSON | translated | pysparql-generate ab9731b8b9 | 35 | 0 | 0 | 0 |
 | rml-star | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 18 | 0 |
@@ -285,16 +285,16 @@ Per track:
 | rml-star | CSV | rml | Morph-KGC 2.10.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | RMLMapper 8.1.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 18 | 0 | 0 | 0 |
-| rml-star | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | burp BURP 0.1.3 | 1 | 17 | 0 | 0 |
-| rml-star | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | carml CARML 1.5.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | flexrml FlexRML 3.2.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 18 | 0 | 0 |
-| rml-star | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | burp BURP 0.1.3 | 1 | 17 | 0 | 0 |
+| rml-star | CSV | rml | carml CARML 1.5.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | translated | SPARQL-Generate 2.6.4 (release) | 18 | 0 | 0 | 0 |
 | rml-star | CSV | translated | pysparql-generate ab9731b8b9 | 18 | 0 | 0 | 0 |
 | rml-lv | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
@@ -315,36 +315,36 @@ Per track:
 | rml-lv | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 3 | 0 | 0 | 0 |
 | rml-lv | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 35 | 2 | 0 | 0 |
-| rml-lv | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | carml CARML 1.5.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | rocketrml RocketRML 3.0.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | flexrml FlexRML 3.1.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | carml CARML 1.5.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | flexrml FlexRML 3.2.0 | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 3 | 0 | 0 |
 | rml-lv | CSV | rml | burp BURP 0.1.3 | 3 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 2 | 0 | 0 |
-| rml-lv | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | flexrml FlexRML 3.2.0 | 0 | 3 | 0 | 0 |
+| rml-lv | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 2 | 0 | 0 |
 | rml-lv | CSV | rml | rocketrml RocketRML 3.0.0 | 0 | 3 | 0 | 0 |
 | rml-lv | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 3 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 3 | 0 | 0 |
 | rml-lv | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 3 | 0 | 0 |
 | rml-lv | CSV | rml | carml CARML 1.5.0 | 3 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 2 | 0 | 0 |
+| rml-lv | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 2 | 0 | 0 |
+| rml-lv | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 3 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | burp BURP 0.1.3 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | flexrml FlexRML 3.2.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 19 | 18 | 0 | 0 |
 | rml-lv | JSON | rml | rocketrml RocketRML 3.0.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 37 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | flexrml FlexRML 3.1.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | carml CARML 1.5.0 | 37 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 9 | 28 | 0 | 0 |
-| rml-lv | JSON | rml | burp BURP 0.1.3 | 37 | 0 | 0 | 0 |
 | rml-lv | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 24 | 13 | 0 | 0 |
-| rml-lv | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 9 | 28 | 0 | 0 |
 | rml-lv | - | translated | SPARQL-Generate 2.6.4 (release) | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | translated | SPARQL-Generate 2.6.4 (release) | 3 | 0 | 0 | 0 |
 | rml-lv | JSON | translated | SPARQL-Generate 2.6.4 (release) | 37 | 0 | 0 | 0 |
@@ -369,33 +369,33 @@ Per track:
 | rml-test-cases-sql | MySQL | rml | SDM-RDFizer 4.7.5.15.4.1 | 32 | 28 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | SDM-RDFizer 4.7.5.15.4.1 | 30 | 30 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | SDM-RDFizer 4.7.5.15.4.1 | 15 | 45 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | flexrml FlexRML 3.2.0 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 55 | 5 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | rmlstreamer RMLStreamer 2.5.0 | 12 | 48 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | carml CARML 1.5.0 | 51 | 9 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 54 | 6 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | flexrml FlexRML 3.2.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | carml CARML 1.5.0 | 51 | 9 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rmlstreamer RMLStreamer 2.5.0 | 12 | 48 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | flexrml FlexRML 3.2.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 56 | 4 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 56 | 4 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | MySQL | translated | SPARQL-Generate 2.6.4 (release) | 59 | 1 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | translated | SPARQL-Generate 2.6.4 (release) | 57 | 3 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | translated | SPARQL-Generate 2.6.4 (release) | 58 | 2 | 0 | 0 |
@@ -2302,37 +2302,10 @@ Per track:
 
 </details>
 
-<details><summary>Failures of flexrml FlexRML 3.1.0 (<code>flexrml</code>): 342</summary>
+<details><summary>Failures of flexrml FlexRML 3.2.0 (<code>flexrml</code>): 305</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-test-cases | RMLTC0002a-CSV | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
-| rml-test-cases | RMLTC0002a-JSON | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
-| rml-test-cases | RMLTC0002a-XML | rml | graph (default) differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLSchema#in |
-| rml-test-cases | RMLTC0007c-CSV | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
-| rml-test-cases | RMLTC0007c-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
-| rml-test-cases | RMLTC0007c-XML | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
-| rml-test-cases | RMLTC0007d-CSV | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
-| rml-test-cases | RMLTC0007d-JSON | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
-| rml-test-cases | RMLTC0007d-XML | rml | graph (default) differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http://www.w3.org/2001/XMLS |
-| rml-test-cases | RMLTC0007e-CSV | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007e-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007e-XML | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007f-CSV | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007f-JSON | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0007f-XML | rml | graph http://example.com/PersonGraph differs (3 vs 3 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus> <http://example.com/id> "10"^^<http:/ |
-| rml-test-cases | RMLTC0008a-CSV | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
-| rml-test-cases | RMLTC0008a-JSON | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
-| rml-test-cases | RMLTC0008a-XML | rml | graph http://example.com/graph/Student/10/Venus%20Williams differs (4 vs 4 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <htt |
-| rml-test-cases | RMLTC0008b-CSV | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
-| rml-test-cases | RMLTC0008b-JSON | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
-| rml-test-cases | RMLTC0008b-XML | rml | graph (default) differs (5 vs 5 triples, 1 and 1 apart); extra: <http://example.com/Student/10/Venus%20Williams> <http://example.com/id> "10"^^<http://www.w3.or |
-| rml-test-cases | RMLTC0011b-CSV | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
-| rml-test-cases | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
-| rml-test-cases | RMLTC0011b-XML | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"^^<http://www.w3.org/2001/XMLSchem |
-| rml-test-cases | RMLTC0012a-CSV | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
-| rml-test-cases | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
-| rml-test-cases | RMLTC0012a-XML | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/2001/XMLSchema#integer>; missing: _:cb0 <http://exam |
 | rml-test-cases | RMLTC0019b-CSV | rml | error (exit code 1):  |
 | rml-test-cases | RMLTC0019b-JSON | rml | error (exit code 1):  |
 | rml-test-cases | RMLTC0019b-XML | rml | error (exit code 1):  |
@@ -2342,25 +2315,19 @@ Per track:
 | rml-core | RMLTC0027b-JSON | rml | no error raised |
 | rml-core | RMLTC0032a | rml | error (exit code 1): Error: No logical source found for TriplesMap. |
 | rml-core | RMLTC0032d | rml | error (exit code 1): Error: No logical source found for TriplesMap. |
-| rml-core | RMLTC0034d-JSON | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <dt3fav/17973791346610B08f_unq_dmbvef_B08fA01fA01fB08f_t_HHQfJJ9WGGbfFFNbC997A01fC997G |
+| rml-core | RMLTC0034d-JSON | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <dt3fav/17974013985210B08f_nou_ownfA01f_efw_hjuivc_dpn_tqbsrm_hfofsbuf_lhd_cfodi_sftvm |
 | rml-core | RMLTC0035a-JSON | rml | error (exit code 1):  |
 | rml-io | RMLSTC0001b | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002b | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002c | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002d | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002e | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
-| rml-io | RMLSTC0003 | rml | error (exit code 1): Error: Unsupported reference formulation for source '<work>/flexrml/rml/rml-io/RMLSTC0003/Friends.nt': http://www.w3.org/ns/formats/SPARQL_ |
-| rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 5 and 7 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
-| rml-io | RMLSTC0004b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
-| rml-io | RMLSTC0004c | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0003 | rml | error (exit code 1): or source '<work>/flexrml/rml/rml-io/RMLSTC0003/Friends.nt': http://www.w3.org/ns/formats/SPARQL_Results_CSV |
+| rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
 | rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0006a | rml | error (exit code 1): Error: No logical source path found. |
-| rml-io | RMLSTC0006b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
-| rml-io | RMLSTC0007b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLSTC0007c | rml | error (exit code 139):  |
 | rml-io | RMLSTC0007d | rml | error (exit code 1): Error: Unsupported reference formulation for source '<work>/flexrml/rml/rml-io/RMLSTC0007d/Friends.xml': b3 |
-| rml-io | RMLSTC0008b | rml | graph (default) differs (12 vs 12 triples, 1 and 1 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "37"^^<http://www.w3.org/2001/XMLSchema |
-| rml-io | RMLSTC0009a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLSTC0010a | rml | no error raised |
 | rml-io | RMLSTC0010b | rml | no error raised |
 | rml-io | RMLSTC0012b | rml | error (exit code 1): Error: Attribute not found: '../@id' |
@@ -2409,10 +2376,6 @@ Per track:
 | rml-io | RMLTTC0006d | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0006e | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0007a | rml | different named graphs: got ['None'], expected [] |
-| rml-fnml | RMLFNMLTC0003-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
-| rml-fnml | RMLFNMLTC0011-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
-| rml-fnml | RMLFNMLTC0031-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
-| rml-fnml | RMLFNMLTC0061-CSV | rml | error (exit code 1): Unsupported parameter for function ==FUNC==TO_UPPER_CASE_URL: https://w3id.org/imec/idlab/function#_str Error: Function resolution failed. |
 | rml-fnml | RMLFNMLTC0200 | rml | error (exit code 1): Error: No logical source found for TriplesMap. |
 | rml-cc | RMLTC-CC-0001-Alt | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
 | rml-cc | RMLTC-CC-0001-Bag | rml | error (exit code 1): Error: Could not open JSON source: B738439 |
