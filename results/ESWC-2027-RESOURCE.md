@@ -30,8 +30,9 @@ KG-Construct Community Group at their heads of 2026-12-16 (RML-Core 85 cases, RM
 | SPARQL-Generate 2.6.4, hand-written | `results/iot-2026-11-29/` | `2026-11-29-latest` (the runs of 2026-11-29 09:00 at scales 1 and 10, the first of its two series) |
 | pysparql-generate 0.4.5, hand-written; RPT 2.0.0-rc8 | `results/iot-2026-12-14/` | `2026-12-14-releases` (RPT at scale 1: `2026-12-14-releases-rpt1`) |
 | Morph-KGC (32 and 4 processes), RMLMapper, BURP, RMLStreamer, ShExML, SPARQL Anything | `results/iot-2026-11-27-table4/kgc-bench/results/` | `2026-11-27-table4` |
-| FlexRML, SDM-RDFizer and RocketRML with their patches | `results/iot-2026-11-29/patched/<engine>/iot-2026-11-27-v2/` | `2026-11-27-v2` (FlexRML and SDM-RDFizer at scales 1 and 10: the runs of 2026-11-27 12:00, the first of two series) |
-| RMLMapper with the fix of its issue #288 (table caption) | `results/iot-2026-11-29/patched/rmlmapper/iot-2026-11-28-v3/` | `2026-11-28-v3` |
+| FlexRML 3.2.0, the release that includes its two patches | `results/iot-2026-12-16b/` | `2026-12-16-flexrml-3.2.0` |
+| SDM-RDFizer and RocketRML with their patches (and FlexRML 3.1.0 with its two, before 3.2.0) | `results/iot-2026-11-29/patched/<engine>/iot-2026-11-27-v2/` | `2026-11-27-v2` (FlexRML and SDM-RDFizer at scales 1 and 10: the runs of 2026-11-27 12:00, the first of two series) |
+| RMLMapper with the fix of its issue #288 (no longer in the paper) | `results/iot-2026-11-29/patched/rmlmapper/iot-2026-11-28-v3/` | `2026-11-28-v3` |
 | Runs stopped at the time limit: triples written before the stop | `results/iot-2026-11-29/dnf-2026-11-30-dnf/` | `2026-11-30-dnf` |
 
 `perf.csv` has one row per cell: `wall_median_s` is the median of the five cold runs and
@@ -40,5 +41,5 @@ the mapping, timed apart and added to the time of the translated rows in the pap
 `perf-runs.csv` has every run, with its peak memory and the one-minute load average before it
 (`load1`). The paper reports the median peak memory of the five runs, computed from
 `perf-runs.csv`. Over the 36 cells of the table that have five runs, the range of the five times
-(maximum minus minimum) is at most 10% of their median in 29 cells, and at most 21% in all
-(FlexRML at scale 1: 0.139 to 0.170 s).
+(maximum minus minimum) is at most 10% of their median in 29 cells, and at most 27% in all
+(FlexRML 3.2.0 at scale 1: 0.134 to 0.173 s).
