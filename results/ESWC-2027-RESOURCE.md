@@ -2,7 +2,7 @@
 
 The paper "SPARQL-Generate 2: Language, Engines and Tooling for Knowledge Graph and Text
 Generation" (ESWC 2027 Resources Track) reports the results below, all taken from the raw files
-of this release (kgc-bench 0.2.3). The folders `results/iot-*` are the results directories of the
+of release 0.2.4 of kgc-bench. The folders `results/iot-*` are the results directories of the
 dedicated server (Intel Xeon E-2146G, 6 cores, 12 threads, one campaign at a time) as fetched on
 the date in their name. A fetch also copies the results fetched before it, hence nested copies
 such as `results/iot-2026-11-29/iot-2026-11-27-table4/`: the paths below are those the paper
@@ -29,7 +29,7 @@ KG-Construct Community Group at their heads of 2026-12-16 (RML-Core 85 cases, RM
 | SPARQL-Generate 2.6.4 and pysparql-generate 0.4.5, translated by rml-to-sparql-generate 0.5.5 | `results/iot-2026-12-16/` | `2026-12-16-translator-0.5.5` |
 | SPARQL-Generate 2.6.4, hand-written | `results/iot-2026-11-29/` | `2026-11-29-latest` (the runs of 2026-11-29 09:00 at scales 1 and 10, the first of its two series) |
 | pysparql-generate 0.4.5, hand-written; RPT 2.0.0-rc8 | `results/iot-2026-12-14/` | `2026-12-14-releases` (RPT at scale 1: `2026-12-14-releases-rpt1`) |
-| Morph-KGC (32 and 4 processes), RMLMapper, BURP, RMLStreamer, ShExML, SPARQL Anything | `results/iot-2026-11-27-table4/kgc-bench/results/` | `2026-11-27-table4` |
+| Morph-KGC (24 processes, its default on this 12-thread server, and 4), RMLMapper, BURP, RMLStreamer, ShExML, SPARQL Anything | `results/iot-2026-11-27-table4/kgc-bench/results/` | `2026-11-27-table4` |
 | FlexRML 3.2.0, the release that includes its two patches | `results/iot-2026-12-16b/` | `2026-12-16-flexrml-3.2.0` |
 | SDM-RDFizer and RocketRML with their patches (and FlexRML 3.1.0 with its two, before 3.2.0) | `results/iot-2026-11-29/patched/<engine>/iot-2026-11-27-v2/` | `2026-11-27-v2` (FlexRML and SDM-RDFizer at scales 1 and 10: the runs of 2026-11-27 12:00, the first of two series) |
 | RMLMapper with the fix of its issue #288 (no longer in the paper) | `results/iot-2026-11-29/patched/rmlmapper/iot-2026-11-28-v3/` | `2026-11-28-v3` |
