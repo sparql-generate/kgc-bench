@@ -10,26 +10,26 @@ PASS / FAIL / N/A per suite (all tracks):
 
 | engine | mode | rml-test-cases | rml-core | rml-io | rml-fnml | rml-cc | rml-star | rml-lv | rml-test-cases-sql |
 |---|---|---|---|---|---|---|---|---|---|
-| SPARQL-Generate 2.6.4 (release) | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
-| SPARQL-Generate 2.6.4 (release) | translated | 117 / 0 / 0 | 76 / 0 / 0 | 72 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
-| pysparql-generate ab9731b8b9 | hand | 99 / 0 / 18 | 61 / 0 / 15 | 0 / 0 / 73 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
-| pysparql-generate ab9731b8b9 | translated | 117 / 0 / 0 | 76 / 0 / 0 | 72 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
-| sg-java-2.1.0 | hand | 71 / 28 / 18 | 61 / 0 / 15 |  |  |  |  |  |  |
-| sg-java-2.1.0 | translated | 62 / 37 / 18 | 60 / 9 / 7 |  |  |  |  |  |  |
-| RPT 2.0.0-rc8 | rml | 91 / 26 / 0 | 16 / 60 / 0 | 5 / 68 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
-| Morph-KGC 2.10.0 | rml | 97 / 20 / 0 | 16 / 60 / 0 | 2 / 71 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 88 / 92 / 0 |
-| RMLMapper 8.1.0 | rml | 117 / 0 / 0 | 43 / 33 / 0 | 16 / 57 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 165 / 15 / 0 |
-| SDM-RDFizer 4.7.5.15.4.1 | rml | 76 / 41 / 0 | 63 / 13 / 0 | 65 / 8 / 0 | 17 / 5 / 0 | 34 / 1 / 0 | 18 / 0 / 0 | 39 / 2 / 0 | 77 / 103 / 0 |
-| burp BURP 0.1.3 | rml | 24 / 93 / 0 | 76 / 0 / 0 | 68 / 5 / 0 | 17 / 5 / 0 | 35 / 0 / 0 | 1 / 17 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
-| carml CARML 1.5.0 | rml | 96 / 21 / 0 | 76 / 0 / 0 | 60 / 13 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 71 / 109 / 0 |
-| carml-reactive CARML-reactive 1.5.0 | rml | 93 / 24 / 0 | 76 / 0 / 0 | 59 / 14 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 39 / 141 / 0 |
-| flexrml FlexRML 3.1.0 | rml | 84 / 33 / 0 | 76 / 0 / 0 | 11 / 62 / 0 | 17 / 5 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
-| mappingweaver MappingWeaver-java 0.3.0 | rml | 76 / 41 / 0 | 70 / 6 / 0 | 21 / 52 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 26 / 15 / 0 | 42 / 138 / 0 |
-| mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | rml | 76 / 41 / 0 | 70 / 6 / 0 | 21 / 52 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
-| rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | rml | 117 / 0 / 0 | 43 / 33 / 0 | 16 / 57 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 21 / 20 / 0 | 165 / 15 / 0 |
-| rmlstreamer RMLStreamer 2.5.0 | rml | 114 / 3 / 0 | 16 / 60 / 0 | 2 / 71 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 32 / 148 / 0 |
-| rocketrml RocketRML 3.0.0 | rml | 93 / 24 / 0 | 15 / 61 / 0 | 2 / 71 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
-| typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | rml | 18 / 99 / 0 | 34 / 42 / 0 | 9 / 64 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 |  |
+| SPARQL-Generate 2.6.4 (release) | hand | 99 / 0 / 18 | 60 / 0 / 18 (7 TODO) | 0 / 0 / 76 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
+| SPARQL-Generate 2.6.4 (release) | translated | 117 / 0 / 0 | 85 / 0 / 0 | 75 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
+| pysparql-generate ab9731b8b9 | hand | 99 / 0 / 18 | 60 / 0 / 18 (7 TODO) | 0 / 0 / 76 | 0 / 0 / 22 | 0 / 0 / 35 | 0 / 0 / 18 | 0 / 0 / 41 | 0 / 0 / 180 |
+| pysparql-generate ab9731b8b9 | translated | 117 / 0 / 0 | 85 / 0 / 0 | 75 / 1 / 0 | 22 / 0 / 0 | 35 / 0 / 0 | 18 / 0 / 0 | 41 / 0 / 0 | 174 / 6 / 0 |
+| SPARQL-Generate 2.1.0 (release) | hand | 71 / 28 / 18 | 60 / 0 / 18 (7 TODO) |  |  |  |  |  |  |
+| SPARQL-Generate 2.1.0 (release) | translated | 18 / 99 / 0 | 18 / 67 / 0 |  |  |  |  |  |  |
+| RPT 2.0.0-rc8 | rml | 91 / 26 / 0 | 19 / 66 / 0 | 6 / 70 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| Morph-KGC 2.10.0 | rml | 97 / 20 / 0 | 19 / 66 / 0 | 2 / 74 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 88 / 92 / 0 |
+| RMLMapper 8.1.0 | rml | 117 / 0 / 0 | 50 / 35 / 0 | 18 / 58 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 165 / 15 / 0 |
+| SDM-RDFizer 4.7.5.15.4.1 | rml | 76 / 41 / 0 | 65 / 20 / 0 | 66 / 10 / 0 | 17 / 5 / 0 | 34 / 1 / 0 | 18 / 0 / 0 | 39 / 2 / 0 | 77 / 103 / 0 |
+| burp BURP 0.1.3 | rml | 24 / 93 / 0 | 80 / 5 / 0 | 69 / 7 / 0 | 17 / 5 / 0 | 35 / 0 / 0 | 1 / 17 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
+| carml CARML 1.5.0 | rml | 96 / 21 / 0 | 82 / 3 / 0 | 61 / 15 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 71 / 109 / 0 |
+| carml-reactive CARML-reactive 1.5.0 | rml | 93 / 24 / 0 | 82 / 3 / 0 | 61 / 15 / 0 | 7 / 15 / 0 | 31 / 4 / 0 | 0 / 18 / 0 | 41 / 0 / 0 | 39 / 141 / 0 |
+| flexrml FlexRML 3.1.0 | rml | 84 / 33 / 0 | 80 / 5 / 0 | 11 / 65 / 0 | 17 / 5 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| mappingweaver MappingWeaver-java 0.3.0 | rml | 76 / 41 / 0 | 75 / 10 / 0 | 21 / 55 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 26 / 15 / 0 | 42 / 138 / 0 |
+| mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | rml | 76 / 41 / 0 | 75 / 10 / 0 | 21 / 55 / 0 | 19 / 3 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 41 / 0 / 0 | 42 / 138 / 0 |
+| rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | rml | 117 / 0 / 0 | 50 / 35 / 0 | 18 / 58 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 0 / 18 / 0 | 21 / 20 / 0 | 165 / 15 / 0 |
+| rmlstreamer RMLStreamer 2.5.0 | rml | 114 / 3 / 0 | 19 / 66 / 0 | 3 / 73 / 0 | 6 / 16 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 32 / 148 / 0 |
+| rocketrml RocketRML 3.0.0 | rml | 93 / 24 / 0 | 18 / 67 / 0 | 3 / 73 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 | 30 / 150 / 0 |
+| typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | rml | 18 / 99 / 0 | 38 / 47 / 0 | 9 / 67 / 0 | 5 / 17 / 0 | 0 / 35 / 0 | 2 / 16 / 0 | 10 / 31 / 0 |  |
 
 Per track:
 
@@ -41,9 +41,9 @@ Per track:
 | rml-test-cases | CSV | hand | pysparql-generate ab9731b8b9 | 33 | 0 | 6 | 0 |
 | rml-test-cases | JSON | hand | pysparql-generate ab9731b8b9 | 34 | 0 | 6 | 0 |
 | rml-test-cases | XML | hand | pysparql-generate ab9731b8b9 | 32 | 0 | 6 | 0 |
-| rml-test-cases | CSV | hand | sg-java-2.1.0 | 33 | 0 | 6 | 0 |
-| rml-test-cases | JSON | hand | sg-java-2.1.0 | 34 | 0 | 6 | 0 |
-| rml-test-cases | XML | hand | sg-java-2.1.0 | 4 | 28 | 6 | 0 |
+| rml-test-cases | CSV | hand | SPARQL-Generate 2.1.0 (release) | 33 | 0 | 6 | 0 |
+| rml-test-cases | JSON | hand | SPARQL-Generate 2.1.0 (release) | 34 | 0 | 6 | 0 |
+| rml-test-cases | XML | hand | SPARQL-Generate 2.1.0 (release) | 4 | 28 | 6 | 0 |
 | rml-test-cases | CSV | rml | RPT 2.0.0-rc8 | 33 | 6 | 0 | 0 |
 | rml-test-cases | JSON | rml | RPT 2.0.0-rc8 | 25 | 15 | 0 | 0 |
 | rml-test-cases | XML | rml | RPT 2.0.0-rc8 | 33 | 5 | 0 | 0 |
@@ -56,137 +56,175 @@ Per track:
 | rml-test-cases | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 28 | 11 | 0 | 0 |
 | rml-test-cases | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 26 | 14 | 0 | 0 |
 | rml-test-cases | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 22 | 16 | 0 | 0 |
-| rml-test-cases | CSV | rml | flexrml FlexRML 3.1.0 | 28 | 11 | 0 | 0 |
-| rml-test-cases | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 39 | 0 | 0 | 0 |
 | rml-test-cases | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 28 | 11 | 0 | 0 |
-| rml-test-cases | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 33 | 0 | 0 |
-| rml-test-cases | CSV | rml | rocketrml RocketRML 3.0.0 | 31 | 8 | 0 | 0 |
-| rml-test-cases | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 28 | 11 | 0 | 0 |
-| rml-test-cases | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 38 | 1 | 0 | 0 |
 | rml-test-cases | CSV | rml | burp BURP 0.1.3 | 8 | 31 | 0 | 0 |
+| rml-test-cases | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 39 | 0 | 0 | 0 |
+| rml-test-cases | CSV | rml | rocketrml RocketRML 3.0.0 | 31 | 8 | 0 | 0 |
 | rml-test-cases | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 35 | 4 | 0 | 0 |
+| rml-test-cases | CSV | rml | flexrml FlexRML 3.1.0 | 28 | 11 | 0 | 0 |
+| rml-test-cases | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 38 | 1 | 0 | 0 |
 | rml-test-cases | CSV | rml | carml CARML 1.5.0 | 35 | 4 | 0 | 0 |
-| rml-test-cases | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 21 | 19 | 0 | 0 |
-| rml-test-cases | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 39 | 1 | 0 | 0 |
-| rml-test-cases | JSON | rml | rocketrml RocketRML 3.0.0 | 32 | 8 | 0 | 0 |
-| rml-test-cases | JSON | rml | burp BURP 0.1.3 | 8 | 32 | 0 | 0 |
-| rml-test-cases | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 24 | 16 | 0 | 0 |
-| rml-test-cases | JSON | rml | carml CARML 1.5.0 | 27 | 13 | 0 | 0 |
-| rml-test-cases | JSON | rml | flexrml FlexRML 3.1.0 | 29 | 11 | 0 | 0 |
-| rml-test-cases | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 40 | 0 | 0 | 0 |
-| rml-test-cases | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 33 | 0 | 0 |
 | rml-test-cases | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 34 | 0 | 0 |
-| rml-test-cases | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 38 | 0 | 0 | 0 |
+| rml-test-cases | JSON | rml | burp BURP 0.1.3 | 8 | 32 | 0 | 0 |
+| rml-test-cases | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | rocketrml RocketRML 3.0.0 | 32 | 8 | 0 | 0 |
+| rml-test-cases | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 24 | 16 | 0 | 0 |
+| rml-test-cases | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 39 | 1 | 0 | 0 |
+| rml-test-cases | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 21 | 19 | 0 | 0 |
+| rml-test-cases | JSON | rml | carml CARML 1.5.0 | 27 | 13 | 0 | 0 |
+| rml-test-cases | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 40 | 0 | 0 | 0 |
+| rml-test-cases | JSON | rml | flexrml FlexRML 3.1.0 | 29 | 11 | 0 | 0 |
 | rml-test-cases | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 27 | 11 | 0 | 0 |
-| rml-test-cases | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 32 | 0 | 0 |
-| rml-test-cases | XML | rml | rocketrml RocketRML 3.0.0 | 30 | 8 | 0 | 0 |
-| rml-test-cases | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 27 | 11 | 0 | 0 |
 | rml-test-cases | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 37 | 1 | 0 | 0 |
-| rml-test-cases | XML | rml | burp BURP 0.1.3 | 8 | 30 | 0 | 0 |
-| rml-test-cases | XML | rml | carml-reactive CARML-reactive 1.5.0 | 34 | 4 | 0 | 0 |
+| rml-test-cases | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 27 | 11 | 0 | 0 |
 | rml-test-cases | XML | rml | carml CARML 1.5.0 | 34 | 4 | 0 | 0 |
+| rml-test-cases | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 38 | 0 | 0 | 0 |
+| rml-test-cases | XML | rml | rocketrml RocketRML 3.0.0 | 30 | 8 | 0 | 0 |
+| rml-test-cases | XML | rml | carml-reactive CARML-reactive 1.5.0 | 34 | 4 | 0 | 0 |
 | rml-test-cases | XML | rml | flexrml FlexRML 3.1.0 | 27 | 11 | 0 | 0 |
+| rml-test-cases | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 6 | 32 | 0 | 0 |
+| rml-test-cases | XML | rml | burp BURP 0.1.3 | 8 | 30 | 0 | 0 |
 | rml-test-cases | CSV | translated | SPARQL-Generate 2.6.4 (release) | 39 | 0 | 0 | 0 |
 | rml-test-cases | JSON | translated | SPARQL-Generate 2.6.4 (release) | 40 | 0 | 0 | 0 |
 | rml-test-cases | XML | translated | SPARQL-Generate 2.6.4 (release) | 38 | 0 | 0 | 0 |
 | rml-test-cases | CSV | translated | pysparql-generate ab9731b8b9 | 39 | 0 | 0 | 0 |
 | rml-test-cases | JSON | translated | pysparql-generate ab9731b8b9 | 40 | 0 | 0 | 0 |
 | rml-test-cases | XML | translated | pysparql-generate ab9731b8b9 | 38 | 0 | 0 | 0 |
-| rml-test-cases | CSV | translated | sg-java-2.1.0 | 27 | 6 | 6 | 0 |
-| rml-test-cases | JSON | translated | sg-java-2.1.0 | 28 | 6 | 6 | 0 |
-| rml-test-cases | XML | translated | sg-java-2.1.0 | 7 | 25 | 6 | 0 |
-| rml-core | JSON | hand | SPARQL-Generate 2.6.4 (release) | 61 | 0 | 15 | 0 |
-| rml-core | JSON | hand | pysparql-generate ab9731b8b9 | 61 | 0 | 15 | 0 |
-| rml-core | JSON | hand | sg-java-2.1.0 | 61 | 0 | 15 | 0 |
-| rml-core | JSON | rml | RPT 2.0.0-rc8 | 16 | 60 | 0 | 0 |
-| rml-core | JSON | rml | Morph-KGC 2.10.0 | 16 | 60 | 0 | 0 |
-| rml-core | JSON | rml | RMLMapper 8.1.0 | 43 | 33 | 0 | 0 |
-| rml-core | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 63 | 13 | 0 | 0 |
-| rml-core | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 70 | 6 | 0 | 0 |
-| rml-core | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 34 | 42 | 0 | 0 |
-| rml-core | JSON | rml | rocketrml RocketRML 3.0.0 | 15 | 61 | 0 | 0 |
-| rml-core | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 70 | 6 | 0 | 0 |
-| rml-core | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 16 | 60 | 0 | 0 |
-| rml-core | JSON | rml | burp BURP 0.1.3 | 76 | 0 | 0 | 0 |
-| rml-core | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 76 | 0 | 0 | 0 |
-| rml-core | JSON | rml | carml CARML 1.5.0 | 76 | 0 | 0 | 0 |
-| rml-core | JSON | rml | flexrml FlexRML 3.1.0 | 76 | 0 | 0 | 0 |
-| rml-core | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 43 | 33 | 0 | 0 |
-| rml-core | JSON | translated | SPARQL-Generate 2.6.4 (release) | 76 | 0 | 0 | 0 |
-| rml-core | JSON | translated | pysparql-generate ab9731b8b9 | 76 | 0 | 0 | 0 |
-| rml-core | JSON | translated | sg-java-2.1.0 | 60 | 9 | 7 | 0 |
+| rml-test-cases | CSV | translated | SPARQL-Generate 2.1.0 (release) | 6 | 33 | 0 | 0 |
+| rml-test-cases | JSON | translated | SPARQL-Generate 2.1.0 (release) | 6 | 34 | 0 | 0 |
+| rml-test-cases | XML | translated | SPARQL-Generate 2.1.0 (release) | 6 | 32 | 0 | 0 |
+| rml-core | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 2 | 2 |
+| rml-core | JSON | hand | SPARQL-Generate 2.6.4 (release) | 60 | 0 | 16 | 5 |
+| rml-core | - | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 2 | 2 |
+| rml-core | JSON | hand | pysparql-generate ab9731b8b9 | 60 | 0 | 16 | 5 |
+| rml-core | - | hand | SPARQL-Generate 2.1.0 (release) | 0 | 0 | 2 | 2 |
+| rml-core | JSON | hand | SPARQL-Generate 2.1.0 (release) | 60 | 0 | 16 | 5 |
+| rml-core | - | rml | RPT 2.0.0-rc8 | 2 | 2 | 0 | 0 |
+| rml-core | JSON | rml | RPT 2.0.0-rc8 | 17 | 64 | 0 | 0 |
+| rml-core | - | rml | Morph-KGC 2.10.0 | 2 | 2 | 0 | 0 |
+| rml-core | JSON | rml | Morph-KGC 2.10.0 | 17 | 64 | 0 | 0 |
+| rml-core | - | rml | RMLMapper 8.1.0 | 2 | 2 | 0 | 0 |
+| rml-core | JSON | rml | RMLMapper 8.1.0 | 48 | 33 | 0 | 0 |
+| rml-core | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 2 | 2 | 0 | 0 |
+| rml-core | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 63 | 18 | 0 | 0 |
+| rml-core | - | rml | burp BURP 0.1.3 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | rocketrml RocketRML 3.0.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | carml-reactive CARML-reactive 1.5.0 | 4 | 0 | 0 | 0 |
+| rml-core | - | rml | flexrml FlexRML 3.1.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | carml CARML 1.5.0 | 4 | 0 | 0 | 0 |
+| rml-core | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 2 | 2 | 0 | 0 |
+| rml-core | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 2 | 0 | 0 |
+| rml-core | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 36 | 45 | 0 | 0 |
+| rml-core | JSON | rml | burp BURP 0.1.3 | 78 | 3 | 0 | 0 |
+| rml-core | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 73 | 8 | 0 | 0 |
+| rml-core | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 73 | 8 | 0 | 0 |
+| rml-core | JSON | rml | rocketrml RocketRML 3.0.0 | 16 | 65 | 0 | 0 |
+| rml-core | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 78 | 3 | 0 | 0 |
+| rml-core | JSON | rml | flexrml FlexRML 3.1.0 | 78 | 3 | 0 | 0 |
+| rml-core | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 17 | 64 | 0 | 0 |
+| rml-core | JSON | rml | carml CARML 1.5.0 | 78 | 3 | 0 | 0 |
+| rml-core | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 48 | 33 | 0 | 0 |
+| rml-core | - | translated | SPARQL-Generate 2.6.4 (release) | 4 | 0 | 0 | 0 |
+| rml-core | JSON | translated | SPARQL-Generate 2.6.4 (release) | 81 | 0 | 0 | 0 |
+| rml-core | - | translated | pysparql-generate ab9731b8b9 | 4 | 0 | 0 | 0 |
+| rml-core | JSON | translated | pysparql-generate ab9731b8b9 | 81 | 0 | 0 | 0 |
+| rml-core | - | translated | SPARQL-Generate 2.1.0 (release) | 2 | 2 | 0 | 0 |
+| rml-core | JSON | translated | SPARQL-Generate 2.1.0 (release) | 16 | 65 | 0 | 0 |
 | rml-io | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 9 | 0 |
-| rml-io | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 61 | 0 |
+| rml-io | JSON | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 63 | 0 |
 | rml-io | NT | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
 | rml-io | XML | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 2 | 0 |
+| rml-io | application/sql | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
 | rml-io | CSV | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 9 | 0 |
-| rml-io | JSON | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 61 | 0 |
+| rml-io | JSON | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 63 | 0 |
 | rml-io | NT | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 1 | 0 |
 | rml-io | XML | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 2 | 0 |
+| rml-io | application/sql | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 1 | 0 |
 | rml-io | CSV | rml | RPT 2.0.0-rc8 | 5 | 4 | 0 | 0 |
-| rml-io | JSON | rml | RPT 2.0.0-rc8 | 0 | 61 | 0 | 0 |
+| rml-io | JSON | rml | RPT 2.0.0-rc8 | 1 | 62 | 0 | 0 |
 | rml-io | NT | rml | RPT 2.0.0-rc8 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | RPT 2.0.0-rc8 | 0 | 2 | 0 | 0 |
+| rml-io | application/sql | rml | RPT 2.0.0-rc8 | 0 | 1 | 0 | 0 |
 | rml-io | CSV | rml | Morph-KGC 2.10.0 | 2 | 7 | 0 | 0 |
-| rml-io | JSON | rml | Morph-KGC 2.10.0 | 0 | 61 | 0 | 0 |
+| rml-io | JSON | rml | Morph-KGC 2.10.0 | 0 | 63 | 0 | 0 |
 | rml-io | NT | rml | Morph-KGC 2.10.0 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | Morph-KGC 2.10.0 | 0 | 2 | 0 | 0 |
-| rml-io | CSV | rml | RMLMapper 8.1.0 | 5 | 4 | 0 | 0 |
-| rml-io | JSON | rml | RMLMapper 8.1.0 | 10 | 51 | 0 | 0 |
+| rml-io | application/sql | rml | Morph-KGC 2.10.0 | 0 | 1 | 0 | 0 |
+| rml-io | CSV | rml | RMLMapper 8.1.0 | 4 | 5 | 0 | 0 |
+| rml-io | JSON | rml | RMLMapper 8.1.0 | 12 | 51 | 0 | 0 |
 | rml-io | NT | rml | RMLMapper 8.1.0 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | RMLMapper 8.1.0 | 1 | 1 | 0 | 0 |
-| rml-io | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 8 | 1 | 0 | 0 |
-| rml-io | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 57 | 4 | 0 | 0 |
+| rml-io | application/sql | rml | RMLMapper 8.1.0 | 1 | 0 | 0 | 0 |
+| rml-io | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 7 | 2 | 0 | 0 |
+| rml-io | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 58 | 5 | 0 | 0 |
 | rml-io | NT | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 1 | 0 | 0 |
 | rml-io | XML | rml | SDM-RDFizer 4.7.5.15.4.1 | 0 | 2 | 0 | 0 |
+| rml-io | application/sql | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 0 | 0 | 0 |
 | rml-io | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 7 | 0 | 0 |
-| rml-io | CSV | rml | burp BURP 0.1.3 | 9 | 0 | 0 | 0 |
-| rml-io | CSV | rml | carml CARML 1.5.0 | 9 | 0 | 0 | 0 |
-| rml-io | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 9 | 0 | 0 |
-| rml-io | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 5 | 4 | 0 | 0 |
-| rml-io | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
 | rml-io | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 5 | 4 | 0 | 0 |
-| rml-io | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 5 | 4 | 0 | 0 |
+| rml-io | CSV | rml | carml CARML 1.5.0 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 4 | 5 | 0 | 0 |
 | rml-io | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 7 | 0 | 0 |
-| rml-io | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 8 | 1 | 0 | 0 |
-| rml-io | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 47 | 0 | 0 |
-| rml-io | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 61 | 0 | 0 |
-| rml-io | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 47 | 0 | 0 |
-| rml-io | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 61 | 0 | 0 |
-| rml-io | JSON | rml | burp BURP 0.1.3 | 56 | 5 | 0 | 0 |
-| rml-io | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 49 | 12 | 0 | 0 |
-| rml-io | JSON | rml | carml CARML 1.5.0 | 49 | 12 | 0 | 0 |
-| rml-io | JSON | rml | flexrml FlexRML 3.1.0 | 11 | 50 | 0 | 0 |
-| rml-io | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 57 | 0 | 0 |
-| rml-io | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 10 | 51 | 0 | 0 |
-| rml-io | NT | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
-| rml-io | NT | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
+| rml-io | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 9 | 0 | 0 |
+| rml-io | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 5 | 0 | 0 |
+| rml-io | CSV | rml | burp BURP 0.1.3 | 9 | 0 | 0 | 0 |
+| rml-io | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 5 | 4 | 0 | 0 |
+| rml-io | JSON | rml | flexrml FlexRML 3.1.0 | 11 | 52 | 0 | 0 |
+| rml-io | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 59 | 0 | 0 |
+| rml-io | JSON | rml | burp BURP 0.1.3 | 57 | 6 | 0 | 0 |
+| rml-io | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 49 | 0 | 0 |
+| rml-io | JSON | rml | rocketrml RocketRML 3.0.0 | 1 | 62 | 0 | 0 |
+| rml-io | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 62 | 0 | 0 |
+| rml-io | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 49 | 0 | 0 |
+| rml-io | JSON | rml | carml CARML 1.5.0 | 50 | 13 | 0 | 0 |
+| rml-io | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 12 | 51 | 0 | 0 |
+| rml-io | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 50 | 13 | 0 | 0 |
 | rml-io | NT | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 1 | 0 | 0 |
-| rml-io | NT | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | burp BURP 0.1.3 | 0 | 1 | 0 | 0 |
 | rml-io | NT | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | NT | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
+| rml-io | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 2 | 0 | 0 |
 | rml-io | XML | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
 | rml-io | XML | rml | rocketrml RocketRML 3.0.0 | 0 | 2 | 0 | 0 |
 | rml-io | XML | rml | carml-reactive CARML-reactive 1.5.0 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 2 | 0 | 0 |
-| rml-io | XML | rml | burp BURP 0.1.3 | 2 | 0 | 0 | 0 |
-| rml-io | XML | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
-| rml-io | XML | rml | carml CARML 1.5.0 | 2 | 0 | 0 | 0 |
 | rml-io | XML | rml | flexrml FlexRML 3.1.0 | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | carml CARML 1.5.0 | 2 | 0 | 0 | 0 |
 | rml-io | XML | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 2 | 0 | 0 |
+| rml-io | XML | rml | burp BURP 0.1.3 | 2 | 0 | 0 | 0 |
+| rml-io | XML | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 0 | 0 | 0 |
+| rml-io | application/sql | rml | flexrml FlexRML 3.1.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
+| rml-io | application/sql | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-io | application/sql | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | rocketrml RocketRML 3.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | carml CARML 1.5.0 | 0 | 1 | 0 | 0 |
+| rml-io | application/sql | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
 | rml-io | CSV | translated | SPARQL-Generate 2.6.4 (release) | 9 | 0 | 0 | 0 |
-| rml-io | JSON | translated | SPARQL-Generate 2.6.4 (release) | 61 | 0 | 0 | 0 |
+| rml-io | JSON | translated | SPARQL-Generate 2.6.4 (release) | 63 | 0 | 0 | 0 |
 | rml-io | NT | translated | SPARQL-Generate 2.6.4 (release) | 0 | 1 | 0 | 0 |
 | rml-io | XML | translated | SPARQL-Generate 2.6.4 (release) | 2 | 0 | 0 | 0 |
+| rml-io | application/sql | translated | SPARQL-Generate 2.6.4 (release) | 1 | 0 | 0 | 0 |
 | rml-io | CSV | translated | pysparql-generate ab9731b8b9 | 9 | 0 | 0 | 0 |
-| rml-io | JSON | translated | pysparql-generate ab9731b8b9 | 61 | 0 | 0 | 0 |
+| rml-io | JSON | translated | pysparql-generate ab9731b8b9 | 63 | 0 | 0 | 0 |
 | rml-io | NT | translated | pysparql-generate ab9731b8b9 | 0 | 1 | 0 | 0 |
 | rml-io | XML | translated | pysparql-generate ab9731b8b9 | 2 | 0 | 0 | 0 |
+| rml-io | application/sql | translated | pysparql-generate ab9731b8b9 | 1 | 0 | 0 | 0 |
 | rml-fnml | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 2 | 0 |
 | rml-fnml | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 20 | 0 |
 | rml-fnml | - | hand | pysparql-generate ab9731b8b9 | 0 | 0 | 2 | 0 |
@@ -199,26 +237,26 @@ Per track:
 | rml-fnml | CSV | rml | RMLMapper 8.1.0 | 5 | 15 | 0 | 0 |
 | rml-fnml | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 16 | 4 | 0 | 0 |
-| rml-fnml | - | rml | burp BURP 0.1.3 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | carml CARML 1.5.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | flexrml FlexRML 3.1.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | burp BURP 0.1.3 | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | rocketrml RocketRML 3.0.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 1 | 0 | 0 |
-| rml-fnml | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 15 | 0 | 0 |
-| rml-fnml | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 18 | 2 | 0 | 0 |
-| rml-fnml | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 16 | 0 | 0 |
+| rml-fnml | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | carml CARML 1.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 1 | 0 | 0 |
+| rml-fnml | - | rml | flexrml FlexRML 3.1.0 | 1 | 1 | 0 | 0 |
 | rml-fnml | CSV | rml | rocketrml RocketRML 3.0.0 | 4 | 16 | 0 | 0 |
-| rml-fnml | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 18 | 2 | 0 | 0 |
-| rml-fnml | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 5 | 15 | 0 | 0 |
-| rml-fnml | CSV | rml | burp BURP 0.1.3 | 16 | 4 | 0 | 0 |
 | rml-fnml | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 6 | 14 | 0 | 0 |
+| rml-fnml | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 5 | 15 | 0 | 0 |
+| rml-fnml | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 18 | 2 | 0 | 0 |
 | rml-fnml | CSV | rml | carml CARML 1.5.0 | 6 | 14 | 0 | 0 |
+| rml-fnml | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 5 | 15 | 0 | 0 |
 | rml-fnml | CSV | rml | flexrml FlexRML 3.1.0 | 16 | 4 | 0 | 0 |
+| rml-fnml | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 4 | 16 | 0 | 0 |
+| rml-fnml | CSV | rml | burp BURP 0.1.3 | 16 | 4 | 0 | 0 |
+| rml-fnml | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 18 | 2 | 0 | 0 |
 | rml-fnml | - | translated | SPARQL-Generate 2.6.4 (release) | 2 | 0 | 0 | 0 |
 | rml-fnml | CSV | translated | SPARQL-Generate 2.6.4 (release) | 20 | 0 | 0 | 0 |
 | rml-fnml | - | translated | pysparql-generate ab9731b8b9 | 2 | 0 | 0 | 0 |
@@ -229,16 +267,16 @@ Per track:
 | rml-cc | JSON | rml | Morph-KGC 2.10.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | RMLMapper 8.1.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 34 | 1 | 0 | 0 |
-| rml-cc | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | burp BURP 0.1.3 | 35 | 0 | 0 | 0 |
-| rml-cc | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 31 | 4 | 0 | 0 |
-| rml-cc | JSON | rml | carml CARML 1.5.0 | 31 | 4 | 0 | 0 |
-| rml-cc | JSON | rml | flexrml FlexRML 3.1.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 35 | 0 | 0 |
-| rml-cc | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | burp BURP 0.1.3 | 35 | 0 | 0 | 0 |
+| rml-cc | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | rocketrml RocketRML 3.0.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | carml CARML 1.5.0 | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 35 | 0 | 0 |
+| rml-cc | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 31 | 4 | 0 | 0 |
+| rml-cc | JSON | rml | flexrml FlexRML 3.1.0 | 0 | 35 | 0 | 0 |
 | rml-cc | JSON | translated | SPARQL-Generate 2.6.4 (release) | 35 | 0 | 0 | 0 |
 | rml-cc | JSON | translated | pysparql-generate ab9731b8b9 | 35 | 0 | 0 | 0 |
 | rml-star | CSV | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 18 | 0 |
@@ -247,16 +285,16 @@ Per track:
 | rml-star | CSV | rml | Morph-KGC 2.10.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | RMLMapper 8.1.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 18 | 0 | 0 | 0 |
-| rml-star | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 18 | 0 | 0 |
-| rml-star | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | burp BURP 0.1.3 | 1 | 17 | 0 | 0 |
 | rml-star | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 16 | 0 | 0 |
-| rml-star | CSV | rml | burp BURP 0.1.3 | 1 | 17 | 0 | 0 |
-| rml-star | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 2 | 16 | 0 | 0 |
 | rml-star | CSV | rml | carml CARML 1.5.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | rocketrml RocketRML 3.0.0 | 2 | 16 | 0 | 0 |
+| rml-star | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 0 | 18 | 0 | 0 |
+| rml-star | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 18 | 0 | 0 |
 | rml-star | CSV | translated | SPARQL-Generate 2.6.4 (release) | 18 | 0 | 0 | 0 |
 | rml-star | CSV | translated | pysparql-generate ab9731b8b9 | 18 | 0 | 0 | 0 |
 | rml-lv | - | hand | SPARQL-Generate 2.6.4 (release) | 0 | 0 | 1 | 0 |
@@ -277,35 +315,35 @@ Per track:
 | rml-lv | - | rml | SDM-RDFizer 4.7.5.15.4.1 | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | SDM-RDFizer 4.7.5.15.4.1 | 3 | 0 | 0 | 0 |
 | rml-lv | JSON | rml | SDM-RDFizer 4.7.5.15.4.1 | 35 | 2 | 0 | 0 |
+| rml-lv | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | carml CARML 1.5.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | rmlstreamer RMLStreamer 2.5.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
+| rml-lv | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | rocketrml RocketRML 3.0.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | carml-reactive CARML-reactive 1.5.0 | 1 | 0 | 0 | 0 |
 | rml-lv | - | rml | flexrml FlexRML 3.1.0 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | burp BURP 0.1.3 | 1 | 0 | 0 | 0 |
-| rml-lv | - | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | carml CARML 1.5.0 | 3 | 0 | 0 | 0 |
-| rml-lv | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 3 | 0 | 0 |
 | rml-lv | CSV | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 0 | 3 | 0 | 0 |
-| rml-lv | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | burp BURP 0.1.3 | 3 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | mappingweaver MappingWeaver-java 0.3.0 | 1 | 2 | 0 | 0 |
+| rml-lv | CSV | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 3 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | rocketrml RocketRML 3.0.0 | 0 | 3 | 0 | 0 |
 | rml-lv | CSV | rml | carml-reactive CARML-reactive 1.5.0 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | flexrml FlexRML 3.1.0 | 0 | 3 | 0 | 0 |
 | rml-lv | CSV | rml | rmlstreamer RMLStreamer 2.5.0 | 0 | 3 | 0 | 0 |
-| rml-lv | CSV | rml | burp BURP 0.1.3 | 3 | 0 | 0 | 0 |
+| rml-lv | CSV | rml | carml CARML 1.5.0 | 3 | 0 | 0 | 0 |
 | rml-lv | CSV | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 1 | 2 | 0 | 0 |
-| rml-lv | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 9 | 28 | 0 | 0 |
-| rml-lv | JSON | rml | burp BURP 0.1.3 | 37 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 37 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | carml CARML 1.5.0 | 37 | 0 | 0 | 0 |
-| rml-lv | JSON | rml | flexrml FlexRML 3.1.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 19 | 18 | 0 | 0 |
-| rml-lv | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 24 | 13 | 0 | 0 |
-| rml-lv | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | rocketrml RocketRML 3.0.0 | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | carml-reactive CARML-reactive 1.5.0 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | flexrml FlexRML 3.1.0 | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | carml CARML 1.5.0 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) | 9 | 28 | 0 | 0 |
+| rml-lv | JSON | rml | burp BURP 0.1.3 | 37 | 0 | 0 | 0 |
+| rml-lv | JSON | rml | mappingweaver MappingWeaver-java 0.3.0 | 24 | 13 | 0 | 0 |
+| rml-lv | JSON | rml | rmlstreamer RMLStreamer 2.5.0 | 9 | 28 | 0 | 0 |
 | rml-lv | JSON | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 37 | 0 | 0 | 0 |
 | rml-lv | - | translated | SPARQL-Generate 2.6.4 (release) | 1 | 0 | 0 | 0 |
 | rml-lv | CSV | translated | SPARQL-Generate 2.6.4 (release) | 3 | 0 | 0 | 0 |
@@ -332,31 +370,31 @@ Per track:
 | rml-test-cases-sql | PostgreSQL | rml | SDM-RDFizer 4.7.5.15.4.1 | 30 | 30 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | SDM-RDFizer 4.7.5.15.4.1 | 15 | 45 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 55 | 5 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | MySQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 55 | 5 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | MySQL | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | carml CARML 1.5.0 | 51 | 9 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 54 | 6 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | MySQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | rml | rmlstreamer RMLStreamer 2.5.0 | 12 | 48 | 0 | 0 |
-| rml-test-cases-sql | PostgreSQL | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | carml CARML 1.5.0 | 51 | 9 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 54 | 6 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | PostgreSQL | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | mappingweaver MappingWeaver-java 0.3.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | rmlstreamer RMLStreamer 2.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | rocketrml RocketRML 3.0.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | burp BURP 0.1.3 | 14 | 46 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | carml-reactive CARML-reactive 1.5.0 | 13 | 47 | 0 | 0 |
+| rml-test-cases-sql | SQLServer | rml | mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 | 14 | 46 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | carml CARML 1.5.0 | 10 | 50 | 0 | 0 |
-| rml-test-cases-sql | SQLServer | rml | flexrml FlexRML 3.1.0 | 10 | 50 | 0 | 0 |
 | rml-test-cases-sql | SQLServer | rml | rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 | 56 | 4 | 0 | 0 |
 | rml-test-cases-sql | MySQL | translated | SPARQL-Generate 2.6.4 (release) | 59 | 1 | 0 | 0 |
 | rml-test-cases-sql | PostgreSQL | translated | SPARQL-Generate 2.6.4 (release) | 57 | 3 | 0 | 0 |
@@ -369,7 +407,7 @@ Per track:
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-io | RMLSTC0003 | translated | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0003 | translated | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
 | rml-test-cases-sql | RMLTC0002f-MySQL | translated | no error raised |
 | rml-test-cases-sql | RMLTC0002f-PostgreSQL | translated | no error raised |
 | rml-test-cases-sql | RMLTC0002f-SQLServer | translated | no error raised |
@@ -383,7 +421,7 @@ Per track:
 
 | suite | case | mode | reason |
 |---|---|---|---|
-| rml-io | RMLSTC0003 | translated | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0003 | translated | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
 | rml-test-cases-sql | RMLTC0002f-MySQL | translated | no error raised |
 | rml-test-cases-sql | RMLTC0002f-PostgreSQL | translated | no error raised |
 | rml-test-cases-sql | RMLTC0002f-SQLServer | translated | no error raised |
@@ -393,7 +431,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of RPT 2.0.0-rc8 (<code>rpt</code>): 403</summary>
+<details><summary>Failures of RPT 2.0.0-rc8 (<code>rpt</code>): 411</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -450,6 +488,7 @@ Per track:
 | rml-core | RMLTC0012a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0012b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0012e-JSON | rml | Exception in thread "main" java.lang.StackOverflowError |
+| rml-core | RMLTC0012g-JSON | rml | Exception in thread "main" java.lang.StackOverflowError |
 | rml-core | RMLTC0013a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0015a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0019a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
@@ -468,8 +507,8 @@ Per track:
 | rml-core | RMLTC0026c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0026d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0027a-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:46a8763553b50f5ec70442bf57d896a6 (javaInterfaces: [interface |
-| rml-core | RMLTC0027b-JSON | rml | Caused by: java.lang.RuntimeException: Failed to translate term map into an expression. Term map: _:10be5412a2f9654769708656df528f8e (javaInterfaces: [interface |
 | rml-core | RMLTC0027c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0027d-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0028a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0028b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0028c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
@@ -483,6 +522,11 @@ Per track:
 | rml-core | RMLTC0031a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0031b-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-core | RMLTC0031c-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-core | RMLTC0032a | rml | Caused by: java.lang.RuntimeException: No rml models detected in mapping.ttl |
+| rml-core | RMLTC0032d | rml | Caused by: java.lang.RuntimeException: No rml models detected in mapping.ttl |
+| rml-core | RMLTC0033a-JSON | rml | Caused by: java.lang.RuntimeException: Failed to process argument #1: queries.rq |
+| rml-core | RMLTC0034d-JSON | rml | Exception in thread "main" java.lang.StackOverflowError |
+| rml-core | RMLTC0035a-JSON | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLSTC0001a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLSTC0001b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLSTC0002a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
@@ -493,6 +537,7 @@ Per track:
 | rml-io | RMLSTC0003 | rml | Caused by: java.lang.IllegalArgumentException: No reference formulation found for http://www.w3.org/ns/formats/SPARQL_Results_CSV |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
 | rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0006a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: No resource |
 | rml-io | RMLSTC0007a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLSTC0007c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
@@ -536,6 +581,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLTTC0002r | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLTTC0003a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
+| rml-io | RMLTTC0003b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLTTC0004a | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLTTC0004b | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
 | rml-io | RMLTTC0004c | rml | [ERROR] [o.a.s.c.m.SparqlIntegrateCmdImpls:1035] - Error encountered; trying to continue but exit code will be non-zero: java.lang.RuntimeException: org.apache. |
@@ -803,7 +849,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of Morph-KGC 2.10.0 (<code>morph-kgc</code>): 342</summary>
+<details><summary>Failures of Morph-KGC 2.10.0 (<code>morph-kgc</code>): 351</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -854,6 +900,7 @@ Per track:
 | rml-core | RMLTC0012a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nda248650be2b4535b06e516863a2329db2' |
 | rml-core | RMLTC0012b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb0e54da31ba749938c642f6af988f96bb7' |
 | rml-core | RMLTC0012e-JSON | rml | KeyError: 'object_map' |
+| rml-core | RMLTC0012g-JSON | rml | KeyError: 'object_map' |
 | rml-core | RMLTC0013a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n25ec3625259941fd8c72dc1c46405ec9b2' |
 | rml-core | RMLTC0015a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9b44c41fd5b04a69bedeac57cc38f35fb2' |
 | rml-core | RMLTC0019a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1f5b8b4319334624a0a6c3823d200056b2' |
@@ -872,8 +919,8 @@ Per track:
 | rml-core | RMLTC0026c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nbbb739b8a4694141b2ce91dbad3634f4b2' |
 | rml-core | RMLTC0026d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3c96f8417ee74828a38c2e3c24b16df6b2' |
 | rml-core | RMLTC0027a-JSON | rml | ValueError: Found an invalid subject termtype. Found values {'http://w3id.org/rml/URI'}. Subject maps must be http://w3id.org/rml/IRI, http://w3id.org/rml/Blank |
-| rml-core | RMLTC0027b-JSON | rml | ValueError: Found an invalid subject termtype. Found values {'http://w3id.org/rml/UnsafeIRI'}. Subject maps must be http://w3id.org/rml/IRI, http://w3id.org/rml |
-| rml-core | RMLTC0027c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n47773325967044978e851de3565d8c09b2' |
+| rml-core | RMLTC0027c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n049e0b5a001b47bbb83db642e5779f60b2' |
+| rml-core | RMLTC0027d-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n73c02d57bc094849b250547b386b02d6b2' |
 | rml-core | RMLTC0028a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n40298eff9b184253bde6d53b25144ed8b2' |
 | rml-core | RMLTC0028b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3800c8da63534c6c84bd6a0300fd67cab2' |
 | rml-core | RMLTC0028c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf32a568b6b8e49abbe23f6d6344f792fb2' |
@@ -887,6 +934,11 @@ Per track:
 | rml-core | RMLTC0031a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8cec1218f8d54afc8279fa89363456d5b2' |
 | rml-core | RMLTC0031b-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n1ac6e4256b3a4ae299dd35b6806492a6b2' |
 | rml-core | RMLTC0031c-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc6a77a96bf764e0789970c6fc4738166b2' |
+| rml-core | RMLTC0032a | rml | KeyError: 'object_map' |
+| rml-core | RMLTC0032d | rml | KeyError: 'object_map' |
+| rml-core | RMLTC0033a-JSON | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n7c3a27edb807424084a37748fe241aa8b2' |
+| rml-core | RMLTC0034d-JSON | rml | IndexError: single positional indexer is out-of-bounds |
+| rml-core | RMLTC0035a-JSON | rml | ValueError: Found an invalid graph termtype. Found values {'http://w3id.org/rml/BlankNode'}. Graph maps must be http://w3id.org/rml/IRI. |
 | rml-io | RMLSTC0001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc6bb7ed171e04643b09333f368bd3031b2' |
 | rml-io | RMLSTC0001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0345afae25924de28b0e9d05b81b85ceb2' |
 | rml-io | RMLSTC0002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nb23106daee06485482b4ee81ee10556ab2' |
@@ -898,6 +950,7 @@ Per track:
 | rml-io | RMLSTC0004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndc83147b6e1f4ea4b653765d1683d587b2' |
 | rml-io | RMLSTC0004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne9baae4a1c8e46ccac9b09c50dd14bfcb2' |
 | rml-io | RMLSTC0004c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n84207b8c7583440c8795d00d19525a1fb2' |
+| rml-io | RMLSTC0004d | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n66266a5e6cfc4cbaa4d5521277af8f53b2' |
 | rml-io | RMLSTC0006a | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nba3bf1459b4b4892a49f0b5caca42c21b2' |
 | rml-io | RMLSTC0007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5338d456c6264858889cdf7c01d5ea39b2' |
@@ -943,6 +996,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n323501bbc70c47dd8dd19c50aa97860cb2' |
 | rml-io | RMLTTC0002r | rml | FileNotFoundError: [Errno 2] No such file or directory: 'naf31db0db0d34d93993ca374ea79d8f5b2' |
 | rml-io | RMLTTC0003a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ncc4c894d92c346c68cc09ba4a7e1c426b2' |
+| rml-io | RMLTTC0003b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndaf8ce4e166d4cc9857b794667454033b8' |
 | rml-io | RMLTTC0004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc8502682959e4725b16713082364e9cab2' |
 | rml-io | RMLTTC0004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n8c1feafcff8945fca6bcde7792310fe0b2' |
 | rml-io | RMLTTC0004c | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na5b0f8aedad040d68b5b6a8d0c83b8b8b2' |
@@ -950,6 +1004,7 @@ Per track:
 | rml-io | RMLTTC0004e | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n860047a01162494999766afaaa2086e4b2' |
 | rml-io | RMLTTC0004f | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3b3f6636fb0c4867ac3d99c03c8a5fe6b2' |
 | rml-io | RMLTTC0004g | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3f94ab56f5a742508b26c1133609217eb2' |
+| rml-io | RMLTTC0004h | rml | no error raised |
 | rml-io | RMLTTC0005a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne51f36a3b19d4b61bacbfc9e4124f7dbb2' |
 | rml-io | RMLTTC0005b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4110b489bb2a49da97cc5cc1223b4fa7b2' |
 | rml-io | RMLTTC0006a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0da48d6888e14e4dbd4c4972a454870db2' |
@@ -1013,17 +1068,17 @@ Per track:
 | rml-star | RMLSTARTC001a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nc8e5ad69208940fcacdd806083d6331ab2' |
 | rml-star | RMLSTARTC001b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n44dcf41425e84d05bada4d32b4b7b5f6b2' |
 | rml-star | RMLSTARTC002a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na282b02ca54a4946b8c842fdbc544df1b2' |
-| rml-star | RMLSTARTC002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n0af654108d784b2ea1b80be2c395c5e5b2' |
+| rml-star | RMLSTARTC002b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne4d10b47185346f0a3d32611a501b086b7' |
 | rml-star | RMLSTARTC003a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n5d0d7b011c564c68b867cfd2e674c01ab2' |
-| rml-star | RMLSTARTC003b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf5ef64acc94e4e6cbfb5194987c85f86b12' |
+| rml-star | RMLSTARTC003b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n385e19897d9748bf8ec93be830c19fbbb2' |
 | rml-star | RMLSTARTC004a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3c307200e54a4a738c7b750d11165984b2' |
-| rml-star | RMLSTARTC004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n9c62150198184bfab872042f163d4145b2' |
+| rml-star | RMLSTARTC004b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n6c55ee176f1e42f8a31af8380df41ab7b2' |
 | rml-star | RMLSTARTC005a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n06fadfa62c784f42854bb04b9626faabb7' |
-| rml-star | RMLSTARTC005b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ne9de79bb430d4e81bf39626c1e35bd47b7' |
+| rml-star | RMLSTARTC005b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nf7c5cf62b8434fff8bde828440ddfbc7b7' |
 | rml-star | RMLSTARTC006a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nce529dd869ae4f7c987225403988dca4b7' |
-| rml-star | RMLSTARTC006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'ndaf0fb8a885e4e40a06c09fe4078f2a9b7' |
+| rml-star | RMLSTARTC006b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'nd33544631cca410395d5985e8fb9fd03b7' |
 | rml-star | RMLSTARTC007a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'na1f0fefea4ce40aea8133c1fe50a4ef5b7' |
-| rml-star | RMLSTARTC007b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3ef8710908a74c9e83135b944e2483acb7' |
+| rml-star | RMLSTARTC007b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3ca385b4226c4a13b5f97d41ddcdc3efb7' |
 | rml-star | RMLSTARTC008a | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n4cf43aae5ea440fbac6fad0c497b1241b17' |
 | rml-star | RMLSTARTC008b | rml | FileNotFoundError: [Errno 2] No such file or directory: 'n3b0c52bc4fda43698b18018206c417e7b17' |
 | rml-lv | RMLLVTC0000a | rml | Exception: No source type could be retrieved for some mapping rules. |
@@ -1152,7 +1207,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of RMLMapper 8.1.0 (<code>rmlmapper</code>): 205</summary>
+<details><summary>Failures of RMLMapper 8.1.0 (<code>rmlmapper</code>): 208</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -1180,8 +1235,8 @@ Per track:
 | rml-core | RMLTC0026b-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Jones> <http://example.com/amount> "20"; missing: <http://example.com/Jones> |
 | rml-core | RMLTC0026c-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Bob> <http://example.com/amount> "30"; missing: <http://example.com/Bob> <ht |
 | rml-core | RMLTC0026d-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example2.com/Bob> <http://example.com/amount> "30"; missing: <http://example2.com/Bob> < |
-| rml-core | RMLTC0027b-JSON | rml | graph (default) differs (3 vs 3 triples, 2 and 2 apart); extra: <http://example.com/Person/Bob%2FCharles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <htt |
-| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/Person/%C3%86r%C3%B8sk%C3%B8bing> <http://www.w3.org/1999/02/22-rdf-syntax-n |
 | rml-core | RMLTC0029a-JSON | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
 | rml-core | RMLTC0030a-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
 | rml-core | RMLTC0030b-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
@@ -1189,6 +1244,8 @@ Per track:
 | rml-core | RMLTC0030d-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
 | rml-core | RMLTC0030e-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
 | rml-core | RMLTC0030f-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-core | RMLTC0032a | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
+| rml-core | RMLTC0032d | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
 | rml-io | RMLSTC0001a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0001b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0002a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
@@ -1199,6 +1256,7 @@ Per track:
 | rml-io | RMLSTC0003 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Unrecognised content type: application/n-triples |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
 | rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0007a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0007d | rml | ERROR be.ugent.rml.records.RecordsFactory .getRecords(139) - Referenceformulation e19e8f6b2a5e42bca93fdfe1bc8391453 is unsupported! |
 | rml-io | RMLSTC0008a | rml | graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
@@ -1364,7 +1422,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of SDM-RDFizer 4.7.5.15.4.1 (<code>sdm-rdfizer</code>): 173</summary>
+<details><summary>Failures of SDM-RDFizer 4.7.5.15.4.1 (<code>sdm-rdfizer</code>): 182</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -1415,6 +1473,8 @@ Per track:
 | rml-core | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.co |
 | rml-core | RMLTC0022c-JSON | rml | graph (default) differs (2 vs 2 triples, 2 and 2 apart); extra: <http://example.com/1> <http://example.com/x> "1"^^<http://example.com/base/datatype#string>; mi |
 | rml-core | RMLTC0026b-JSON | rml | graph (default) differs (4 vs 4 triples, 2 and 2 apart); extra: <http://example.com/base/Jones> <http://example.com/amount> "20"^^<http://www.w3.org/2001/XMLSch |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0027d-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Line:42%2FA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http: |
 | rml-core | RMLTC0028a-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://example.org/ns/p> "true"; missing: <https://example.or |
 | rml-core | RMLTC0030b-JSON | rml | TypeError: unhashable type: 'dict' |
 | rml-core | RMLTC0030c-JSON | rml | TypeError: unhashable type: 'dict' |
@@ -1422,12 +1482,19 @@ Per track:
 | rml-core | RMLTC0030e-JSON | rml | TypeError: unhashable type: 'dict' |
 | rml-core | RMLTC0030f-JSON | rml | TypeError: unhashable type: 'dict' |
 | rml-core | RMLTC0031b-JSON | rml | output does not parse: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at @"en".): '<http://example.com/10> <http://www.w3.org/2000/01/rdf-schema#label> "apple |
-| rml-io | RMLSTC0003 | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-core | RMLTC0032a | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0032d | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0033a-JSON | rml | KeyError: 'http://example.com/base/TriplesMap1_$.trip' |
+| rml-core | RMLTC0034d-JSON | rml | KeyError: 'http://example.com/base/TriplesMapP_$.pid' |
+| rml-core | RMLTC0035a-JSON | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <graph1>.): '<http://example.com/person/1> <http://example.com/firstName> "Alice" <gra |
+| rml-io | RMLSTC0003 | rml | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0007c | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLSTC0007d | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLTTC0002k | rml | target dump1.nq: different named graphs: got [], expected ['http://example.org/PeopleGraph'] |
 | rml-io | RMLTTC0002o | rml | target dump2.nq: different named graphs: got ['http://example.org/PeopleGraph1'], expected ['http://example.org/PeopleGraph2'] |
+| rml-io | RMLTTC0003b | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/p/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/P |
 | rml-io | RMLTTC0004e | rml | target dump1.rdfjson does not parse: 'type' |
 | rml-io | RMLTTC0005b | rml | target dump1.nq: written in UTF-8, expected UTF-16 |
 | rml-fnml | RMLFNMLTC0003-CSV | rml | KeyError: 'str' |
@@ -1544,7 +1611,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of burp BURP 0.1.3 (<code>burp</code>): 258</summary>
+<details><summary>Failures of burp BURP 0.1.3 (<code>burp</code>): 265</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -1641,6 +1708,13 @@ Per track:
 | rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
 | rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
 | rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0032a | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-core | RMLTC0032d | rml | error (exit code 1): SLF4J(W): No SLF4J providers were found. SLF4J(W): Defaulting to no-operation (NOP) logger implementation SLF4J(W): See https://www.slf4j.o |
+| rml-core | RMLTC0034d-JSON | rml | graph (default) differs (2 vs 2 triples); extra: _:cb8dacdd700fd1f1baf5ee1d3d8bcda2eea0491ab4092edf488046bd90333a1553 <http://example.com/name> "a"; missing: _: |
+| rml-core | RMLTC0035a-JSON | rml | datasets differ (4 vs 4 quads; blank nodes as graph names) |
+| rml-io | RMLSTC0003 | rml | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
+| rml-io | RMLTTC0003b | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLTTC0005b | rml | target dump1.nq: written in UTF-8, expected UTF-16 |
 | rml-io | RMLTTC0006b | rml | target dump1.nq.gz does not parse: Not a gzipped file (b'<h') |
 | rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
@@ -1809,7 +1883,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of carml CARML 1.5.0 (<code>carml</code>): 180</summary>
+<details><summary>Failures of carml CARML 1.5.0 (<code>carml</code>): 185</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -1834,7 +1908,11 @@ Per track:
 | rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
 | rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1): cocli.CommandLine.execute(CommandLine.java:2174) 		at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 		at io.carml.jar.app.Ca |
 | rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0034d-JSON | rml | graph (default) differs (2 vs 2 triples); extra: _:cb8dacdd700fd1f1baf5ee1d3d8bcda2eea0491ab4092edf488046bd90333a1553 <http://example.com/name> "a"; missing: _: |
+| rml-core | RMLTC0035a-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
+| rml-io | RMLSTC0006a | rml | Caused by: java.sql.SQLException: Invalid Input Error: Unrecognized configuration parameter "" - expected options are host, user, passwd, db, port, socket, conn |
 | rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
 | rml-io | RMLTTC0001f | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema# |
 | rml-io | RMLTTC0002i | rml | different named graphs: got ['None'], expected [] |
@@ -1843,6 +1921,7 @@ Per track:
 | rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
+| rml-io | RMLTTC0003b | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
 | rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz: different named graphs: got [], expected ['None'] |
@@ -1873,13 +1952,13 @@ Per track:
 | rml-star | RMLSTARTC003a | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
 | rml-star | RMLSTARTC003b | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
 | rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01cd9a7e40b78b4a379c8b7d73d9c080a9 in: |
-| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0114f5185f3c0746f89b6406d08169c1e7 in: |
+| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:017f1feb4b99764a97b7afdf213cacaa68 in: |
 | rml-star | RMLSTARTC005a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
 | rml-star | RMLSTARTC005b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
 | rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:011d50d56a85d1426e873b566fd9ce065d in: |
-| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01ced1b00099514ad9a48e24110fa27778 in: |
+| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0108e33f45c4ce434f9e570de12c0b4293 in: |
 | rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:018cb5586916194eeab05175e62ad8656d in: |
-| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:11a7e25ef480fd4e7fb71e5ec6bbe2891a0 in: |
+| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:119b1e96d7c64a4494bf0575714ae95e2e0 in: |
 | rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:021a1b7c0d5697479994ab0f4902c73271 in: |
 | rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:12ce54d6e370014b10956eac8d68dbd0d80 in: |
 | rml-star | RMLSTARTC009 | rml | no error raised |
@@ -1996,7 +2075,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of carml-reactive CARML-reactive 1.5.0 (<code>carml-reactive</code>): 216</summary>
+<details><summary>Failures of carml-reactive CARML-reactive 1.5.0 (<code>carml-reactive</code>): 220</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -2024,6 +2103,9 @@ Per track:
 | rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0034d-JSON | rml | graph (default) differs (2 vs 2 triples); extra: _:cb8dacdd700fd1f1baf5ee1d3d8bcda2eea0491ab4092edf488046bd90333a1553 <http://example.com/name> "a"; missing: _: |
+| rml-core | RMLTC0035a-JSON | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLSTC0003 | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLSTC0006a | rml | error (exit code 1): #block terminated with an error 		at reactor.core.publisher.BlockingSingleSubscriber.blockingGet(BlockingSingleSubscriber.java:104) 		at re |
 | rml-io | RMLTTC0001e | rml | graph (default) differs (10 vs 5 triples, 5 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
@@ -2034,6 +2116,7 @@ Per track:
 | rml-io | RMLTTC0002l | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0002p | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/name> "Monica Geller"@en; missing: - |
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
+| rml-io | RMLTTC0003b | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLTTC0004e | rml | error (exit code 1): picocli.CommandLine.execute(CommandLine.java:2174) 	at io.carml.jar.runner.CarmlRunner.execute(CarmlRunner.java:83) 	at io.carml.jar.app.Ca |
 | rml-io | RMLTTC0006c | rml | target dump1.nq.zip does not parse: File is not a zip file |
 | rml-io | RMLTTC0006d | rml | target dump1.nq.tar.xz: different named graphs: got [], expected ['None'] |
@@ -2064,13 +2147,13 @@ Per track:
 | rml-star | RMLSTARTC003a | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
 | rml-star | RMLSTARTC003b | rml | graph (default) differs (3 vs 9 triples); extra: -; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#object> <http://example/o> |
 | rml-star | RMLSTARTC004a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0148ae09df76dd4319b741f3b42a6dc642 in: |
-| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:019644512fac1c4c29a35a51dae56fe1d4 in: |
+| rml-star | RMLSTARTC004b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01f80a52496853415c8953a5ba7efd81e4 in: |
 | rml-star | RMLSTARTC005a | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
 | rml-star | RMLSTARTC005b | rml | graph (default) differs (2 vs 4 triples); extra: <http://example/s> <http://example/p> <http://example/o>; missing: _:cb0 <https://w3id.org/kgc-bench/rdf-star#o |
 | rml-star | RMLSTARTC006a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01fea55842b1ff4450be1239a9603c70f7 in: |
-| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0104eb02e62673407ba5a3b9819a95fd9f in: |
+| rml-star | RMLSTARTC006b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:011de0377f82a24569b25fd1f3a74006f4 in: |
 | rml-star | RMLSTARTC007a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:01092e002f21784deabfffbe114e7bb5aa in: |
-| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:11ba569c406f7f4de0afcbff918b27c29a0 in: |
+| rml-star | RMLSTARTC007b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:11513d54ff96ed4d8392b0443b87e18e250 in: |
 | rml-star | RMLSTARTC008a | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:0219076151febe4f6091f966cf4a9847e5 in: |
 | rml-star | RMLSTARTC008b | rml | Caused by: io.carml.engine.TermGeneratorFactoryException: No valid expression found in blank node resource _:012538ccfb767e4533aefe266deb137723 in: |
 | rml-star | RMLSTARTC009 | rml | no error raised |
@@ -2219,7 +2302,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of flexrml FlexRML 3.1.0 (<code>flexrml</code>): 334</summary>
+<details><summary>Failures of flexrml FlexRML 3.1.0 (<code>flexrml</code>): 342</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -2256,15 +2339,21 @@ Per track:
 | rml-test-cases | RMLTC0020b-CSV | rml | error (exit code 1):  |
 | rml-test-cases | RMLTC0020b-JSON | rml | error (exit code 1):  |
 | rml-test-cases | RMLTC0020b-XML | rml | error (exit code 1):  |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0032a | rml | error (exit code 1): Error: No logical source found for TriplesMap. |
+| rml-core | RMLTC0032d | rml | error (exit code 1): Error: No logical source found for TriplesMap. |
+| rml-core | RMLTC0034d-JSON | rml | output does not parse: Invalid line (Failed to eat <([^:]+:[^\s"<>]*)> at <dt3fav/17973791346610B08f_unq_dmbvef_B08fA01fA01fB08f_t_HHQfJJ9WGGbfFFNbC997A01fC997G |
+| rml-core | RMLTC0035a-JSON | rml | error (exit code 1):  |
 | rml-io | RMLSTC0001b | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002b | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002c | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002d | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
 | rml-io | RMLSTC0002e | rml | error (exit code 1): Error: Unknown exception caught while executing simple mapping. |
-| rml-io | RMLSTC0003 | rml | error (exit code 1): ence formulation for source '<work>/flexrml/rml/rml-io/RMLSTC0003/Friends.nt': http://www.w3.org/ns/formats/SPARQL_Results_CSV |
+| rml-io | RMLSTC0003 | rml | error (exit code 1): Error: Unsupported reference formulation for source '<work>/flexrml/rml/rml-io/RMLSTC0003/Friends.nt': http://www.w3.org/ns/formats/SPARQL_ |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 5 and 7 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLSTC0004b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLSTC0004c | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0006a | rml | error (exit code 1): Error: No logical source path found. |
 | rml-io | RMLSTC0006b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLSTC0007b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
@@ -2303,6 +2392,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"^^<http://www.w3.org/2001/XMLSchema |
 | rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003b | rml | graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/p/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/P |
 | rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
@@ -2310,6 +2400,7 @@ Per track:
 | rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004h | rml | no error raised |
 | rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
@@ -2560,7 +2651,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of mappingweaver MappingWeaver-java 0.3.0 (<code>mappingweaver</code>): 306</summary>
+<details><summary>Failures of mappingweaver MappingWeaver-java 0.3.0 (<code>mappingweaver</code>): 313</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -2605,18 +2696,23 @@ Per track:
 | rml-test-cases | RMLTC0020b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
 | rml-test-cases | RMLTC0020b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
 | rml-test-cases | RMLTC0020b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
-| rml-core | RMLTC0027b-JSON | rml | graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-n |
-| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0012g-JSON | rml | graph (default) differs (2 vs 2 triples); extra: _:cb0 <http://example.com/name> "Tennis"; missing: _:cbe0ca762d72d3a7e96903201ac97b5b7ef484499cbc7faf7637c05fb7 |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/Person/%C3%86r%C3%B8sk%C3%B8bing> <http://www.w3.org/1999/02/22-rdf-syntax-n |
 | rml-core | RMLTC0030c-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030d-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030e-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030f-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0032a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-core | RMLTC0032d | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-core | RMLTC0034d-JSON | rml | graph (default) differs (1 vs 2 triples); extra: -; missing: <http://example.com/c/9> <http://example.com/ref> _:cb0 |
 | rml-io | RMLSTC0002b | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
 | rml-io | RMLSTC0002c | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
 | rml-io | RMLSTC0002d | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
 | rml-io | RMLSTC0002e | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
-| rml-io | RMLSTC0003 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-io | RMLSTC0003 | rml | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0006a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
 | rml-io | RMLSTC0010a | rml | no error raised |
 | rml-io | RMLSTC0010b | rml | no error raised |
@@ -2648,6 +2744,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
 | rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003b | rml | graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/p/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/P |
 | rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
@@ -2655,6 +2752,7 @@ Per track:
 | rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004h | rml | no error raised |
 | rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
@@ -2873,7 +2971,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 (<code>mappingweaver-rmlviewer</code>): 291</summary>
+<details><summary>Failures of mappingweaver-rmlviewer MappingWeaver-java 0.3.0 + RMLViewer 2.0.0 (<code>mappingweaver-rmlviewer</code>): 298</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -2918,18 +3016,23 @@ Per track:
 | rml-test-cases | RMLTC0020b-CSV | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
 | rml-test-cases | RMLTC0020b-JSON | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
 | rml-test-cases | RMLTC0020b-XML | rml | output does not parse: Invalid line (Subject must be uriref or nodeID): 'term_type_soph: Iri(IriRef("http://www.w3.org/ns/r2rml#IRI")), iri_class: Iri(IriRef("h |
-| rml-core | RMLTC0027b-JSON | rml | graph (default) differs (1 vs 3 triples, 0 and 2 apart); extra: -; missing: <http://example.com/Person/Emily%20Smith> <http://www.w3.org/1999/02/22-rdf-syntax-n |
-| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0012g-JSON | rml | graph (default) differs (2 vs 2 triples); extra: _:cb0 <http://example.com/name> "Tennis"; missing: _:cbe0ca762d72d3a7e96903201ac97b5b7ef484499cbc7faf7637c05fb7 |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/Person/%C3%86r%C3%B8sk%C3%B8bing> <http://www.w3.org/1999/02/22-rdf-syntax-n |
 | rml-core | RMLTC0030c-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030d-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030e-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030f-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0032a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-core | RMLTC0032d | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-core | RMLTC0034d-JSON | rml | graph (default) differs (1 vs 2 triples); extra: -; missing: <http://example.com/c/9> <http://example.com/ref> _:cb0 |
 | rml-io | RMLSTC0002b | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
 | rml-io | RMLSTC0002c | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
 | rml-io | RMLSTC0002d | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
 | rml-io | RMLSTC0002e | rml | Exception in thread "main" java.lang.RuntimeException: org.apache.flink.runtime.client.JobExecutionException: Job execution failed. |
-| rml-io | RMLSTC0003 | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
+| rml-io | RMLSTC0003 | rml | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0006a | rml | Exception in thread "main" java.lang.RuntimeException: java.lang.RuntimeException: Rust panic: non-string panic payload |
 | rml-io | RMLSTC0010a | rml | no error raised |
 | rml-io | RMLSTC0010b | rml | no error raised |
@@ -2961,6 +3064,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
 | rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003b | rml | graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/p/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/P |
 | rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
@@ -2968,6 +3072,7 @@ Per track:
 | rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004h | rml | no error raised |
 | rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
@@ -3171,7 +3276,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 (<code>rmlmapper-rmlviewer</code>): 194</summary>
+<details><summary>Failures of rmlmapper-rmlviewer RMLMapper 8.1.0 + RMLViewer 2.0.0 (<code>rmlmapper-rmlviewer</code>): 197</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -3199,8 +3304,8 @@ Per track:
 | rml-core | RMLTC0026b-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Jones> <http://example.com/amount> "20"; missing: <http://example.com/Jones> |
 | rml-core | RMLTC0026c-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/Bob> <http://example.com/amount> "30"; missing: <http://example.com/Bob> <ht |
 | rml-core | RMLTC0026d-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example2.com/Bob> <http://example.com/amount> "30"; missing: <http://example2.com/Bob> < |
-| rml-core | RMLTC0027b-JSON | rml | graph (default) differs (3 vs 3 triples, 2 and 2 apart); extra: <http://example.com/Person/Bob%2FCharles> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <htt |
-| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0027b-JSON | rml | no error raised |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/Person/%C3%86r%C3%B8sk%C3%B8bing> <http://www.w3.org/1999/02/22-rdf-syntax-n |
 | rml-core | RMLTC0029a-JSON | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
 | rml-core | RMLTC0030a-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
 | rml-core | RMLTC0030b-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
@@ -3208,6 +3313,8 @@ Per track:
 | rml-core | RMLTC0030d-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
 | rml-core | RMLTC0030e-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
 | rml-core | RMLTC0030f-JSON | rml | Exception in thread "main" java.lang.Error: One of the join conditions of http://example.com/base/TriplesMap1 is missing rr:parent. |
+| rml-core | RMLTC0032a | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
+| rml-core | RMLTC0032d | rml | ERROR be.ugent.rml.Executor               .<init>(89) - Failed to make mapping file conformant to RML spec. |
 | rml-io | RMLSTC0001a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0001b | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0002a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
@@ -3218,6 +3325,7 @@ Per track:
 | rml-io | RMLSTC0003 | rml | ERROR be.ugent.rml.cli.Main               .run(442) - Unrecognised content type: application/n-triples |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
 | rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0007a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0007d | rml | ERROR be.ugent.rml.records.RecordsFactory .getRecords(139) - Referenceformulation 8372f3157b3044ba84930ad10348cbea3 is unsupported! |
 | rml-io | RMLSTC0008a | rml | graph (default) differs (12 vs 12 triples, 6 and 6 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
@@ -3372,7 +3480,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of rmlstreamer RMLStreamer 2.5.0 (<code>rmlstreamer</code>): 380</summary>
+<details><summary>Failures of rmlstreamer RMLStreamer 2.5.0 (<code>rmlstreamer</code>): 388</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -3406,6 +3514,7 @@ Per track:
 | rml-core | RMLTC0012a-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0012b-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0012e-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0012g-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0013a-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0015a-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0019a-JSON | rml | different named graphs: got [], expected ['None'] |
@@ -3424,8 +3533,8 @@ Per track:
 | rml-core | RMLTC0026c-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0026d-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0027a-JSON | rml | different named graphs: got [], expected ['None'] |
-| rml-core | RMLTC0027b-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0027c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0027d-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0028a-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0028b-JSON | rml | different named graphs: got [], expected ['None', 'graph:1'] |
 | rml-core | RMLTC0028c-JSON | rml | different named graphs: got [], expected ['None'] |
@@ -3439,6 +3548,11 @@ Per track:
 | rml-core | RMLTC0031a-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0031b-JSON | rml | different named graphs: got [], expected ['None'] |
 | rml-core | RMLTC0031c-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0032a | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0032d | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0033a-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0034d-JSON | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0035a-JSON | rml | datasets differ (0 vs 4 quads; blank nodes as graph names) |
 | rml-io | RMLSTC0001a | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0001b | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0002a | rml | different named graphs: got [], expected ['None'] |
@@ -3446,10 +3560,11 @@ Per track:
 | rml-io | RMLSTC0002c | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0002d | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0002e | rml | different named graphs: got [], expected ['None'] |
-| rml-io | RMLSTC0003 | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0003 | rml | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
 | rml-io | RMLSTC0004a | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0004b | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0004c | rml | different named graphs: got [], expected ['None'] |
+| rml-io | RMLSTC0004d | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0006a | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0006b | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLSTC0007a | rml | different named graphs: got [], expected ['None'] |
@@ -3495,6 +3610,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLTTC0002r | rml | target dump1.nq not written |
 | rml-io | RMLTTC0003a | rml | target dump1.nq not written |
+| rml-io | RMLTTC0003b | rml | different named graphs: got [], expected ['None'] |
 | rml-io | RMLTTC0004a | rml | target dump1.jsonld not written |
 | rml-io | RMLTTC0004b | rml | target dump1.n3 not written |
 | rml-io | RMLTTC0004c | rml | target dump1.nt not written |
@@ -3759,7 +3875,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of rocketrml RocketRML 3.0.0 (<code>rocketrml</code>): 405</summary>
+<details><summary>Failures of rocketrml RocketRML 3.0.0 (<code>rocketrml</code>): 413</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -3815,6 +3931,7 @@ Per track:
 | rml-core | RMLTC0012a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0012b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0012e-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0012g-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0013a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0015a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0019a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
@@ -3833,8 +3950,8 @@ Per track:
 | rml-core | RMLTC0026c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0026d-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0027a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
-| rml-core | RMLTC0027b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0027c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0027d-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0028a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0028b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0028c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
@@ -3848,6 +3965,11 @@ Per track:
 | rml-core | RMLTC0031a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0031b-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-core | RMLTC0031c-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0032a | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0032d | rml | different named graphs: got [], expected ['None'] |
+| rml-core | RMLTC0033a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0034d-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-core | RMLTC0035a-JSON | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLSTC0001a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLSTC0001b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLSTC0002a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
@@ -3859,6 +3981,7 @@ Per track:
 | rml-io | RMLSTC0004a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLSTC0004b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLSTC0004c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLSTC0004d | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLSTC0006a | rml | ERROR: Error: Error during processing logicalsource: SQL2008Table not supported! |
 | rml-io | RMLSTC0006b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLSTC0007a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
@@ -3904,6 +4027,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLTTC0002r | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLTTC0003a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
+| rml-io | RMLTTC0003b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLTTC0004a | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLTTC0004b | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
 | rml-io | RMLTTC0004c | rml | ERROR: TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received an instance of Object |
@@ -4171,7 +4295,7 @@ Per track:
 
 </details>
 
-<details><summary>Failures of typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) (<code>typhon</code>): 304</summary>
+<details><summary>Failures of typhon Typhon-RML 0.3 (Camel JBang 4.18.1, Chimera 4.6.0) (<code>typhon</code>): 312</summary>
 
 | suite | case | mode | reason |
 |---|---|---|---|
@@ -4289,6 +4413,7 @@ Per track:
 | rml-core | RMLTC0011b-JSON | rml | graph (default) differs (16 vs 16 triples, 3 and 3 apart); extra: <http://example.com/sport/110> <http://example.com/id> "110"; missing: <http://example.com/spo |
 | rml-core | RMLTC0012a-JSON | rml | graph (default) differs (4 vs 4 triples); extra: _:cb0 <http://example.com/amount> "30"; missing: _:cb0 <http://example.com/amount> "30"^^<http://www.w3.org/200 |
 | rml-core | RMLTC0012e-JSON | rml | Caused by: org.apache.camel.RuntimeCamelException: java.lang.IllegalStateException: At least one of the completions options [completionTimeout, completionInterv |
+| rml-core | RMLTC0012g-JSON | rml | timeout (120s) |
 | rml-core | RMLTC0019a-JSON | rml | graph (default) differs (2 vs 2 triples, 1 and 1 apart); extra: <http://example.com/base/Carlos> <http://xmlns.com/foaf/0.1/name> "Carlos"; missing: <http://exa |
 | rml-core | RMLTC0019b-JSON | rml | no error raised |
 | rml-core | RMLTC0020a-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/base/Bob> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.co |
@@ -4304,8 +4429,8 @@ Per track:
 | rml-core | RMLTC0026c-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.com/amount> "30"; missing: <http://example.com/Bob |
 | rml-core | RMLTC0026d-JSON | rml | graph (default) differs (4 vs 4 triples, 4 and 4 apart); extra: <http://example.com/base/Bob> <http://example.com/amount> "30"; missing: <http://example2.com/Bo |
 | rml-core | RMLTC0027a-JSON | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
-| rml-core | RMLTC0027b-JSON | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
-| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Zo%C3%AB%20Kr%C3%BCger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#t |
+| rml-core | RMLTC0027c-JSON | rml | graph (default) differs (5 vs 5 triples, 5 and 5 apart); extra: <http://example.com/Person/%C3%86r%C3%B8sk%C3%B8bing> <http://www.w3.org/1999/02/22-rdf-syntax-n |
+| rml-core | RMLTC0027d-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <http://example.com/Person/Line%3A42/A> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http: |
 | rml-core | RMLTC0028a-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://example.org/ns/p> "true"; missing: <https://example.or |
 | rml-core | RMLTC0028b-JSON | rml | different named graphs: got ['graph:1'], expected ['None', 'graph:1'] |
 | rml-core | RMLTC0028c-JSON | rml | graph (default) differs (1 vs 1 triples, 1 and 1 apart); extra: <https://example.org/instances/0> <http://example.org/ns/p> "train"; missing: <https://example.o |
@@ -4316,6 +4441,10 @@ Per track:
 | rml-core | RMLTC0030d-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_20> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030e-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
 | rml-core | RMLTC0030f-JSON | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.com/resource/student_10> <http://example.com/ontology/practises> <http://examp |
+| rml-core | RMLTC0032a | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
+| rml-core | RMLTC0032d | rml | Exception in thread "main" java.lang.RuntimeException: org.eclipse.rdf4j.repository.RepositoryException: org.eclipse.rdf4j.sail.shacl.ShaclSailValidationExcepti |
+| rml-core | RMLTC0034d-JSON | rml | timeout (120s) |
+| rml-core | RMLTC0035a-JSON | rml | datasets differ (4 vs 4 quads; blank nodes as graph names) |
 | rml-io | RMLSTC0001a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0001b | rml | timeout (120s) |
 | rml-io | RMLSTC0002a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
@@ -4323,9 +4452,10 @@ Per track:
 | rml-io | RMLSTC0002c | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0002d | rml | Exception in thread "main" org.apache.velocity.exception.VelocityException: Reference $compressionMap[$source.compression] evaluated to null when attempting to  |
 | rml-io | RMLSTC0002e | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
-| rml-io | RMLSTC0003 | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
+| rml-io | RMLSTC0003 | rml | harness: ParserError: Invalid line (Failed to eat [ \t]*\.[ \t]*(#.*)? at ): '<http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"' |
 | rml-io | RMLSTC0004a | rml | graph (default) differs (10 vs 12 triples, 0 and 2 apart); extra: -; missing: <http://example.org/5> <http://xmlns.com/foaf/0.1/age> "" |
 | rml-io | RMLSTC0004c | rml | graph (default) differs (12 vs 10 triples, 2 and 0 apart); extra: <http://example.org/6> <http://xmlns.com/foaf/0.1/age> "NULL"; missing: - |
+| rml-io | RMLSTC0004d | rml | graph (default) differs (1 vs 2 triples, 0 and 1 apart); extra: -; missing: <http://example.com/> <http://example.com/name> "b" |
 | rml-io | RMLSTC0006b | rml | Exception in thread "main" org.apache.velocity.exception.MethodInvocationException: Variable $dir has not been set at router.vm[line 107, column 21] |
 | rml-io | RMLSTC0007a | rml | graph (default) differs (10 vs 10 triples, 5 and 5 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "33"; missing: <http://example.org/0> < |
 | rml-io | RMLSTC0007c | rml | different named graphs: got [], expected ['None'] |
@@ -4365,6 +4495,7 @@ Per track:
 | rml-io | RMLTTC0002q | rml | graph (default) differs (15 vs 5 triples, 10 and 0 apart); extra: <http://example.org/0> <http://xmlns.com/foaf/0.1/age> "3.3E1"^^<http://www.w3.org/2001/XMLSch |
 | rml-io | RMLTTC0002r | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0003a | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0003b | rml | graph (default) differs (2 vs 1 triples, 1 and 0 apart); extra: <http://example.com/p/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://example.com/P |
 | rml-io | RMLTTC0004a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004c | rml | different named graphs: got ['None'], expected [] |
@@ -4372,6 +4503,7 @@ Per track:
 | rml-io | RMLTTC0004e | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004f | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0004g | rml | different named graphs: got ['None'], expected [] |
+| rml-io | RMLTTC0004h | rml | no error raised |
 | rml-io | RMLTTC0005a | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0005b | rml | different named graphs: got ['None'], expected [] |
 | rml-io | RMLTTC0006a | rml | different named graphs: got ['None'], expected [] |
