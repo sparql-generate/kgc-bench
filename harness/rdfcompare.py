@@ -322,6 +322,11 @@ def datasets_isomorphic(a, b):
     canonicalisation (isomorphic, to_isomorphic) of a large graph takes tens
     of gigabytes."""
     ga, gb = graphs_by_name(a), graphs_by_name(b)
+    if any(isinstance(n, BNode) for n in list(ga) + list(gb)):
+        # blank nodes as graph names (RML-Core: a graph map of term type
+        # rml:BlankNode, RMLTC0035a): one graph of the quads, each a node with its
+        # subject, predicate, object and graph name, compared up to blank nodes
+        return _quads_isomorphic(ga, gb)
     if set(ga) != set(gb):
         return False, "different named graphs: got %s, expected %s" % (
             sorted(map(str, ga)), sorted(map(str, gb)))
@@ -344,6 +349,29 @@ def datasets_isomorphic(a, b):
                 name or "(default)", len(ga[name]), len(gb[name]),
                 _short(ex_a), _short(ex_b))
     return True, ""
+
+
+_Q = "urn:x-kgc-bench:quad:"
+
+
+def _quads_graph(graphs):
+    g = Graph()
+    for name, graph in graphs.items():
+        for s, p, o in graph:
+            q = BNode()
+            g.add((q, URIRef(_Q + "s"), s))
+            g.add((q, URIRef(_Q + "p"), p))
+            g.add((q, URIRef(_Q + "o"), o))
+            g.add((q, URIRef(_Q + "g"), URIRef(_Q + "default") if name is None else name))
+    return g
+
+
+def _quads_isomorphic(ga, gb):
+    qa, qb = _quads_graph(ga), _quads_graph(gb)
+    if isomorphic(qa, qb):
+        return True, ""
+    return False, "datasets differ (%d vs %d quads; blank nodes as graph names)" % (
+        sum(map(len, ga.values())), sum(map(len, gb.values())))
 
 
 def _short(t):

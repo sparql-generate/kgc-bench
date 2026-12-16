@@ -222,7 +222,18 @@ def case_kind(suite, case, case_dir):
         text = open(os.path.join(case_dir, "mapping.ttl"), encoding="utf-8").read()
     except OSError:
         return None
-    return "postgres" if "CONNECTIONDSN" in text else None
+    if "CONNECTIONDSN" not in text:
+        return None
+    # the database the case names by its JDBC driver (rml-io RMLSTC0006a from
+    # kg-construct/rml-io ba6bf34 on: com.mysql.cj.jdbc.Driver and a MySQL resource.sql),
+    # else PostgreSQL (kg-construct/rml-io#147)
+    m = re.search(r'd2rq:jdbcDriver\s+"([^"]*)"', text)
+    driver = m.group(1).lower() if m else ""
+    if "mysql" in driver or "mariadb" in driver:
+        return "mysql"
+    if "sqlserver" in driver:
+        return "sqlserver"
+    return "postgres"
 
 
 def case_sql(case_dir, kind):
@@ -230,7 +241,9 @@ def case_sql(case_dir, kind):
     case (RMLSTC0006a: Friends.csv), integer columns where every value is one."""
     p = os.path.join(case_dir, "resource.sql")
     if os.path.exists(p):
-        return open(p, encoding="utf-8").read()
+        # each case has a database of its own, created by the harness: a USE
+        # statement of the script (RMLSTC0006a: "USE test;") would leave it
+        return re.sub(r"(?im)^\s*USE\s+[^;]+;\s*$", "", open(p, encoding="utf-8").read())
     out = []
     q = '"%s"' if kind == "postgres" else "`%s`"
     for f in sorted(os.listdir(case_dir)):
